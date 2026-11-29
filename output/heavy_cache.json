@@ -181,12 +181,12 @@
   ],
   "7751.T": [
    {
-    "title": "キヤノン株が一時1年8カ月ぶり高値 露光装置に再参入で買い",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kZ20wVW50bEtLN1lQTkpheHlDTWZnckU3TG13ZFA0LU1tYk1zMjluY3gyRDF5SlNXaHdMd2tDM3BXbXI3ekRJcUFlS2E1OHZ5OXJLZlptZVcwdUE4a2VKR3VmZ3lFVnFjOVFUbg?oc=5",
-    "pubDate": "Thu, 26 Nov 2026 02:27:51 GMT",
-    "sentiment": "pos",
-    "theme": "その他"
+    "title": "キヤノン(株)【7751】：今の株価の理由は？値動きの背景をAIが解説",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BY2xhWkJWOVNFWUl5Yk1aNDYwQ0hSTXp5NDRqZXZzb0FpRU1XUVVhaDltcUZUUzIwem9yZ0JIb3R3MDItUEIwY3BqcFA1djE0N0hUcFZzZEk1dXlPZWVn?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 06:56:42 GMT",
+    "sentiment": "neu",
+    "theme": "AI"
    }
   ],
   "4452.T": [
@@ -317,17 +317,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 9,
-   "pos": 1,
+   "mentions": 8,
+   "pos": 0,
    "neg": 0,
-   "prevMentions": 9
+   "prevMentions": 8
   },
   {
    "theme": "AI",
-   "mentions": 1,
+   "mentions": 2,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 1
+   "prevMentions": 2
   }
  ],
  "flow": {
