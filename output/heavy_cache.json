@@ -149,11 +149,31 @@
   "6963.T": "2027-02-09"
  },
  "news_by_ticker": {
-  "6532.T": [
+  "4523.T": [
    {
-    "title": "(株)ベイカレント【6532】：株価・株式情報（夜間PTS含む）",
+    "title": "エーザイ(株)【4523】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tLVJaWU1hTktBcTVwVmZiWGtFVDJtSFRxaHpiQVF2Q2ZfamROVTlPUHFpNXFKMlg1Sm9jbDRlVFRyNVBsbWtYTERTTjA1Uk0wM3c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yaGZTdnZmNE82S1VQNVdyTzdmdC0zZFQ5ek44U010QkZiaGN2cGZZQkY1aDZCSmEybVdtMXZkTFl4S1hVS1B1bU9pcE4tS1h5cUE?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4502.T": [
+   {
+    "title": "武田薬品工業(株)【4502】：株価・株式情報（夜間PTS含む）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5eHIyM2hRb0loNTY0ZGM3dTVSM0pSS1d4MHloZkNWWWQwOVpBaDAxZVNTdVREZXFQZGl4Zk1IMUNaaTdJSk4xWXpVek5hM0FycXc?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "7832.T": [
+   {
+    "title": "(株)バンダイナムコホールディングス【7832】：株価・株式情報（夜間PTS含む）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OY0x2cWppUXlySlZ5RnBVMnB5Q3NibnZ6T2FuWmlVclk0dm5PeW9keFpDX1ozS2I1YTE0M0RsajlULU9EVk1jMmFEWGxfQXRxTHc?oc=5",
     "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
@@ -169,54 +189,34 @@
     "theme": "その他"
    }
   ],
-  "6902.T": [
+  "4307.T": [
    {
-    "title": "(株)デンソー【6902】：株価・株式情報（夜間PTS含む）",
+    "title": "(株)野村総合研究所【4307】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ac0x0U0VrbG03eDJOTkhpajhNWEVSTXdhNVN2T2Zmc1BzUFQzNmxEZkhieERSSW5jb2dQNHRNdnVnMDIwXzJMNDZBTHRFNERNVnc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4cEJWMFNVQXNqWEtpVWpLOFloZ2lRblluTjdFY0Z0aGI0VEp3Y2ZsemN3M09sb2RSd1ZSN0RHc0tzcTRZY2d5TFpJc1VwU29nc3c?oc=5",
     "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "7751.T": [
+  "3659.T": [
    {
-    "title": "キヤノン(株)【7751】：今の株価の理由は？値動きの背景をAIが解説",
+    "title": "(株)ネクソン【3659】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BY2xhWkJWOVNFWUl5Yk1aNDYwQ0hSTXp5NDRqZXZzb0FpRU1XUVVhaDltcUZUUzIwem9yZ0JIb3R3MDItUEIwY3BqcFA1djE0N0hUcFZzZEk1dXlPZWVn?oc=5",
-    "pubDate": "Fri, 27 Nov 2026 06:56:42 GMT",
-    "sentiment": "neu",
-    "theme": "AI"
-   }
-  ],
-  "4452.T": [
-   {
-    "title": "花王(株)【4452】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MbEZpODNtNE1zLUplMVFkcDVKblVTS2c2Tk96WlpIaXVrRVd3ZlhTN08weGN4YS12dEsyWFAxTUR1RDVRZk5wTF9OcjNCNFNYb1E?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xWUQtT29jQWxQT3owQnExTFlzZ21jd2FjbFZibWVub2JpbHVDRm10YmlkdlcwVEsxQ1YyWXIyc3hzdFF2akxBT0pSSlpXQmliaFE?oc=5",
     "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "5108.T": [
+  "7201.T": [
    {
-    "title": "(株)ブリヂストン【BRDCY】：株価・株式情報",
+    "title": "日産自動車(株)【7201】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IZDh5S3BZUVd0blFSNEh6azZEUHQ5bXVPSWJIdVBzcE1KYTZKVlNJQXVWMW1HTUtWS0N2N016a19JVXBJM0JSN2hBeEl6Z01C?oc=5",
-    "pubDate": "Sun, 29 Nov 2026 10:34:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qNzFSX0ZTeVdFM1dnTWo5aDRUVVNwdVFpWGlkeXdwYXJnYTNTMm00N19UN3ZOOXpUR0l2eG5yUnFjM0lydGxiaEI1bkVDMU84S0E?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "8630.T": [
-   {
-    "title": "ＳＯＭＰＯホールディングス(株)【SMPNY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aRmtGWHJrcVRjSC1XS3k4a08wbktCdmRkMTRoTGxzNnBXbHZlT1RlNTNTQk9HbU0wOC1xaUFjQ29FUENndW44akNkWUpiend3?oc=5",
-    "pubDate": "Fri, 27 Nov 2026 12:42:53 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
+    "theme": "自動車"
    }
   ],
   "7267.T": [
@@ -229,24 +229,24 @@
     "theme": "その他"
    }
   ],
-  "8766.T": [
+  "2914.T": [
    {
-    "title": "東京海上ホールディングス(株)【8766】：今の株価の理由は？値動きの背景をAIが解説",
+    "title": "ＪＴ【2914】：株価チャート",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wbDU4ajF2MlF2V3RVeDF5Z1lvYVowMHhLTXF4blNKaVRHbXJyQ1BUbm1WLUN6aTh3ZHEzeVJ6UXdDRVZwa2huRWZnNlhCZHhLbjdGNnNoejdacGRUZGVj?oc=5",
-    "pubDate": "Fri, 27 Nov 2026 06:55:15 GMT",
-    "sentiment": "neu",
-    "theme": "AI"
-   }
-  ],
-  "4543.T": [
-   {
-    "title": "テルモ(株)【4543】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zbXVLNTdKd25zVFpaTFFSbzFzSWs4TjNfQnlaVml3STRXQlJJX21sNWNKcmNYU21NcEp5dW1yNkd1ei1nWlpjYURnaGVodGhSLVE?oc=5",
-    "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PVlg1am1MSEh5a2RVbmItMno5RW1OaWxZM3FPMDdvX284Ui1LbTgwYzRtQWluNmtvQWUzMGpmRDdfYVVIdGdNZmxTbUF4N0pQY1ZiSVR2LWhDUQ?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 10:32:30 GMT",
     "sentiment": "neu",
     "theme": "その他"
+   }
+  ],
+  "7751.T": [
+   {
+    "title": "キヤノン(株)【7751】：今の株価の理由は？値動きの背景をAIが解説",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BY2xhWkJWOVNFWUl5Yk1aNDYwQ0hSTXp5NDRqZXZzb0FpRU1XUVVhaDltcUZUUzIwem9yZ0JIb3R3MDItUEIwY3BqcFA1djE0N0hUcFZzZEk1dXlPZWVn?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 06:56:42 GMT",
+    "sentiment": "neu",
+    "theme": "AI"
    }
   ]
  },
@@ -323,11 +323,18 @@
    "prevMentions": 8
   },
   {
-   "theme": "AI",
-   "mentions": 2,
+   "theme": "自動車",
+   "mentions": 1,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 2
+   "prevMentions": 1
+  },
+  {
+   "theme": "AI",
+   "mentions": 1,
+   "pos": 0,
+   "neg": 0,
+   "prevMentions": 1
   }
  ],
  "flow": {
@@ -354,13 +361,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+15.5%",
-  "benchmark": "+24.5%",
-  "sharpe": "0.41",
-  "dd": "-32.6%",
+  "annual": "+14.2%",
+  "benchmark": "+25.5%",
+  "sharpe": "0.37",
+  "dd": "-34.2%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-11-30 06:27",
@@ -2979,15 +2986,35 @@
   "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
  },
  "past_earnings": {
-  "6532.T": [
-   "2026-10-15",
-   "2026-07-15",
-   "2024-10-09",
-   "2024-07-10",
-   "2024-04-11",
-   "2024-01-11",
-   "2023-10-12",
-   "2023-07-13"
+  "4523.T": [
+   "2026-11-10",
+   "2026-08-03",
+   "2026-05-15",
+   "2026-02-09",
+   "2025-11-04",
+   "2025-08-04",
+   "2025-05-14",
+   "2025-02-06"
+  ],
+  "4502.T": [
+   "2026-10-28",
+   "2026-07-30",
+   "2026-05-13",
+   "2026-01-28",
+   "2025-10-29",
+   "2025-07-30",
+   "2025-05-07",
+   "2025-01-30"
+  ],
+  "7832.T": [
+   "2026-11-09",
+   "2026-08-05",
+   "2026-02-04",
+   "2025-11-05",
+   "2025-08-04",
+   "2025-05-07",
+   "2025-02-04",
+   "2024-11-05"
   ],
   "4911.T": [
    "2026-11-09",
@@ -2999,55 +3026,35 @@
    "2025-05-11",
    "2025-02-09"
   ],
-  "6902.T": [
+  "4307.T": [
    "2026-10-28",
-   "2026-07-30",
-   "2026-04-27",
-   "2026-02-02",
-   "2025-10-30",
-   "2025-07-30",
+   "2026-07-29",
+   "2026-04-24",
+   "2026-01-29",
+   "2025-10-29",
+   "2025-07-28",
    "2025-04-24",
    "2025-01-30"
   ],
-  "7751.T": [
-   "2026-10-27",
-   "2026-07-26",
-   "2026-04-23",
-   "2026-01-29",
-   "2025-10-27",
-   "2025-07-24",
-   "2025-04-23",
-   "2025-01-30"
-  ],
-  "4452.T": [
-   "2026-11-04",
-   "2026-08-05",
-   "2026-05-12",
-   "2026-02-05",
-   "2025-11-05",
-   "2025-08-06",
-   "2025-05-08",
-   "2025-02-06"
-  ],
-  "5108.T": [
-   "2026-11-12",
-   "2026-08-07",
+  "3659.T": [
+   "2026-11-10",
+   "2026-08-13",
    "2026-05-14",
-   "2026-02-16",
-   "2025-11-12",
-   "2025-08-08",
-   "2025-05-15",
-   "2025-02-17"
+   "2026-02-12",
+   "2025-11-11",
+   "2025-08-13",
+   "2025-05-12",
+   "2025-02-12"
   ],
-  "8630.T": [
-   "2026-11-18",
-   "2026-08-14",
-   "2026-05-20",
-   "2026-02-13",
-   "2024-02-13",
-   "2023-11-17",
-   "2023-08-09",
-   "2023-05-19"
+  "7201.T": [
+   "2026-11-11",
+   "2026-08-03",
+   "2026-05-13",
+   "2026-02-12",
+   "2025-11-06",
+   "2025-07-30",
+   "2025-05-13",
+   "2025-02-13"
   ],
   "7267.T": [
    "2026-11-10",
@@ -3059,25 +3066,25 @@
    "2025-05-13",
    "2025-02-13"
   ],
-  "8766.T": [
-   "2026-11-18",
-   "2026-08-12",
-   "2024-02-13",
-   "2023-11-16",
-   "2023-08-06",
-   "2023-05-18",
-   "2023-02-14",
-   "2022-11-17"
-  ],
-  "4543.T": [
-   "2026-11-12",
-   "2026-08-06",
-   "2026-05-15",
-   "2026-02-13",
-   "2025-11-12",
-   "2025-08-07",
-   "2025-05-14",
+  "2914.T": [
+   "2026-10-28",
+   "2026-07-30",
+   "2026-05-08",
+   "2026-02-12",
+   "2025-10-30",
+   "2025-07-31",
+   "2025-05-07",
    "2025-02-13"
+  ],
+  "7751.T": [
+   "2026-10-27",
+   "2026-07-26",
+   "2026-04-23",
+   "2026-01-29",
+   "2025-10-27",
+   "2025-07-24",
+   "2025-04-23",
+   "2025-01-30"
   ]
  }
 }
