@@ -191,11 +191,11 @@
   ],
   "6902.T": [
    {
-    "title": "(株)デンソー【DNZOY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDUk96Rnd2bGJILXFfWU5kVU5IdE1OY2xwd1lGWjBHMGNiblVTSnVRZmVsTTVlNnpkTWJVaF9SVVJYdF9TOXJYRF9XTkVZbUJE?oc=5",
-    "pubDate": "Sun, 29 Nov 2026 05:29:35 GMT",
-    "sentiment": "neu",
+    "title": "【日本株】｢連続増配＆株価上昇｣の両方狙える2銘柄！15期連続増配＆米国での成長を見込む｢積水ハウス｣、増配基調でもPBRが0.9倍で割安な｢デンソー｣に注目",
+    "source": "ダイヤモンド・オンライン",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaeTV1aVpCNmkxaFR6clBzQVpTQ0FPTFhQY3ZRTWgwa2hBNkFwTW9OMTlnYTBpNE14LTJVcjBKM2c2akFwZk9CS3drV2duVDkwRmZj?oc=5",
+    "pubDate": "Thu, 26 Nov 2026 23:00:00 GMT",
+    "sentiment": "pos",
     "theme": "その他"
    }
   ],
@@ -219,16 +219,6 @@
     "theme": "その他"
    }
   ],
-  "8750.T": [
-   {
-    "title": "第一生命ホールディングスの株価が本日急騰した理由とは - Investing.com",
-    "source": "FX | 株式市場 | ファイナンス |",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CcEh1c3dPMUxjMHBEOF9ydWhHZG0wSUk1TkREOXVCdUNSOVlRd0RiQlVnNFBTT1J6STYwMW5vYmJYUFRjWlcxRVg3YTJOdHp3UmNfX1paYi1QR2w5U0NUX3U3R3FrYlRmZF91UnNNVWgxbDl5dGpr?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 03:23:00 GMT",
-    "sentiment": "pos",
-    "theme": "その他"
-   }
-  ],
   "8725.T": [
    {
     "title": "ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【MSADY】：株価・株式情報",
@@ -239,12 +229,22 @@
     "theme": "その他"
    }
   ],
-  "6501.T": [
+  "8750.T": [
    {
-    "title": "(株)日立製作所【HTHIY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sbW5DNlQwVHN5dlZ4RkdjaXVnbjJ4TGtWVWstLVdjcWtGcjdSdmlXSXRKVmdIdl9Fa0lIZ0YyUm5WU1lLZ1hFSWhmU2Q1eHhy?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 22:46:23 GMT",
+    "title": "【Dai-ichi Life FY2026 Q2 決算説明会】第一生命HD、中間修正利益33%増の3,077億円で進捗率55%―通期5,600億円の過去最高益視",
+    "source": "BigGo ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02UHZMQ1JMeVpuWG9JRm1rVkJwZ2ZYQjk3OWVNSDJIZnVyZWFBNk1QNWJjLUJnbWtEVUtVa2JHRnhwc1p1bENTbVFqXzhwMGhKX2xKbUpIXzluOWN3UWE0?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 09:34:00 GMT",
+    "sentiment": "pos",
+    "theme": "その他"
+   }
+  ],
+  "8766.T": [
+   {
+    "title": "東京海上、株式を15分割 長期株主向けの優待も導入",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1majZpeWladkN5Tm5UYWV6Y0NQZVZ6Q3k1RGRLT3ZtRHBkS2Q5UEE4WUNEU3lZVGlhNjRfSWZzLVEtQk96SlhUZmo1YkF3WXNjTC1uUWxtZGJ4c2NMMzhsbkhLd3c2RnFMNFNjcQ?oc=5",
+    "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -319,7 +319,7 @@
   {
    "theme": "その他",
    "mentions": 10,
-   "pos": 3,
+   "pos": 4,
    "neg": 0,
    "prevMentions": 10
   }
@@ -3065,16 +3065,6 @@
    "2025-04-23",
    "2025-01-30"
   ],
-  "8750.T": [
-   "2026-11-12",
-   "2026-08-06",
-   "2026-05-14",
-   "2026-02-13",
-   "2024-02-14",
-   "2023-11-13",
-   "2023-08-10",
-   "2023-05-14"
-  ],
   "8725.T": [
    "2026-05-20",
    "2026-02-13",
@@ -3085,15 +3075,25 @@
    "2023-02-13",
    "2022-11-18"
   ],
-  "6501.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-27",
-   "2026-01-28",
-   "2025-10-30",
-   "2025-07-31",
-   "2025-04-27",
-   "2025-01-31"
+  "8750.T": [
+   "2026-11-12",
+   "2026-08-06",
+   "2026-05-14",
+   "2026-02-13",
+   "2024-02-14",
+   "2023-11-13",
+   "2023-08-10",
+   "2023-05-14"
+  ],
+  "8766.T": [
+   "2026-11-18",
+   "2026-08-12",
+   "2024-02-13",
+   "2023-11-16",
+   "2023-08-06",
+   "2023-05-18",
+   "2023-02-14",
+   "2022-11-17"
   ]
  }
 }
