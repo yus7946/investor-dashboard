@@ -191,21 +191,11 @@
   ],
   "6902.T": [
    {
-    "title": "【日本株】｢連続増配＆株価上昇｣の両方狙える2銘柄！15期連続増配＆米国での成長を見込む｢積水ハウス｣、増配基調でもPBRが0.9倍で割安な｢デンソー｣に注目",
-    "source": "ダイヤモンド・オンライン",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaeTV1aVpCNmkxaFR6clBzQVpTQ0FPTFhQY3ZRTWgwa2hBNkFwTW9OMTlnYTBpNE14LTJVcjBKM2c2akFwZk9CS3drV2duVDkwRmZj?oc=5",
-    "pubDate": "Thu, 26 Nov 2026 23:00:00 GMT",
-    "sentiment": "pos",
-    "theme": "その他"
-   }
-  ],
-  "8630.T": [
-   {
-    "title": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal",
-    "source": "ビジネス+IT",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUktZaWpqczM3d1ZsRE9HVURJZnpiZTFjTHc3YzUxaWJQcXlyLW1XVkpRcGtxajV4VEJsbUYzR3YyTUpaMFFEQlNuN0ItakE?oc=5",
-    "pubDate": "Fri, 27 Nov 2026 21:30:00 GMT",
-    "sentiment": "pos",
+    "title": "(株)デンソー【DNZOY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDUk96Rnd2bGJILXFfWU5kVU5IdE1OY2xwd1lGWjBHMGNiblVTSnVRZmVsTTVlNnpkTWJVaF9SVVJYdF9TOXJYRF9XTkVZbUJE?oc=5",
+    "pubDate": "Sun, 29 Nov 2026 05:29:35 GMT",
+    "sentiment": "neu",
     "theme": "その他"
    }
   ],
@@ -219,13 +209,13 @@
     "theme": "その他"
    }
   ],
-  "8725.T": [
+  "8630.T": [
    {
-    "title": "ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【MSADY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NTJ0SS1FUk11a25Uakg5UU5IeUozOTVrNWt4RWoxRnU2OWdkNFplOGxjN3o3Ym1jTWpEQnF1N2I4MkNrSDlabFlsTnduY0NL?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 08:25:25 GMT",
-    "sentiment": "neu",
+    "title": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal",
+    "source": "ビジネス+IT",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUktZaWpqczM3d1ZsRE9HVURJZnpiZTFjTHc3YzUxaWJQcXlyLW1XVkpRcGtxajV4VEJsbUYzR3YyTUpaMFFEQlNuN0ItakE?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 21:30:00 GMT",
+    "sentiment": "pos",
     "theme": "その他"
    }
   ],
@@ -236,6 +226,16 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02UHZMQ1JMeVpuWG9JRm1rVkJwZ2ZYQjk3OWVNSDJIZnVyZWFBNk1QNWJjLUJnbWtEVUtVa2JHRnhwc1p1bENTbVFqXzhwMGhKX2xKbUpIXzluOWN3UWE0?oc=5",
     "pubDate": "Fri, 27 Nov 2026 09:34:00 GMT",
     "sentiment": "pos",
+    "theme": "その他"
+   }
+  ],
+  "8725.T": [
+   {
+    "title": "ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【MSADY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NTJ0SS1FUk11a25Uakg5UU5IeUozOTVrNWt4RWoxRnU2OWdkNFplOGxjN3o3Ym1jTWpEQnF1N2I4MkNrSDlabFlsTnduY0NL?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 08:25:25 GMT",
+    "sentiment": "neu",
     "theme": "その他"
    }
   ],
@@ -319,7 +319,7 @@
   {
    "theme": "その他",
    "mentions": 10,
-   "pos": 4,
+   "pos": 3,
    "neg": 0,
    "prevMentions": 10
   }
@@ -3045,16 +3045,6 @@
    "2025-04-24",
    "2025-01-30"
   ],
-  "8630.T": [
-   "2026-11-18",
-   "2026-08-14",
-   "2026-05-20",
-   "2026-02-13",
-   "2024-02-13",
-   "2023-11-17",
-   "2023-08-09",
-   "2023-05-19"
-  ],
   "7751.T": [
    "2026-10-27",
    "2026-07-26",
@@ -3065,15 +3055,15 @@
    "2025-04-23",
    "2025-01-30"
   ],
-  "8725.T": [
+  "8630.T": [
+   "2026-11-18",
+   "2026-08-14",
    "2026-05-20",
    "2026-02-13",
-   "2024-02-14",
+   "2024-02-13",
    "2023-11-17",
-   "2023-08-08",
-   "2023-05-18",
-   "2023-02-13",
-   "2022-11-18"
+   "2023-08-09",
+   "2023-05-19"
   ],
   "8750.T": [
    "2026-11-12",
@@ -3084,6 +3074,16 @@
    "2023-11-13",
    "2023-08-10",
    "2023-05-14"
+  ],
+  "8725.T": [
+   "2026-05-20",
+   "2026-02-13",
+   "2024-02-14",
+   "2023-11-17",
+   "2023-08-08",
+   "2023-05-18",
+   "2023-02-13",
+   "2022-11-18"
   ],
   "8766.T": [
    "2026-11-18",
