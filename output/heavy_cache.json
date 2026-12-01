@@ -149,24 +149,14 @@
   "6963.T": "2027-02-09"
  },
  "news_by_ticker": {
-  "7201.T": [
+  "6532.T": [
    {
-    "title": "S＆P、日産自の発行体見通し「安定的」に上方修正＝格付け「BB－/B」据え置き(時事通信)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGdNZFQ4YUNwaGt5eVJ3TF9Ea0lpYjNiUVdHbUs3T0x2NU1NRXg2VlotNkhnYmVQeVhWWURJMjFfdS10TFFYYzNmdU42ZW1GVVdaZ3Jrd2IwUWV4N1BhTDF3anZZNEQ1U3F4MXdyc3ltcGQ4NHFoRmV3V0RYLUFRZExHRnExZlE?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 10:36:41 GMT",
-    "sentiment": "pos",
-    "theme": "その他"
-   }
-  ],
-  "7832.T": [
-   {
-    "title": "(株)バンダイナムコホールディングス【7832】：今の株価の理由は？値動きの背景をAIが解説",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GV3RwekRoLWUxRVJXOHJYNWNjX0NXYktCT05qY3NSWlNMM012bzVTbVlQQjU2VHZqR2psODZ6dnFhYXFLU1dIMFpNeU5BS2dtNHRIam9iQnRMYjIyNmdn?oc=5",
-    "pubDate": "Fri, 27 Nov 2026 07:05:49 GMT",
+    "title": "「専門性より柔軟性」 ベイカレントや山岡家、人材戦略が呼ぶ株高",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidzhUMkNlNFY1WkpXYmtueTlUZ3ppMFBrSm4xeXEwMmJPODFLcjlsNjJyLTkydkNlZmItR3l3QTE1Q1BVTXBtbDRqZGFOeDhhNnZWSE5MODYxNmF4V0dwZUZiajhDTXVwT3FXNQ?oc=5",
+    "pubDate": "Wed, 25 Nov 2026 09:00:18 GMT",
     "sentiment": "neu",
-    "theme": "AI"
+    "theme": "その他"
    }
   ],
   "7267.T": [
@@ -177,26 +167,6 @@
     "pubDate": "Fri, 27 Nov 2026 20:00:00 GMT",
     "sentiment": "pos",
     "theme": "その他"
-   }
-  ],
-  "3659.T": [
-   {
-    "title": "(株)ネクソン【NEXOY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aSlpsdENTNWJnVjdxRFpnMWJyREtQajIxTGVMcG5DdVFvSHZHdXlxV0hjcDNnTF9IdGMyN2ptM3NqTGlnWUQ1eVRWbFUtNU5u?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 04:52:16 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "4523.T": [
-   {
-    "title": "エーザイ(株)【ESAIY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90bW10cFA0dERKQTNkcU1KQXFlRWF6MnByVk5XYWhoa3FKZU5yRGxTTEpTOVdScnpZOHlMYWxxZG04QjMyV1JzMnJjYV9ZTDEw?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 06:28:15 GMT",
-    "sentiment": "neu",
-    "theme": "AI"
    }
   ],
   "4911.T": [
@@ -219,33 +189,63 @@
     "theme": "その他"
    }
   ],
-  "2914.T": [
+  "6902.T": [
    {
-    "title": "JTの株価、悪材料出尽くしで出直り ロシアの穴埋める買収に期待 - 日経ヴェリタス",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10R0RPLUgxYkZMSU9FWXdHM1k4UDZ2aHh2eldUZ2kzQnQ2ZmxYY0xZV3Q2OUNwbDE3VWpkc1VqOUJYUElSRXItX3pQcG52SkMtN0sxemJzNm0wMVRzcU9DX1ZIcVJjcTcwN2Fxem9iZnE3bXkwUUhwNnZjUTBHQQ?oc=5",
-    "pubDate": "Sun, 29 Nov 2026 20:00:00 GMT",
+    "title": "(株)デンソー【DNZOY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDUk96Rnd2bGJILXFfWU5kVU5IdE1OY2xwd1lGWjBHMGNiblVTSnVRZmVsTTVlNnpkTWJVaF9SVVJYdF9TOXJYRF9XTkVZbUJE?oc=5",
+    "pubDate": "Sun, 29 Nov 2026 05:29:35 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "4307.T": [
+  "8630.T": [
    {
-    "title": "【アナリスト評価】野村総合研究所、レーティング強気を継続、目標株価7,700円に引上げ（米系大手証券）(アイフィス株予報)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGludDR3eGcyNFZ3anNCLVNGY1ZiQTlvcURXVFhqQzVPYzB6RDNFU0dlOVdiSW53N1ZyclJZY09uY3NkenRZRlBCMUM2c29GOGJ6MlQ3VFd6emphUkR5X0ZiSkVCcGNFUDhyMzM0dEVDeXRuRWQ3NGtRcHNLOWtUVkhkRWlfXzg?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 11:24:09 GMT",
-    "sentiment": "neu",
+    "title": "東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ｜FinTech Journal",
+    "source": "ビジネス+IT",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JUktZaWpqczM3d1ZsRE9HVURJZnpiZTFjTHc3YzUxaWJQcXlyLW1XVkpRcGtxajV4VEJsbUYzR3YyTUpaMFFEQlNuN0ItakE?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 21:30:00 GMT",
+    "sentiment": "pos",
     "theme": "その他"
    }
   ],
   "7751.T": [
    {
-    "title": "キヤノン株が一時1年8カ月ぶり高値 露光装置に再参入で買い",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kZ20wVW50bEtLN1lQTkpheHlDTWZnckU3TG13ZFA0LU1tYk1zMjluY3gyRDF5SlNXaHdMd2tDM3BXbXI3ekRJcUFlS2E1OHZ5OXJLZlptZVcwdUE4a2VKR3VmZ3lFVnFjOVFUbg?oc=5",
-    "pubDate": "Thu, 26 Nov 2026 02:27:51 GMT",
+    "title": "キヤノン(株)【CAJ】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMMmE3dzVPRFBaVWdWZ0c0a2NBMS1nM0tuaWhaRTRzNUp3S0FYX0NHVVZYTVRHSUMzZzRIRUNQb0RCSGN0b3RoUXIzeHp3QQ?oc=5",
+    "pubDate": "Sun, 29 Nov 2026 21:28:14 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "8750.T": [
+   {
+    "title": "第一生命ホールディングスの株価が本日急騰した理由とは - Investing.com",
+    "source": "FX | 株式市場 | ファイナンス |",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CcEh1c3dPMUxjMHBEOF9ydWhHZG0wSUk1TkREOXVCdUNSOVlRd0RiQlVnNFBTT1J6STYwMW5vYmJYUFRjWlcxRVg3YTJOdHp3UmNfX1paYi1QR2w5U0NUX3U3R3FrYlRmZF91UnNNVWgxbDl5dGpr?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 03:23:00 GMT",
     "sentiment": "pos",
+    "theme": "その他"
+   }
+  ],
+  "8725.T": [
+   {
+    "title": "ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【MSADY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14NTJ0SS1FUk11a25Uakg5UU5IeUozOTVrNWt4RWoxRnU2OWdkNFplOGxjN3o3Ym1jTWpEQnF1N2I4MkNrSDlabFlsTnduY0NL?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 08:25:25 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "6501.T": [
+   {
+    "title": "(株)日立製作所【HTHIY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sbW5DNlQwVHN5dlZ4RkdjaXVnbjJ4TGtWVWstLVdjcWtGcjdSdmlXSXRKVmdIdl9Fa0lIZ0YyUm5WU1lLZ1hFSWhmU2Q1eHhy?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 22:46:23 GMT",
+    "sentiment": "neu",
     "theme": "その他"
    }
   ]
@@ -318,17 +318,10 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 8,
+   "mentions": 10,
    "pos": 3,
    "neg": 0,
-   "prevMentions": 8
-  },
-  {
-   "theme": "AI",
-   "mentions": 2,
-   "pos": 0,
-   "neg": 0,
-   "prevMentions": 2
+   "prevMentions": 10
   }
  ],
  "flow": {
@@ -355,13 +348,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+14.3%",
-  "benchmark": "+25.5%",
-  "sharpe": "0.38",
-  "dd": "-34.0%",
-  "winrate": "56.5%",
-  "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "annual": "+15.0%",
+  "benchmark": "+25.6%",
+  "sharpe": "0.39",
+  "dd": "-32.6%",
+  "winrate": "54.5%",
+  "months": "22ヶ月",
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.6%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-01 08:16",
@@ -3002,25 +2995,15 @@
   "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
  },
  "past_earnings": {
-  "7201.T": [
-   "2026-11-11",
-   "2026-08-03",
-   "2026-05-13",
-   "2026-02-12",
-   "2025-11-06",
-   "2025-07-30",
-   "2025-05-13",
-   "2025-02-13"
-  ],
-  "7832.T": [
-   "2026-11-09",
-   "2026-08-05",
-   "2026-02-04",
-   "2025-11-05",
-   "2025-08-04",
-   "2025-05-07",
-   "2025-02-04",
-   "2024-11-05"
+  "6532.T": [
+   "2026-10-15",
+   "2026-07-15",
+   "2024-10-09",
+   "2024-07-10",
+   "2024-04-11",
+   "2024-01-11",
+   "2023-10-12",
+   "2023-07-13"
   ],
   "7267.T": [
    "2026-11-10",
@@ -3031,26 +3014,6 @@
    "2025-08-06",
    "2025-05-13",
    "2025-02-13"
-  ],
-  "3659.T": [
-   "2026-11-10",
-   "2026-08-13",
-   "2026-05-14",
-   "2026-02-12",
-   "2025-11-11",
-   "2025-08-13",
-   "2025-05-12",
-   "2025-02-12"
-  ],
-  "4523.T": [
-   "2026-11-10",
-   "2026-08-03",
-   "2026-05-15",
-   "2026-02-09",
-   "2025-11-04",
-   "2025-08-04",
-   "2025-05-14",
-   "2025-02-06"
   ],
   "4911.T": [
    "2026-11-09",
@@ -3072,25 +3035,25 @@
    "2025-05-08",
    "2025-02-06"
   ],
-  "2914.T": [
+  "6902.T": [
    "2026-10-28",
    "2026-07-30",
-   "2026-05-08",
-   "2026-02-12",
+   "2026-04-27",
+   "2026-02-02",
    "2025-10-30",
-   "2025-07-31",
-   "2025-05-07",
-   "2025-02-13"
-  ],
-  "4307.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-24",
-   "2026-01-29",
-   "2025-10-29",
-   "2025-07-28",
+   "2025-07-30",
    "2025-04-24",
    "2025-01-30"
+  ],
+  "8630.T": [
+   "2026-11-18",
+   "2026-08-14",
+   "2026-05-20",
+   "2026-02-13",
+   "2024-02-13",
+   "2023-11-17",
+   "2023-08-09",
+   "2023-05-19"
   ],
   "7751.T": [
    "2026-10-27",
@@ -3101,6 +3064,36 @@
    "2025-07-24",
    "2025-04-23",
    "2025-01-30"
+  ],
+  "8750.T": [
+   "2026-11-12",
+   "2026-08-06",
+   "2026-05-14",
+   "2026-02-13",
+   "2024-02-14",
+   "2023-11-13",
+   "2023-08-10",
+   "2023-05-14"
+  ],
+  "8725.T": [
+   "2026-05-20",
+   "2026-02-13",
+   "2024-02-14",
+   "2023-11-17",
+   "2023-08-08",
+   "2023-05-18",
+   "2023-02-13",
+   "2022-11-18"
+  ],
+  "6501.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-27",
+   "2026-01-28",
+   "2025-10-30",
+   "2025-07-31",
+   "2025-04-27",
+   "2025-01-31"
   ]
  }
 }
