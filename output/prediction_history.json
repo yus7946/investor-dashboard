@@ -18869,6 +18869,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-01",
+      "ticker": "8411.T",
+      "name": "みずほFG",
+      "basePrice": 8218.0,
+      "rangeLow": 8029,
+      "rangeHigh": 8407,
+      "predUpRate": 53.3,
+      "condN": 227,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -27843,6 +27858,42 @@
       "entry": 607,
       "target": 633,
       "stop": 587,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-01",
+      "ticker": "4911.T",
+      "name": "資生堂",
+      "basePrice": 4355.0,
+      "entry": 4300,
+      "target": 4520,
+      "stop": 4135,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-01",
+      "ticker": "4452.T",
+      "name": "花王",
+      "basePrice": 4058.0,
+      "entry": 4031,
+      "target": 4138,
+      "stop": 3951,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-01",
+      "ticker": "8411.T",
+      "name": "みずほFG",
+      "basePrice": 8218.0,
+      "entry": 8124,
+      "target": 8502,
+      "stop": 7841,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
