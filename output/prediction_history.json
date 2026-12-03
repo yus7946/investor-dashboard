@@ -19244,6 +19244,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-02",
+      "ticker": "9501.T",
+      "name": "東京電力HD",
+      "basePrice": 453.5,
+      "rangeLow": 441,
+      "rangeHigh": 466,
+      "predUpRate": 47.4,
+      "condN": 175,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-02",
+      "ticker": "4307.T",
+      "name": "野村総合研究所",
+      "basePrice": 6950.0,
+      "rangeLow": 6785,
+      "rangeHigh": 7115,
+      "predUpRate": 40.6,
+      "condN": 64,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -28491,6 +28521,18 @@
       "entry": 1967,
       "target": 2032,
       "stop": 1918,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-02",
+      "ticker": "9501.T",
+      "name": "東京電力HD",
+      "basePrice": 453.5,
+      "entry": 447,
+      "target": 473,
+      "stop": 428,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
