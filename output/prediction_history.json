@@ -28482,6 +28482,18 @@
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-02",
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "basePrice": 1983.5,
+      "entry": 1967,
+      "target": 2032,
+      "stop": 1918,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
     }
   ]
 }
