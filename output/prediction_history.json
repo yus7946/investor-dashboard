@@ -19559,6 +19559,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "9735.T",
+      "name": "セコム",
+      "basePrice": 7631.0,
+      "rangeLow": 7539,
+      "rangeHigh": 7723,
+      "predUpRate": 50.0,
+      "condN": 54,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
