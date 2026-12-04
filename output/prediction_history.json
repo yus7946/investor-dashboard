@@ -19604,6 +19604,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "9602.T",
+      "name": "東宝",
+      "basePrice": 1921.0,
+      "rangeLow": 1885,
+      "rangeHigh": 1957,
+      "predUpRate": 51.3,
+      "condN": 191,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -29076,6 +29091,18 @@
       "entry": 4318,
       "target": 4538,
       "stop": 4153,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "9602.T",
+      "name": "東宝",
+      "basePrice": 1921.0,
+      "entry": 1903,
+      "target": 1975,
+      "stop": 1849,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
