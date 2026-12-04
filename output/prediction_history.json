@@ -19574,6 +19574,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "basePrice": 2000.0,
+      "rangeLow": 1967,
+      "rangeHigh": 2033,
+      "predUpRate": 45.7,
+      "condN": 234,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "4911.T",
+      "name": "資生堂",
+      "basePrice": 4373.0,
+      "rangeLow": 4263,
+      "rangeHigh": 4483,
+      "predUpRate": 47.5,
+      "condN": 198,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -29022,6 +29052,30 @@
       "entry": 3215,
       "target": 3332,
       "stop": 3127,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "basePrice": 2000.0,
+      "entry": 1984,
+      "target": 2049,
+      "stop": 1935,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "4911.T",
+      "name": "資生堂",
+      "basePrice": 4373.0,
+      "entry": 4318,
+      "target": 4538,
+      "stop": 4153,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
