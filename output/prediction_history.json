@@ -19619,6 +19619,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "7270.T",
+      "name": "SUBARU",
+      "basePrice": 2824.0,
+      "rangeLow": 2765,
+      "rangeHigh": 2883,
+      "predUpRate": 51.0,
+      "condN": 210,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -29103,6 +29118,18 @@
       "entry": 1903,
       "target": 1975,
       "stop": 1849,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-03",
+      "ticker": "7270.T",
+      "name": "SUBARU",
+      "basePrice": 2824.0,
+      "entry": 2794,
+      "target": 2912,
+      "stop": 2705,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
