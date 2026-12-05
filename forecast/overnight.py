@@ -448,8 +448,8 @@ def _paper_backtest(m: pd.DataFrame, panel: pd.DataFrame) -> dict | None:
 def _paper_live(history: dict) -> dict:
     """仮想運用の実績。寄付き後に作った予報の日は、寄付きで買えないので数えない。"""
     allp = history.get("paper") or []
-    rows = [p for p in allp if not p.get("late")]
-    out = {"days": len(rows), "late": len(allp) - len(rows)}
+    rows = [p for p in allp if not p.get("late") and not p.get("x")]
+    out = {"days": len(rows), "late": sum(1 for p in allp if p.get("late")), "invalid": sum(1 for p in allp if p.get("x") and not p.get("late"))}
     if not rows:
         return out
 
@@ -560,6 +560,9 @@ def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None,
     if pend and pd.Timestamp(pend["b"]) < last_date:
         base = pd.Timestamp(pend["b"])
         nxt = panel.loc[panel.date > base, "date"].min()  # 予報後の最初の取引日
+        if str(nxt.date()) != pend.get("d", str(nxt.date())) and not pend.get("x"):
+            # 予報の基準日が古く（前営業日の株価が未取得）、答え合わせが対象日とは別の日の結果と比べることになる
+            pend = {**pend, "x": f"予報の基準日（{pend['b']}）が古く、対象日（{pend['d']}）とは別の日（{nxt.date()}）の結果と比べることになった"}
         rows = panel[panel.date == base].set_index("tk")
         cc_hit = gap_hit = n = gap_n = hc_n = hc_hit = ag_n = ag_hit = 0
         for tk, (pc, pg) in pend["preds"].items():
@@ -600,7 +603,8 @@ def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None,
                 history.setdefault("paper", []).append({
                     "d": str(nxt.date()), "at": pend.get("at"), "picks": pr,
                     "ret": round(float(np.mean([x[1] for x in pr])), 3) if pr else 0.0,
-                    **({"late": True} if (pend.get("at") or "") >= "09:00" else {})})
+                    **({"late": True} if (pend.get("at") or "") >= "09:00" else {}),
+                    **({"x": pend["x"]} if pend.get("x") else {})})
                 history["paper"] = history["paper"][-500:]
             history["days"] = history["days"][-250:]
         history.pop("pending")
@@ -688,6 +692,47 @@ def download(tickers: list[str], period: str = "5y") -> pd.DataFrame:
                        auto_adjust=True, group_by="column", threads=True, progress=False)
 
 
+def _prev_trading_day(target: pd.Timestamp) -> pd.Timestamp:
+    d = target - pd.Timedelta(days=1)
+    while _is_closed(d.date()):
+        d -= pd.Timedelta(days=1)
+    return d
+
+
+def patch_missing_day(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp) -> tuple[pd.DataFrame, int]:
+    """朝の時点でYahooの日足に前営業日の東京の株価がまだ載っていない日がある（2026-11-26・27、12-04に発生。
+    1306.Tの前日分が無いと取引日ごと抜け、前日の東京の値動きを無視した予報になり、答え合わせの日もずれた）。
+    前営業日の日足が欠けていたら、1時間足からその日の始値・高値・安値・終値・出来高を作って補う。補った銘柄数を返す。"""
+    prev = _prev_trading_day(target)
+    jp = [t for t in dict.fromkeys(tickers + [MKT, N225, N225_ETF]) if t in px["Close"].columns]
+    have = px["Close"].reindex([prev])[jp].notna().iloc[0] if prev in px.index else pd.Series(False, index=jp)
+    if have.get(MKT, False) and have.mean() >= 0.5:
+        return px, 0
+    try:
+        h = yf.download(jp, period="5d", interval="60m", auto_adjust=True, group_by="column", progress=False, threads=True)
+        h.index = h.index.tz_convert("Asia/Tokyo")
+        day = h[h.index.tz_localize(None).normalize() == prev]
+    except Exception as e:
+        print(f"  [警告] 前営業日の1時間足を取得できず: {e}")
+        return px, 0
+    if day.empty:
+        return px, 0
+    agg = {"Open": day["Open"].bfill().iloc[0], "High": day["High"].max(), "Low": day["Low"].min(),
+           "Close": day["Close"].ffill().iloc[-1], "Volume": day["Volume"].sum(min_count=1)}
+    if prev not in px.index:
+        px = px.reindex(px.index.append(pd.DatetimeIndex([prev])).sort_values())
+    n = 0
+    for t in jp:
+        if have.get(t, False) or pd.isna(agg["Close"].get(t)):
+            continue
+        for k, v in agg.items():
+            if (k, t) in px.columns:
+                px.loc[prev, (k, t)] = float(v[t])
+        n += 1
+    print(f"  前営業日（{prev.date()}）の日足が欠けていたため、1時間足から{n}銘柄を補完")
+    return px, n
+
+
 def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> list[str]:
     """CMEの先物は米中部17:00（日本時間 冬8:00・夏7:00）に取引が再開すると、Yahooの最新の日足の終値が
     清算値から「いまの価格」に置き換わる。寄付き後に実行すると、前日の終値のつもりで東京時間の値動きを含む価格を
@@ -728,9 +773,16 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     if px is None or px.empty:
         return None
     target = _target_date(now)
+    px, patched = patch_missing_day(px, tickers, target)
     fixed = fix_futures_close(px, target)
     panel, inputs = build_panel(px, tickers, target)
     inputs["futuresFixed"] = fixed  # 点検用: 取引再開後の価格を清算値に置き換えた先物
+    inputs["patchedDay"] = patched  # 点検用: 前営業日の日足を1時間足から補った銘柄数
+    expected_base = _prev_trading_day(target)
+    stale = panel.date.max() < expected_base  # 補っても前営業日の株価が無い → 予報の土台が古い
+    if stale:
+        inputs["staleBase"] = str(panel.date.max().date())
+        print(f"  [警告] 前営業日（{expected_base.date()}）の株価が取得できず、{panel.date.max().date()}の終値を基準にしています（暫定扱い）")
     if inputs["nkdPct"] is None or inputs["spxPct"] is None:
         print("  [警告] 夜間の海外データが取得できないため翌日予報を出しません")
         return None
@@ -770,7 +822,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         with open(HISTORY_PATH, encoding="utf-8") as f:
             history = json.load(f)
     base = str(panel.date.max().date())
-    provisional = not (target.date() == now.date() and (6, 0) <= (now.hour, now.minute) < (15, 30))
+    provisional = stale or not (target.date() == now.date() and (6, 0) <= (now.hour, now.minute) < (15, 30))
     pend = history.get("pending")
     replay = (_replay_pending(px, tickers, pend, panel)
               if pend and pend.get("preds") and pd.Timestamp(pend["b"]) < panel.date.max() else None)
