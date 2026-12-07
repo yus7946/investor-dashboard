@@ -159,22 +159,22 @@
     "theme": "その他"
    }
   ],
-  "4565.T": [
-   {
-    "title": "ネクセラファーマ(株)【4565】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcXdVX1Rwc2dEeFc2TkZYWVFMTXVtU1pBUzVQQzdMTXM2eGxBa2M3em1BUXdtOXlNbEJzaE5fTV9BRFlUTzEyVDlNdmROQ2ZSM2c?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "4452.T": [
    {
     "title": "花王(株)【KAOOY】：株価・株式情報",
     "source": "Yahoo!ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51V05IR1kyZVpHYnJoQVRJWmZyNTZFTy00NkI1NmstYVY0V0xwXzZWaV9NY0FuS08yQ3RRYU5GLXdHM3VtMWVaZnhBS1NFTjl3?oc=5",
     "pubDate": "Sun, 06 Dec 2026 13:06:59 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4565.T": [
+   {
+    "title": "ネクセラファーマ(株)【4565】：株価・株式情報（夜間PTS含む）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcXdVX1Rwc2dEeFc2TkZYWVFMTXVtU1pBUzVQQzdMTXM2eGxBa2M3em1BUXdtOXlNbEJzaE5fTV9BRFlUTzEyVDlNdmROQ2ZSM2c?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -194,16 +194,6 @@
     "title": "セコム(株)【9735】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SVm53bXBQQnpDQWtnYjRwalI5NW5rUTJVNGtZaks3SnV2eFB3cDhDRi02TTdMV0xuVl9oOFNYM3k1VGVXcVN5WlM0dmlFV0E1WFE?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9602.T": [
-   {
-    "title": "東宝(株)【9602】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XeVdvdXBxdFM1bm83RnNiMERYamZteHFPeWhtR2RhVE1TMzB5ZERZLUN1YjZjSjN4RE5CWXJkOURGUktkTGVWOHBmXzhPRzY5c1E?oc=5",
     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
@@ -229,6 +219,16 @@
     "theme": "AI"
    }
   ],
+  "9602.T": [
+   {
+    "title": "東宝(株)【9602】：株価・株式情報（夜間PTS含む）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XeVdvdXBxdFM1bm83RnNiMERYamZteHFPeWhtR2RhVE1TMzB5ZERZLUN1YjZjSjN4RE5CWXJkOURGUktkTGVWOHBmXzhPRzY5c1E?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "5411.T": [
    {
     "title": "ＪＦＥホールディングス(株)【5411】：株価・株式情報（夜間PTS含む）",
@@ -239,11 +239,11 @@
     "theme": "その他"
    }
   ],
-  "4901.T": [
+  "7267.T": [
    {
-    "title": "富士フイルムホールディングス(株)【4901】：株価・株式情報（夜間PTS含む）",
+    "title": "ホンダ【7267】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZEx4b2hOYjNkb19xWU1aMmhLemdVWkRSUldrQWxqVW1SY1k2UDR5c0J2UmRpWTVBZjY1RmpYMVBTTWI5UENQNTRHYl9CNnBJWWc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51QllHdllFUXNVTzNRWkZJdGN5eHVSNmVRbWt0NnFLbmJPNDF5dldtUVlTazQ5NTkxTUhzaG9lRmJRZEVjLUtFU2RWT3ptTzRqUkE?oc=5",
     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
@@ -3097,16 +3097,6 @@
    "2023-10-12",
    "2023-07-13"
   ],
-  "4565.T": [
-   "2026-10-29",
-   "2026-08-06",
-   "2026-02-13",
-   "2025-10-30",
-   "2025-08-07",
-   "2025-05-02",
-   "2025-02-14",
-   "2024-11-01"
-  ],
   "4452.T": [
    "2026-11-04",
    "2026-08-05",
@@ -3116,6 +3106,16 @@
    "2025-08-06",
    "2025-05-08",
    "2025-02-06"
+  ],
+  "4565.T": [
+   "2026-10-29",
+   "2026-08-06",
+   "2026-02-13",
+   "2025-10-30",
+   "2025-08-07",
+   "2025-05-02",
+   "2025-02-14",
+   "2024-11-01"
   ],
   "4307.T": [
    "2026-10-28",
@@ -3137,16 +3137,6 @@
    "2021-11-09",
    "2021-05-13"
   ],
-  "9602.T": [
-   "2026-10-15",
-   "2026-07-15",
-   "2024-01-14",
-   "2023-04-13",
-   "2023-01-11",
-   "2022-10-11",
-   "2022-04-12",
-   "2020-01-13"
-  ],
   "9201.T": [
    "2026-11-01",
    "2026-08-02",
@@ -3167,6 +3157,16 @@
    "2025-05-14",
    "2025-02-06"
   ],
+  "9602.T": [
+   "2026-10-15",
+   "2026-07-15",
+   "2024-01-14",
+   "2023-04-13",
+   "2023-01-11",
+   "2022-10-11",
+   "2022-04-12",
+   "2020-01-13"
+  ],
   "5411.T": [
    "2026-11-05",
    "2026-08-05",
@@ -3177,15 +3177,15 @@
    "2025-05-08",
    "2025-02-06"
   ],
-  "4901.T": [
-   "2026-11-09",
-   "2026-08-06",
-   "2026-05-12",
-   "2026-02-05",
-   "2025-11-06",
+  "7267.T": [
+   "2026-11-10",
+   "2026-08-05",
+   "2026-05-14",
+   "2026-02-10",
+   "2025-11-07",
    "2025-08-06",
-   "2025-05-08",
-   "2025-02-06"
+   "2025-05-13",
+   "2025-02-13"
   ]
  }
 }
