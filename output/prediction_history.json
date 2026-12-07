@@ -19644,11 +19644,11 @@
       "rangeHigh": 15194,
       "predUpRate": 55.6,
       "condN": 72,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 15035.0,
+      "actualReturn": 1.83,
+      "inRange": true,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19659,11 +19659,11 @@
       "rangeHigh": 2248,
       "predUpRate": 41.7,
       "condN": 48,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 2207.0,
+      "actualReturn": 1.1,
+      "inRange": true,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19674,11 +19674,11 @@
       "rangeHigh": 4291,
       "predUpRate": 51.4,
       "condN": 70,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 4181.0,
+      "actualReturn": -1.3,
+      "inRange": true,
+      "wentUp": false
     },
     {
       "baseDate": "2026-12-04",
@@ -19689,11 +19689,11 @@
       "rangeHigh": 7394,
       "predUpRate": 41.5,
       "condN": 65,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 7449.0,
+      "actualReturn": 3.13,
+      "inRange": false,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19704,11 +19704,11 @@
       "rangeHigh": 7880,
       "predUpRate": 51.9,
       "condN": 54,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 7795.0,
+      "actualReturn": 0.1,
+      "inRange": true,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19719,11 +19719,11 @@
       "rangeHigh": 1956,
       "predUpRate": 51.3,
       "condN": 191,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 1867.5,
+      "actualReturn": -2.73,
+      "inRange": false,
+      "wentUp": false
     },
     {
       "baseDate": "2026-12-04",
@@ -19734,11 +19734,11 @@
       "rangeHigh": 3577,
       "predUpRate": 48.9,
       "condN": 184,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 3588.0,
+      "actualReturn": 1.79,
+      "inRange": false,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19749,11 +19749,11 @@
       "rangeHigh": 5698,
       "predUpRate": null,
       "condN": 13,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 5579.0,
+      "actualReturn": -0.36,
+      "inRange": true,
+      "wentUp": false
     },
     {
       "baseDate": "2026-12-04",
@@ -19764,11 +19764,11 @@
       "rangeHigh": 1870,
       "predUpRate": 48.6,
       "condN": 185,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 1863.5,
+      "actualReturn": 1.11,
+      "inRange": true,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19779,11 +19779,11 @@
       "rangeHigh": 4011,
       "predUpRate": 45.7,
       "condN": 46,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 3874.0,
+      "actualReturn": -1.73,
+      "inRange": true,
+      "wentUp": false
     },
     {
       "baseDate": "2026-12-04",
@@ -19794,11 +19794,11 @@
       "rangeHigh": 1869,
       "predUpRate": 50.5,
       "condN": 194,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 1875.5,
+      "actualReturn": 2.26,
+      "inRange": false,
+      "wentUp": true
     },
     {
       "baseDate": "2026-12-04",
@@ -19809,11 +19809,11 @@
       "rangeHigh": 7395,
       "predUpRate": 47.6,
       "condN": 168,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
+      "actualDate": "2026-12-07",
+      "actualClose": 7131.0,
+      "actualReturn": -1.61,
+      "inRange": true,
+      "wentUp": false
     },
     {
       "baseDate": "2026-12-04",
@@ -19824,6 +19824,201 @@
       "rangeHigh": 5197,
       "predUpRate": 52.3,
       "condN": 44,
+      "actualDate": "2026-12-07",
+      "actualClose": 5100.0,
+      "actualReturn": -0.41,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7270.T",
+      "name": "SUBARU",
+      "basePrice": 2844.5,
+      "rangeLow": 2785,
+      "rangeHigh": 2904,
+      "predUpRate": 51.2,
+      "condN": 211,
+      "actualDate": "2026-12-07",
+      "actualClose": 2844.5,
+      "actualReturn": 0.0,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3313.0,
+      "rangeLow": 3270,
+      "rangeHigh": 3356,
+      "predUpRate": 46.0,
+      "condN": 176,
+      "actualDate": "2026-12-07",
+      "actualClose": 3313.0,
+      "actualReturn": 0.0,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "6861.T",
+      "name": "キーエンス",
+      "basePrice": 15400.0,
+      "rangeLow": 15074,
+      "rangeHigh": 15726,
+      "predUpRate": 48.1,
+      "condN": 183,
+      "actualDate": "2026-12-07",
+      "actualClose": 15290.0,
+      "actualReturn": -0.71,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7203.T",
+      "name": "トヨタ自動車",
+      "basePrice": 3474.0,
+      "rangeLow": 3404,
+      "rangeHigh": 3544,
+      "predUpRate": 56.2,
+      "condN": 194,
+      "actualDate": "2026-12-07",
+      "actualClose": 3484.0,
+      "actualReturn": 0.29,
+      "inRange": true,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "6758.T",
+      "name": "ソニーグループ",
+      "basePrice": 4247.0,
+      "rangeLow": 4157,
+      "rangeHigh": 4337,
+      "predUpRate": 48.6,
+      "condN": 181,
+      "actualDate": "2026-12-07",
+      "actualClose": 4237.0,
+      "actualReturn": -0.24,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "4063.T",
+      "name": "信越化学",
+      "basePrice": 5979.0,
+      "rangeLow": 5850,
+      "rangeHigh": 6108,
+      "predUpRate": 48.7,
+      "condN": 187,
+      "actualDate": "2026-12-07",
+      "actualClose": 5707.0,
+      "actualReturn": -4.55,
+      "inRange": false,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "6326.T",
+      "name": "クボタ",
+      "basePrice": 2470.5,
+      "rangeLow": 2416,
+      "rangeHigh": 2525,
+      "predUpRate": 51.6,
+      "condN": 213,
+      "actualDate": "2026-12-07",
+      "actualClose": 2478.5,
+      "actualReturn": 0.32,
+      "inRange": true,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "8035.T",
+      "name": "東京エレクトロン",
+      "basePrice": 8536.0,
+      "rangeLow": 8262,
+      "rangeHigh": 8810,
+      "predUpRate": 52.4,
+      "condN": 164,
+      "actualDate": "2026-12-07",
+      "actualClose": 8335.0,
+      "actualReturn": -2.35,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "6501.T",
+      "name": "日立製作所",
+      "basePrice": 5682.0,
+      "rangeLow": 5540,
+      "rangeHigh": 5824,
+      "predUpRate": 51.8,
+      "condN": 164,
+      "actualDate": "2026-12-07",
+      "actualClose": 5655.0,
+      "actualReturn": -0.48,
+      "inRange": true,
+      "wentUp": false
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "basePrice": 1977.0,
+      "rangeLow": 1945,
+      "rangeHigh": 2009,
+      "predUpRate": 59.7,
+      "condN": 181,
+      "actualDate": "2026-12-07",
+      "actualClose": 1983.0,
+      "actualReturn": 0.3,
+      "inRange": true,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "5108.T",
+      "name": "ブリヂストン",
+      "basePrice": 4367.0,
+      "rangeLow": 4307,
+      "rangeHigh": 4427,
+      "predUpRate": 58.3,
+      "condN": 151,
+      "actualDate": "2026-12-07",
+      "actualClose": 4400.0,
+      "actualReturn": 0.76,
+      "inRange": true,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "4543.T",
+      "name": "テルモ",
+      "basePrice": 2529.0,
+      "rangeLow": 2481,
+      "rangeHigh": 2577,
+      "predUpRate": 53.8,
+      "condN": 184,
+      "actualDate": "2026-12-07",
+      "actualClose": 2548.5,
+      "actualReturn": 0.77,
+      "inRange": true,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "6532.T",
+      "name": "ベイカレント・コンサルティング",
+      "basePrice": 15035.0,
+      "rangeLow": 14597,
+      "rangeHigh": 15473,
+      "predUpRate": 56.2,
+      "condN": 73,
       "actualDate": null,
       "actualClose": null,
       "actualReturn": null,
@@ -19831,7 +20026,112 @@
       "wentUp": null
     },
     {
-      "baseDate": "2026-12-04",
+      "baseDate": "2026-12-07",
+      "ticker": "4565.T",
+      "name": "ネクセラファーマ",
+      "basePrice": 2207.0,
+      "rangeLow": 2141,
+      "rangeHigh": 2273,
+      "predUpRate": 42.9,
+      "condN": 49,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "4307.T",
+      "name": "野村総合研究所",
+      "basePrice": 7449.0,
+      "rangeLow": 7272,
+      "rangeHigh": 7626,
+      "predUpRate": 42.4,
+      "condN": 66,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "9201.T",
+      "name": "日本航空",
+      "basePrice": 3588.0,
+      "rangeLow": 3535,
+      "rangeHigh": 3641,
+      "predUpRate": 49.2,
+      "condN": 185,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "7267.T",
+      "name": "ホンダ",
+      "basePrice": 1875.5,
+      "rangeLow": 1839,
+      "rangeHigh": 1912,
+      "predUpRate": 50.8,
+      "condN": 195,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "9735.T",
+      "name": "セコム",
+      "basePrice": 7795.0,
+      "rangeLow": 7701,
+      "rangeHigh": 7889,
+      "predUpRate": 52.7,
+      "condN": 55,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "4452.T",
+      "name": "花王",
+      "basePrice": 4181.0,
+      "rangeLow": 4126,
+      "rangeHigh": 4236,
+      "predUpRate": 55.1,
+      "condN": 185,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "4523.T",
+      "name": "エーザイ",
+      "basePrice": 5579.0,
+      "rangeLow": 5481,
+      "rangeHigh": 5677,
+      "predUpRate": 54.9,
+      "condN": 175,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
       "ticker": "7270.T",
       "name": "SUBARU",
       "basePrice": 2844.5,
@@ -19846,7 +20146,7 @@
       "wentUp": null
     },
     {
-      "baseDate": "2026-12-04",
+      "baseDate": "2026-12-07",
       "ticker": "9202.T",
       "name": "ANAホールディングス",
       "basePrice": 3313.0,
@@ -19854,156 +20154,6 @@
       "rangeHigh": 3356,
       "predUpRate": 46.0,
       "condN": 176,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "6861.T",
-      "name": "キーエンス",
-      "basePrice": 15400.0,
-      "rangeLow": 15074,
-      "rangeHigh": 15726,
-      "predUpRate": 48.1,
-      "condN": 183,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "7203.T",
-      "name": "トヨタ自動車",
-      "basePrice": 3474.0,
-      "rangeLow": 3404,
-      "rangeHigh": 3544,
-      "predUpRate": 56.2,
-      "condN": 194,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "6758.T",
-      "name": "ソニーグループ",
-      "basePrice": 4247.0,
-      "rangeLow": 4157,
-      "rangeHigh": 4337,
-      "predUpRate": 48.6,
-      "condN": 181,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "4063.T",
-      "name": "信越化学",
-      "basePrice": 5979.0,
-      "rangeLow": 5850,
-      "rangeHigh": 6108,
-      "predUpRate": 48.7,
-      "condN": 187,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "6326.T",
-      "name": "クボタ",
-      "basePrice": 2470.5,
-      "rangeLow": 2416,
-      "rangeHigh": 2525,
-      "predUpRate": 51.6,
-      "condN": 213,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "8035.T",
-      "name": "東京エレクトロン",
-      "basePrice": 8536.0,
-      "rangeLow": 8262,
-      "rangeHigh": 8810,
-      "predUpRate": 52.4,
-      "condN": 164,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "6501.T",
-      "name": "日立製作所",
-      "basePrice": 5682.0,
-      "rangeLow": 5540,
-      "rangeHigh": 5824,
-      "predUpRate": 51.8,
-      "condN": 164,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "6902.T",
-      "name": "デンソー",
-      "basePrice": 1977.0,
-      "rangeLow": 1945,
-      "rangeHigh": 2009,
-      "predUpRate": 59.7,
-      "condN": 181,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "5108.T",
-      "name": "ブリヂストン",
-      "basePrice": 4367.0,
-      "rangeLow": 4307,
-      "rangeHigh": 4427,
-      "predUpRate": 58.3,
-      "condN": 151,
-      "actualDate": null,
-      "actualClose": null,
-      "actualReturn": null,
-      "inRange": null,
-      "wentUp": null
-    },
-    {
-      "baseDate": "2026-12-04",
-      "ticker": "4543.T",
-      "name": "テルモ",
-      "basePrice": 2529.0,
-      "rangeLow": 2481,
-      "rangeHigh": 2577,
-      "predUpRate": 53.8,
-      "condN": 184,
       "actualDate": null,
       "actualClose": null,
       "actualReturn": null,
@@ -26859,9 +27009,9 @@
       "entry": 3384,
       "target": 3520,
       "stop": 3282,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-11-17",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-13",
@@ -27099,9 +27249,9 @@
       "entry": 3380,
       "target": 3514,
       "stop": 3279,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-11-18",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-17",
@@ -27219,9 +27369,9 @@
       "entry": 3358,
       "target": 3490,
       "stop": 3259,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-11-19",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-18",
@@ -27783,9 +27933,9 @@
       "entry": 6952,
       "target": 7228,
       "stop": 6745,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-04",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-24",
@@ -28095,9 +28245,9 @@
       "entry": 3372,
       "target": 3510,
       "stop": 3269,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-01",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-25",
@@ -28299,9 +28449,9 @@
       "entry": 4300,
       "target": 4420,
       "stop": 4210,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-11-30",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-26",
@@ -28503,9 +28653,9 @@
       "entry": 4288,
       "target": 4408,
       "stop": 4198,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-11-30",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-27",
@@ -28731,9 +28881,9 @@
       "entry": 1799,
       "target": 1870,
       "stop": 1746,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-01",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-30",
@@ -28767,9 +28917,9 @@
       "entry": 5974,
       "target": 6185,
       "stop": 5816,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-01",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-30",
@@ -28875,9 +29025,9 @@
       "entry": 3374,
       "target": 3512,
       "stop": 3270,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-01",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-30",
@@ -28899,9 +29049,9 @@
       "entry": 5895,
       "target": 6155,
       "stop": 5700,
-      "status": "waiting",
-      "enteredDate": null,
-      "resolvedDate": null
+      "status": "stop",
+      "enteredDate": "2026-12-07",
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-11-30",
@@ -28959,9 +29109,9 @@
       "entry": 1814,
       "target": 1886,
       "stop": 1760,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-02",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-01",
@@ -28995,9 +29145,9 @@
       "entry": 1844,
       "target": 1917,
       "stop": 1789,
-      "status": "entered",
+      "status": "stop",
       "enteredDate": "2026-12-02",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-01",
@@ -29055,9 +29205,9 @@
       "entry": 8124,
       "target": 8502,
       "stop": 7841,
-      "status": "entered",
+      "status": "stop",
       "enteredDate": "2026-12-03",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-01",
@@ -29151,9 +29301,9 @@
       "entry": 4287,
       "target": 4406,
       "stop": 4198,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-02",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-01",
@@ -29187,9 +29337,9 @@
       "entry": 1803,
       "target": 1874,
       "stop": 1750,
-      "status": "entered",
+      "status": "target",
       "enteredDate": "2026-12-03",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-02",
@@ -29199,9 +29349,9 @@
       "entry": 245,
       "target": 259,
       "stop": 235,
-      "status": "entered",
+      "status": "stop",
       "enteredDate": "2026-12-03",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-02",
@@ -29427,9 +29577,9 @@
       "entry": 438,
       "target": 463,
       "stop": 419,
-      "status": "entered",
+      "status": "stop",
       "enteredDate": "2026-12-04",
-      "resolvedDate": null
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-03",
@@ -29475,8 +29625,8 @@
       "entry": 3215,
       "target": 3332,
       "stop": 3127,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29535,8 +29685,8 @@
       "entry": 1902,
       "target": 1974,
       "stop": 1848,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29547,8 +29697,8 @@
       "entry": 3499,
       "target": 3604,
       "stop": 3421,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29583,8 +29733,8 @@
       "entry": 4191,
       "target": 4301,
       "stop": 4108,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29595,8 +29745,8 @@
       "entry": 7175,
       "target": 7468,
       "stop": 6955,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29619,8 +29769,8 @@
       "entry": 2815,
       "target": 2935,
       "stop": 2725,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29631,9 +29781,9 @@
       "entry": 3291,
       "target": 3377,
       "stop": 3226,
-      "status": "waiting",
-      "enteredDate": null,
-      "resolvedDate": null
+      "status": "stop",
+      "enteredDate": "2026-12-07",
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-04",
@@ -29643,8 +29793,8 @@
       "entry": 15237,
       "target": 15888,
       "stop": 14748,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29679,9 +29829,9 @@
       "entry": 5914,
       "target": 6173,
       "stop": 5720,
-      "status": "waiting",
-      "enteredDate": null,
-      "resolvedDate": null
+      "status": "stop",
+      "enteredDate": "2026-12-07",
+      "resolvedDate": "2026-12-07"
     },
     {
       "baseDate": "2026-12-04",
@@ -29703,8 +29853,8 @@
       "entry": 8399,
       "target": 8946,
       "stop": 7989,
-      "status": "waiting",
-      "enteredDate": null,
+      "status": "entered",
+      "enteredDate": "2026-12-07",
       "resolvedDate": null
     },
     {
@@ -29751,6 +29901,78 @@
       "entry": 2505,
       "target": 2601,
       "stop": 2433,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "9201.T",
+      "name": "日本航空",
+      "basePrice": 3588.0,
+      "entry": 3561,
+      "target": 3668,
+      "stop": 3481,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "7267.T",
+      "name": "ホンダ",
+      "basePrice": 1875.5,
+      "entry": 1857,
+      "target": 1930,
+      "stop": 1803,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "4452.T",
+      "name": "花王",
+      "basePrice": 4181.0,
+      "entry": 4154,
+      "target": 4263,
+      "stop": 4072,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "4523.T",
+      "name": "エーザイ",
+      "basePrice": 5579.0,
+      "entry": 5530,
+      "target": 5727,
+      "stop": 5382,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "7270.T",
+      "name": "SUBARU",
+      "basePrice": 2844.5,
+      "entry": 2815,
+      "target": 2935,
+      "stop": 2725,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3313.0,
+      "entry": 3291,
+      "target": 3377,
+      "stop": 3226,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
