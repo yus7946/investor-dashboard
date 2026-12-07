@@ -19829,6 +19829,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7270.T",
+      "name": "SUBARU",
+      "basePrice": 2844.5,
+      "rangeLow": 2785,
+      "rangeHigh": 2904,
+      "predUpRate": 51.2,
+      "condN": 211,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3313.0,
+      "rangeLow": 3270,
+      "rangeHigh": 3356,
+      "predUpRate": 46.0,
+      "condN": 176,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -29418,6 +29448,30 @@
       "entry": 5524,
       "target": 5721,
       "stop": 5377,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7270.T",
+      "name": "SUBARU",
+      "basePrice": 2844.5,
+      "entry": 2815,
+      "target": 2935,
+      "stop": 2725,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3313.0,
+      "entry": 3291,
+      "target": 3377,
+      "stop": 3226,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
