@@ -159,16 +159,6 @@
     "theme": "その他"
    }
   ],
-  "4452.T": [
-   {
-    "title": "花王(株)【KAOOY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51V05IR1kyZVpHYnJoQVRJWmZyNTZFTy00NkI1NmstYVY0V0xwXzZWaV9NY0FuS08yQ3RRYU5GLXdHM3VtMWVaZnhBS1NFTjl3?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 13:06:59 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "4565.T": [
    {
     "title": "ネクセラファーマ(株)【4565】：株価・株式情報（夜間PTS含む）",
@@ -179,11 +169,31 @@
     "theme": "その他"
    }
   ],
+  "4452.T": [
+   {
+    "title": "花王(株)【KAOOY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51V05IR1kyZVpHYnJoQVRJWmZyNTZFTy00NkI1NmstYVY0V0xwXzZWaV9NY0FuS08yQ3RRYU5GLXdHM3VtMWVaZnhBS1NFTjl3?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 13:06:59 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "4307.T": [
    {
     "title": "(株)野村総合研究所【4307】：株価・株式情報（夜間PTS含む）",
     "source": "Yahoo!ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4cEJWMFNVQXNqWEtpVWpLOFloZ2lRblluTjdFY0Z0aGI0VEp3Y2ZsemN3M09sb2RSd1ZSN0RHc0tzcTRZY2d5TFpJc1VwU29nc3c?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "7267.T": [
+   {
+    "title": "ホンダ【7267】：株価・株式情報（夜間PTS含む）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51QllHdllFUXNVTzNRWkZJdGN5eHVSNmVRbWt0NnFLbmJPNDF5dldtUVlTazQ5NTkxTUhzaG9lRmJRZEVjLUtFU2RWT3ptTzRqUkE?oc=5",
     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
@@ -199,16 +209,6 @@
     "theme": "その他"
    }
   ],
-  "9201.T": [
-   {
-    "title": "日本航空（株）第１回社債型種類株式【92015】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wM1BIWUdEZEZHLV9wRmxFN3Q5akZVTzFSZXhhQTlrLWs5QnlBN1phSjBUY2hyVG9nSnA3NFdJTm9rU241aDR0SjFKVVNfR1BteEpV?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 13:21:48 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "4523.T": [
    {
     "title": "エーザイ(株)【4523】：今の株価の理由は？値動きの背景をAIが解説",
@@ -217,6 +217,16 @@
     "pubDate": "Fri, 04 Dec 2026 06:57:23 GMT",
     "sentiment": "neu",
     "theme": "AI"
+   }
+  ],
+  "9201.T": [
+   {
+    "title": "日本航空（株）第１回社債型種類株式【92015】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wM1BIWUdEZEZHLV9wRmxFN3Q5akZVTzFSZXhhQTlrLWs5QnlBN1phSjBUY2hyVG9nSnA3NFdJTm9rU241aDR0SjFKVVNfR1BteEpV?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 13:21:48 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
    }
   ],
   "9602.T": [
@@ -229,21 +239,11 @@
     "theme": "その他"
    }
   ],
-  "5411.T": [
+  "7832.T": [
    {
-    "title": "ＪＦＥホールディングス(株)【5411】：株価・株式情報（夜間PTS含む）",
+    "title": "(株)バンダイナムコホールディングス【7832】：掲示板",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Kb3lTd2hkWTE1aWJSUDI2UDh6UU95Y3pVNXh6R1hIQVJZc2kxWXNIbWZBM2p1czFyUzNRWnJkaDJDZlJ5eHdsMWl2cjFPTG1ZRnc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "7267.T": [
-   {
-    "title": "ホンダ【7267】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51QllHdllFUXNVTzNRWkZJdGN5eHVSNmVRbWt0NnFLbmJPNDF5dldtUVlTazQ5NTkxTUhzaG9lRmJRZEVjLUtFU2RWT3ptTzRqUkE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FUjk5bG5YSzc4Vjdra0FVUmFPNzVDbWdFRll5blFCc0lRUXpzQjRhX1Q2ZkNrZzF3OXF4R3VZOW5TZTdTUXpXSEdpcFdEbUtMc2Qyd3NvMFpwZw?oc=5",
     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
@@ -362,13 +362,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+13.6%",
-  "benchmark": "+25.9%",
-  "sharpe": "0.36",
+  "annual": "+14.3%",
+  "benchmark": "+25.6%",
+  "sharpe": "0.38",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.9%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.6%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-07 06:27",
@@ -3097,16 +3097,6 @@
    "2023-10-12",
    "2023-07-13"
   ],
-  "4452.T": [
-   "2026-11-04",
-   "2026-08-05",
-   "2026-05-12",
-   "2026-02-05",
-   "2025-11-05",
-   "2025-08-06",
-   "2025-05-08",
-   "2025-02-06"
-  ],
   "4565.T": [
    "2026-10-29",
    "2026-08-06",
@@ -3116,6 +3106,16 @@
    "2025-05-02",
    "2025-02-14",
    "2024-11-01"
+  ],
+  "4452.T": [
+   "2026-11-04",
+   "2026-08-05",
+   "2026-05-12",
+   "2026-02-05",
+   "2025-11-05",
+   "2025-08-06",
+   "2025-05-08",
+   "2025-02-06"
   ],
   "4307.T": [
    "2026-10-28",
@@ -3127,6 +3127,16 @@
    "2025-04-24",
    "2025-01-30"
   ],
+  "7267.T": [
+   "2026-11-10",
+   "2026-08-05",
+   "2026-05-14",
+   "2026-02-10",
+   "2025-11-07",
+   "2025-08-06",
+   "2025-05-13",
+   "2025-02-13"
+  ],
   "9735.T": [
    "2024-02-07",
    "2023-05-10",
@@ -3136,16 +3146,6 @@
    "2022-02-09",
    "2021-11-09",
    "2021-05-13"
-  ],
-  "9201.T": [
-   "2026-11-01",
-   "2026-08-02",
-   "2026-04-29",
-   "2026-02-02",
-   "2025-10-29",
-   "2025-07-29",
-   "2025-05-01",
-   "2025-02-04"
   ],
   "4523.T": [
    "2026-11-10",
@@ -3157,6 +3157,16 @@
    "2025-05-14",
    "2025-02-06"
   ],
+  "9201.T": [
+   "2026-11-01",
+   "2026-08-02",
+   "2026-04-29",
+   "2026-02-02",
+   "2025-10-29",
+   "2025-07-29",
+   "2025-05-01",
+   "2025-02-04"
+  ],
   "9602.T": [
    "2026-10-15",
    "2026-07-15",
@@ -3167,25 +3177,15 @@
    "2022-04-12",
    "2020-01-13"
   ],
-  "5411.T": [
-   "2026-11-05",
+  "7832.T": [
+   "2026-11-09",
    "2026-08-05",
-   "2026-05-07",
    "2026-02-04",
    "2025-11-05",
    "2025-08-04",
-   "2025-05-08",
-   "2025-02-06"
-  ],
-  "7267.T": [
-   "2026-11-10",
-   "2026-08-05",
-   "2026-05-14",
-   "2026-02-10",
-   "2025-11-07",
-   "2025-08-06",
-   "2025-05-13",
-   "2025-02-13"
+   "2025-05-07",
+   "2025-02-04",
+   "2024-11-05"
   ]
  }
 }

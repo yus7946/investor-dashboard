@@ -19799,6 +19799,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "basePrice": 7248.0,
+      "rangeLow": 7101,
+      "rangeHigh": 7395,
+      "predUpRate": 47.6,
+      "condN": 168,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -29352,6 +29367,30 @@
       "entry": 1816,
       "target": 1887,
       "stop": 1763,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "4452.T",
+      "name": "花王",
+      "basePrice": 4219.0,
+      "entry": 4191,
+      "target": 4301,
+      "stop": 4108,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "basePrice": 7248.0,
+      "entry": 7175,
+      "target": 7468,
+      "stop": 6955,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
