@@ -1,6 +1,6 @@
 {
-  "updated": "2026年12月07日 19:14",
-  "updatedAtMs": 1796638497588,
+  "updated": "2026年12月07日 20:50",
+  "updatedAtMs": 1796644246096,
   "updateMode": "light",
   "fetched": 163,
   "universeTotal": 166,
@@ -54,8 +54,8 @@
   "marketOutlook": {
     "spxChangePct": -1.47,
     "spxDate": "2026-12-04",
-    "usdjpy": 160.44,
-    "usdjpyChangePct": -0.31,
+    "usdjpy": 160.38,
+    "usdjpyChangePct": -0.34,
     "condition": "米S&P500が直近下落",
     "topixUpRate": 43.8,
     "n": 219,
@@ -2779,12 +2779,12 @@
     "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
   },
   "marketReport": {
-    "generatedAt": "2026-12-07 19:14",
+    "generatedAt": "2026-12-07 20:50",
     "regime": {
       "n225Vol": 35.0,
       "n225VolTopPct": 9,
       "vix": 21.9,
-      "vixTopPct": 25,
+      "vixTopPct": 24,
       "vixDate": "2026-12-07",
       "n225FromHigh": -15.6,
       "n225Daily10": [
@@ -2977,10 +2977,10 @@
           "label": "VIX（恐怖指数）",
           "group": "level",
           "base": 20.83,
-          "last": 21.85,
+          "last": 21.91,
           "react": -4.22,
-          "since": 1.02,
-          "day": 0.18,
+          "since": 1.08,
+          "day": 0.24,
           "unit": "pt",
           "lastDate": "2026-12-07"
         },
@@ -3001,10 +3001,10 @@
           "label": "ドル円",
           "group": "fx",
           "base": 157.91,
-          "last": 160.44,
+          "last": 160.38,
           "react": 0.35,
-          "since": 1.6,
-          "day": -0.31,
+          "since": 1.56,
+          "day": -0.35,
           "unit": "%",
           "lastDate": "2026-12-07"
         },
