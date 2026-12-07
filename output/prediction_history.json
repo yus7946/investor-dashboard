@@ -19814,6 +19814,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "7751.T",
+      "name": "キヤノン",
+      "basePrice": 5121.0,
+      "rangeLow": 5045,
+      "rangeHigh": 5197,
+      "predUpRate": 52.3,
+      "condN": 44,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -29391,6 +29406,18 @@
       "entry": 7175,
       "target": 7468,
       "stop": 6955,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-04",
+      "ticker": "4523.T",
+      "name": "エーザイ",
+      "basePrice": 5573.0,
+      "entry": 5524,
+      "target": 5721,
+      "stop": 5377,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
