@@ -20204,6 +20204,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "4704.T",
+      "name": "トレンドマイクロ",
+      "basePrice": 8526.0,
+      "rangeLow": 8317,
+      "rangeHigh": 8735,
+      "predUpRate": 46.9,
+      "condN": 49,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
