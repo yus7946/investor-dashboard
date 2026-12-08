@@ -159,16 +159,6 @@
     "theme": "その他"
    }
   ],
-  "7267.T": [
-   {
-    "title": "ホンダ株が急伸、社長人事報道を材料視 他社との連携に関心 | ロイター",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXI1cFF2N2RCVE9kX0I4cjVwLW9lVVU0UTNPaUVWSXMzUC15bjlpejdwNENVdHdtYU93aXA1ODNBdUh4azF1SzFJaWs4aWxlVnhuUUsyVHVhU3Z2dG9LWmtndEczV2psQVdoYXR2eGZwaW5lTm9lbF9MZWtDcTFOd3pnSGd0QQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:44:06 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "4307.T": [
    {
     "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
@@ -187,6 +177,16 @@
     "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
     "sentiment": "pos",
     "theme": "AI"
+   }
+  ],
+  "7267.T": [
+   {
+    "title": "ホンダ株が急伸、社長人事報道を材料視 他社との連携に関心 | ロイター",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXI1cFF2N2RCVE9kX0I4cjVwLW9lVVU0UTNPaUVWSXMzUC15bjlpejdwNENVdHdtYU93aXA1ODNBdUh4azF1SzFJaWs4aWxlVnhuUUsyVHVhU3Z2dG9LWmtndEczV2psQVdoYXR2eGZwaW5lTm9lbF9MZWtDcTFOd3pnSGd0QQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 00:44:06 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
    }
   ],
   "9101.T": [
@@ -229,22 +229,22 @@
     "theme": "その他"
    }
   ],
-  "7270.T": [
-   {
-    "title": "【アナリスト評価】ＳＵＢＡＲＵ、レーティング強気を継続、目標株価3,700円に引上げ（日系中堅証券）(アイフィス株予報)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVXJoVUNVZjBoOHpwakl5MDA4UVMyV2tnaTZ4ampSdDd3Z0JGNVM0ckI5R3o1UUJMSVBSMTFoc0poNHlBYkFJN2JDMjBVUFFPZEp2U2lFN2xOQzhQT0JQT29QQVFEVU5iRUNnS2RhYzlKTzJwcmNBcHh5N0Q3RDR6XzZRZXJSRU0?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 10:04:27 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "9201.T": [
    {
     "title": "日本航空(株)【JAPSY】：株価・株式情報",
     "source": "Yahoo!ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMEEtbHBKUXVDNVRQWTdxdDFYNkg3QmtyOTdxU2hGOGhieEVtTjlrNk00a2sySnBBVVBaM3NMVC1nazhPR0VPeVdpbHdraS1U?oc=5",
     "pubDate": "Sat, 05 Dec 2026 20:22:27 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "7270.T": [
+   {
+    "title": "【アナリスト評価】ＳＵＢＡＲＵ、レーティング強気を継続、目標株価3,700円に引上げ（日系中堅証券）(アイフィス株予報)",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVXJoVUNVZjBoOHpwakl5MDA4UVMyV2tnaTZ4ampSdDd3Z0JGNVM0ckI5R3o1UUJMSVBSMTFoc0poNHlBYkFJN2JDMjBVUFFPZEp2U2lFN2xOQzhQT0JQT29QQVFEVU5iRUNnS2RhYzlKTzJwcmNBcHh5N0Q3RDR6XzZRZXJSRU0?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 10:04:27 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -349,13 +349,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+12.5%",
-  "benchmark": "+25.1%",
-  "sharpe": "0.33",
-  "dd": "-34.7%",
+  "annual": "+12.8%",
+  "benchmark": "+25.3%",
+  "sharpe": "0.34",
+  "dd": "-34.4%",
   "winrate": "52.2%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.1%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.3%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-08 08:43",
@@ -3111,16 +3111,6 @@
    "2023-10-12",
    "2023-07-13"
   ],
-  "7267.T": [
-   "2026-11-10",
-   "2026-08-05",
-   "2026-05-14",
-   "2026-02-10",
-   "2025-11-07",
-   "2025-08-06",
-   "2025-05-13",
-   "2025-02-13"
-  ],
   "4307.T": [
    "2026-10-28",
    "2026-07-29",
@@ -3140,6 +3130,16 @@
    "2025-05-02",
    "2025-02-14",
    "2024-11-01"
+  ],
+  "7267.T": [
+   "2026-11-10",
+   "2026-08-05",
+   "2026-05-14",
+   "2026-02-10",
+   "2025-11-07",
+   "2025-08-06",
+   "2025-05-13",
+   "2025-02-13"
   ],
   "9101.T": [
    "2026-11-04",
@@ -3181,16 +3181,6 @@
    "2025-01-31",
    "2024-10-27"
   ],
-  "7270.T": [
-   "2026-11-09",
-   "2026-08-05",
-   "2026-05-15",
-   "2026-02-05",
-   "2025-11-09",
-   "2025-08-06",
-   "2025-05-14",
-   "2025-02-06"
-  ],
   "9201.T": [
    "2026-11-01",
    "2026-08-02",
@@ -3200,6 +3190,16 @@
    "2025-07-29",
    "2025-05-01",
    "2025-02-04"
+  ],
+  "7270.T": [
+   "2026-11-09",
+   "2026-08-05",
+   "2026-05-15",
+   "2026-02-05",
+   "2025-11-09",
+   "2025-08-06",
+   "2025-05-14",
+   "2025-02-06"
   ]
  }
 }
