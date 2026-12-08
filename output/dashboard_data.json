@@ -1,6 +1,6 @@
 {
-  "updated": "2026年12月08日 16:06",
-  "updatedAtMs": 1796713574611,
+  "updated": "2026年12月08日 21:07",
+  "updatedAtMs": 1796731670725,
   "updateMode": "light",
   "fetched": 163,
   "universeTotal": 166,
@@ -54,8 +54,8 @@
   "marketOutlook": {
     "spxChangePct": -1.02,
     "spxDate": "2026-12-07",
-    "usdjpy": 160.41,
-    "usdjpyChangePct": -0.21,
+    "usdjpy": 160.63,
+    "usdjpyChangePct": -0.07,
     "condition": "米S&P500が直近下落",
     "topixUpRate": 43.8,
     "n": 219,
@@ -2806,13 +2806,13 @@
     "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
   },
   "marketReport": {
-    "generatedAt": "2026-12-08 16:06",
+    "generatedAt": "2026-12-08 21:07",
     "regime": {
       "n225Vol": 34.2,
       "n225VolTopPct": 10,
-      "vix": 23.3,
-      "vixTopPct": 20,
-      "vixDate": "2026-12-07",
+      "vix": 22.2,
+      "vixTopPct": 23,
+      "vixDate": "2026-12-08",
       "n225FromHigh": -15.1,
       "n225Daily10": [
         -2.8,
@@ -3004,12 +3004,12 @@
           "label": "VIX（恐怖指数）",
           "group": "level",
           "base": 20.83,
-          "last": 23.26,
+          "last": 22.19,
           "react": -4.22,
-          "since": 2.43,
-          "day": 1.59,
+          "since": 1.36,
+          "day": -1.07,
           "unit": "pt",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "^TNX",
@@ -3028,10 +3028,10 @@
           "label": "ドル円",
           "group": "fx",
           "base": 157.91,
-          "last": 160.41,
+          "last": 160.62,
           "react": 0.35,
-          "since": 1.58,
-          "day": -0.2,
+          "since": 1.71,
+          "day": -0.07,
           "unit": "%",
           "lastDate": "2026-12-08"
         },
@@ -3845,7 +3845,7 @@
           "ccAgree": 62.3,
           "gap": 70.7,
           "title": "VIX（米国の恐怖指数）",
-          "value": 23.3
+          "value": 22.2
         }
       },
       "table": {
@@ -5561,7 +5561,7 @@
       "divPerShare": 200.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 2.58,
-      "per": 13.8,
+      "per": 13.4,
       "pbr": 1.72,
       "roe": 13.1,
       "rsi": 51.4,
@@ -6043,7 +6043,7 @@
       "dividendYield": 1.25,
       "per": 16.5,
       "pbr": 1.73,
-      "roe": 13.3,
+      "roe": 11.0,
       "rsi": 48.4,
       "vol": 0.3604,
       "inTop": false,
