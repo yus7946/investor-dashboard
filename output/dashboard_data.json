@@ -1,6 +1,6 @@
 {
-  "updated": "2026年12月08日 22:29",
-  "updatedAtMs": 1796736556707,
+  "updated": "2026年12月08日 23:45",
+  "updatedAtMs": 1796741154974,
   "updateMode": "light",
   "fetched": 163,
   "universeTotal": 166,
@@ -52,13 +52,13 @@
     "source": "TOPIX連動ETF(1306.T)終値と200日移動平均から判定"
   },
   "marketOutlook": {
-    "spxChangePct": -1.02,
-    "spxDate": "2026-12-07",
-    "usdjpy": 160.64,
+    "spxChangePct": 0.49,
+    "spxDate": "2026-12-08",
+    "usdjpy": 160.65,
     "usdjpyChangePct": -0.06,
-    "condition": "米S&P500が直近下落",
-    "topixUpRate": 43.8,
-    "n": 219,
+    "condition": "米S&P500が直近上昇",
+    "topixUpRate": 65.5,
+    "n": 264,
     "regime": "bull",
     "basis": "過去2年で「米国市場が上昇/下落した翌営業日に東京(TOPIX ETF)が上昇した割合」を実際に集計。統計的傾向であり将来を保証しません。出典: Yahoo Finance価格データ。"
   },
@@ -2806,12 +2806,12 @@
     "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
   },
   "marketReport": {
-    "generatedAt": "2026-12-08 22:29",
+    "generatedAt": "2026-12-08 23:45",
     "regime": {
       "n225Vol": 34.2,
       "n225VolTopPct": 10,
-      "vix": 22.2,
-      "vixTopPct": 23,
+      "vix": 22.5,
+      "vixTopPct": 22,
       "vixDate": "2026-12-08",
       "n225FromHigh": -15.1,
       "n225Daily10": [
@@ -2884,130 +2884,130 @@
           "label": "米S&P500",
           "group": "us",
           "base": 7568.92,
-          "last": 7222.54,
+          "last": 7257.96,
           "react": 1.58,
-          "since": -4.58,
-          "day": -1.02,
+          "since": -4.11,
+          "day": 0.49,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "^IXIC",
           "label": "米ナスダック",
           "group": "us",
           "base": 25372.01,
-          "last": 23826.04,
+          "last": 24007.6,
           "react": 1.44,
-          "since": -6.09,
-          "day": -1.49,
+          "since": -5.38,
+          "day": 0.76,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "^SOX",
           "label": "米半導体(SOX)",
           "group": "us",
           "base": 10600.4,
-          "last": 8991.85,
+          "last": 9032.48,
           "react": -3.13,
-          "since": -15.17,
-          "day": -3.96,
+          "since": -14.79,
+          "day": 0.45,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "^RUT",
           "label": "米小型株(ラッセル2000)",
           "group": "us",
           "base": 2812.45,
-          "last": 2725.26,
+          "last": 2728.74,
           "react": 1.58,
-          "since": -3.1,
-          "day": -1.72,
+          "since": -2.98,
+          "day": 0.13,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "XLF",
           "label": "米金融",
           "group": "sector",
           "base": 57.19,
-          "last": 56.25,
+          "last": 56.15,
           "react": 3.51,
-          "since": -1.64,
-          "day": -0.35,
+          "since": -1.82,
+          "day": -0.18,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "XLE",
           "label": "米エネルギー",
           "group": "sector",
           "base": 66.68,
-          "last": 62.49,
+          "last": 62.69,
           "react": -4.74,
-          "since": -6.28,
-          "day": -0.67,
+          "since": -5.98,
+          "day": 0.32,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "XLV",
           "label": "米ヘルスケア",
           "group": "sector",
           "base": 184.02,
-          "last": 185.34,
+          "last": 185.56,
           "react": 3.06,
-          "since": 0.72,
-          "day": -0.02,
+          "since": 0.84,
+          "day": 0.12,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "XLI",
           "label": "米資本財",
           "group": "sector",
           "base": 171.32,
-          "last": 166.91,
+          "last": 165.77,
           "react": -1.09,
-          "since": -2.57,
-          "day": -2.19,
+          "since": -3.24,
+          "day": -0.68,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "XLK",
           "label": "米テクノロジー",
           "group": "sector",
           "base": 176.51,
-          "last": 157.23,
+          "last": 159.43,
           "react": -0.01,
-          "since": -10.92,
-          "day": -2.23,
+          "since": -9.68,
+          "day": 1.4,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "ITA",
           "label": "米防衛・航空",
           "group": "sector",
           "base": 72.06,
-          "last": 71.94,
+          "last": 71.28,
           "react": -1.54,
-          "since": -0.16,
-          "day": -1.68,
+          "since": -1.08,
+          "day": -0.92,
           "unit": "%",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "^VIX",
           "label": "VIX（恐怖指数）",
           "group": "level",
           "base": 20.83,
-          "last": 22.19,
+          "last": 22.46,
           "react": -4.22,
-          "since": 1.36,
-          "day": -1.07,
+          "since": 1.63,
+          "day": -0.8,
           "unit": "pt",
           "lastDate": "2026-12-08"
         },
@@ -3016,22 +3016,22 @@
           "label": "米10年金利",
           "group": "level",
           "base": 4.95,
-          "last": 5.0,
+          "last": 4.98,
           "react": -0.06,
-          "since": 0.05,
+          "since": 0.03,
           "day": -0.02,
           "unit": "pt",
-          "lastDate": "2026-12-07"
+          "lastDate": "2026-12-08"
         },
         {
           "symbol": "JPY=X",
           "label": "ドル円",
           "group": "fx",
           "base": 157.91,
-          "last": 160.64,
+          "last": 160.65,
           "react": 0.35,
           "since": 1.73,
-          "day": -0.06,
+          "day": -0.05,
           "unit": "%",
           "lastDate": "2026-12-08"
         },
@@ -3845,7 +3845,7 @@
           "ccAgree": 62.3,
           "gap": 70.7,
           "title": "VIX（米国の恐怖指数）",
-          "value": 22.2
+          "value": 22.5
         }
       },
       "table": {
