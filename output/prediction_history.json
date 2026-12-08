@@ -20189,6 +20189,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "5411.T",
+      "name": "JFEホールディングス",
+      "basePrice": 1851.5,
+      "rangeLow": 1825,
+      "rangeHigh": 1878,
+      "predUpRate": 51.7,
+      "condN": 178,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -30027,6 +30042,18 @@
       "entry": 6871,
       "target": 7092,
       "stop": 6705,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-07",
+      "ticker": "5411.T",
+      "name": "JFEホールディングス",
+      "basePrice": 1851.5,
+      "entry": 1838,
+      "target": 1892,
+      "stop": 1798,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null

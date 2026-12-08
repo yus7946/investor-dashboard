@@ -151,22 +151,12 @@
  "news_by_ticker": {
   "6532.T": [
    {
-    "title": "【アナリスト評価】ベイカレント、レーティング強気を継続、目標株価16,000円に引上げ（米系大手証券）(アイフィス株予報)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2VkUUZqdXBKUXNCVWgyX3pWVWhRWElSSDhHZUhSSDQtUVVRVi14WVVoeEdZNXF4T3pNREFQLWN0ZVhvbUtVMzF1U3NXc1pDQjJ6cGhzaE0yWVZLN3hTdG5aVHlmOTBTYlBiUU9kZ2NMRlhfREdseDNyZjFnQTNyMFlBRDhfSTQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 12:14:16 GMT",
+    "title": "株式会社ベイカレントとオフィシャルパートナー契約締結のお知らせ ニュース 東京サントリーサンゴリアス",
+    "source": "サントリーホールディングス",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfZGhicUhORHl3SUJNSGs3X0VnTTdKeW1uZFhtR29FcGt6Y3k2YkhoZ0RrZHV6YUxlSDB0Ny1uTlVWLUpibVZLNm93RGlXenRUQ1htNEFfeUU2M3RVTExuWE83NGtMYTQ4b3lSYnlZTUdlNWJmaFhLMDJlcHZWdw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:25:02 GMT",
     "sentiment": "neu",
     "theme": "その他"
-   }
-  ],
-  "4307.T": [
-   {
-    "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
-    "source": "Nomura Research Inst",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNmYtUGd5SF9HZTBDdEFqaWNOd29vYVBfSFRuZ0NUQjJSQ1ZCaVhsR3lSeXlJTTVVV0E5QWhZdE9mZ3R1UWRCMDRqVkFrYmxLOW8yNlVXNDVzR0g5?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 02:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "AI"
    }
   ],
   "4565.T": [
@@ -176,6 +166,16 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xUm9UOEVYek5CQjdDbDE1UkE5UlYwNFcyazBvbnpxV09uZy1qdU4wUG1OYUZXaF9zcWZJTVZucWNDcmlXWXB5TVNyWUtOMXVXSDJlTEgtWlFTUQ?oc=5",
     "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
     "sentiment": "pos",
+    "theme": "AI"
+   }
+  ],
+  "4307.T": [
+   {
+    "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
+    "source": "Nomura Research Inst",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNmYtUGd5SF9HZTBDdEFqaWNOd29vYVBfSFRuZ0NUQjJSQ1ZCaVhsR3lSeXlJTTVVV0E5QWhZdE9mZ3R1UWRCMDRqVkFrYmxLOW8yNlVXNDVzR0g5?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 02:00:00 GMT",
+    "sentiment": "neu",
     "theme": "AI"
    }
   ],
@@ -219,16 +219,6 @@
     "theme": "その他"
    }
   ],
-  "4507.T": [
-   {
-    "title": "塩野義製薬、F2Gを一時金1,276億円で完全子会社化 抗真菌薬の全世界の権利を獲得（ビジネス＋IT）",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLOE1kZnhFbVlvRkl2clNqVjl5NDlQS1lfYUt0eURHNTlZelRodHFkMDFPTzR4c3FvcEZiaTdHNnI1V0kzYndTejZkcGthSTNMdmJ1Ymo4MzZ0VUlGLW5EMHNsalgzdU9hdTdtcDFPb1c3bzhkU3JSLWNZTjUtcG8?oc=5",
-    "pubDate": "Tue, 01 Dec 2026 01:55:06 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "9201.T": [
    {
     "title": "日本航空(株)【JAPSY】：株価・株式情報",
@@ -239,12 +229,22 @@
     "theme": "その他"
    }
   ],
-  "7270.T": [
+  "4507.T": [
    {
-    "title": "【アナリスト評価】ＳＵＢＡＲＵ、レーティング強気を継続、目標株価3,700円に引上げ（日系中堅証券）(アイフィス株予報)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVXJoVUNVZjBoOHpwakl5MDA4UVMyV2tnaTZ4ampSdDd3Z0JGNVM0ckI5R3o1UUJMSVBSMTFoc0poNHlBYkFJN2JDMjBVUFFPZEp2U2lFN2xOQzhQT0JQT29QQVFEVU5iRUNnS2RhYzlKTzJwcmNBcHh5N0Q3RDR6XzZRZXJSRU0?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 10:04:27 GMT",
+    "title": "塩野義製薬、F2Gを一時金1,276億円で完全子会社化 抗真菌薬の全世界の権利を獲得（ビジネス＋IT）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLOE1kZnhFbVlvRkl2clNqVjl5NDlQS1lfYUt0eURHNTlZelRodHFkMDFPTzR4c3FvcEZiaTdHNnI1V0kzYndTejZkcGthSTNMdmJ1Ymo4MzZ0VUlGLW5EMHNsalgzdU9hdTdtcDFPb1c3bzhkU3JSLWNZTjUtcG8?oc=5",
+    "pubDate": "Tue, 01 Dec 2026 01:55:06 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "5411.T": [
+   {
+    "title": "JFEホールディングス株を2024年1月から100株、累計配当2万7000円。特定口座との差は配当1回分より大きい（LIMO）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV3E1UzNCa2hoNGZPSG9SRFctb095RGRkWE1MVjJ2WHFNeWJqbzZOMkd2MWh0TVl4dV9Rc1R4ZU5JenBzcFdpQm9laE9uYm0xb2VMY1pNVElGejFwNDhWRG9YaXdZSFZYOXpMaFc5ZlBFZ01ZOFJGNFNEeHhjRkU?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:10:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -349,13 +349,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+12.8%",
-  "benchmark": "+25.3%",
+  "annual": "+13.0%",
+  "benchmark": "+25.5%",
   "sharpe": "0.34",
-  "dd": "-34.4%",
+  "dd": "-34.2%",
   "winrate": "52.2%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.3%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-08 08:43",
@@ -3111,16 +3111,6 @@
    "2023-10-12",
    "2023-07-13"
   ],
-  "4307.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-24",
-   "2026-01-29",
-   "2025-10-29",
-   "2025-07-28",
-   "2025-04-24",
-   "2025-01-30"
-  ],
   "4565.T": [
    "2026-10-29",
    "2026-08-06",
@@ -3130,6 +3120,16 @@
    "2025-05-02",
    "2025-02-14",
    "2024-11-01"
+  ],
+  "4307.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-24",
+   "2026-01-29",
+   "2025-10-29",
+   "2025-07-28",
+   "2025-04-24",
+   "2025-01-30"
   ],
   "7267.T": [
    "2026-11-10",
@@ -3171,16 +3171,6 @@
    "2025-05-08",
    "2025-02-06"
   ],
-  "4507.T": [
-   "2026-10-28",
-   "2026-08-03",
-   "2026-01-29",
-   "2025-10-27",
-   "2025-07-28",
-   "2025-05-12",
-   "2025-01-31",
-   "2024-10-27"
-  ],
   "9201.T": [
    "2026-11-01",
    "2026-08-02",
@@ -3191,14 +3181,24 @@
    "2025-05-01",
    "2025-02-04"
   ],
-  "7270.T": [
-   "2026-11-09",
+  "4507.T": [
+   "2026-10-28",
+   "2026-08-03",
+   "2026-01-29",
+   "2025-10-27",
+   "2025-07-28",
+   "2025-05-12",
+   "2025-01-31",
+   "2024-10-27"
+  ],
+  "5411.T": [
+   "2026-11-05",
    "2026-08-05",
-   "2026-05-15",
-   "2026-02-05",
-   "2025-11-09",
-   "2025-08-06",
-   "2025-05-14",
+   "2026-05-07",
+   "2026-02-04",
+   "2025-11-05",
+   "2025-08-04",
+   "2025-05-08",
    "2025-02-06"
   ]
  }
