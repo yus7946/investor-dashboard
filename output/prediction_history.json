@@ -20549,6 +20549,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-08",
+      "ticker": "3765.T",
+      "name": "ガンホー・オンライン・エンターテイメント",
+      "basePrice": 2642.0,
+      "rangeLow": 2600,
+      "rangeHigh": 2684,
+      "predUpRate": 44.1,
+      "condN": 179,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -30600,6 +30615,18 @@
       "entry": 2662,
       "target": 2795,
       "stop": 2562,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-08",
+      "ticker": "3765.T",
+      "name": "ガンホー・オンライン・エンターテイメント",
+      "basePrice": 2642.0,
+      "entry": 2621,
+      "target": 2705,
+      "stop": 2558,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
