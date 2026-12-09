@@ -20519,6 +20519,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-08",
+      "ticker": "3659.T",
+      "name": "ネクソン",
+      "basePrice": 3334.0,
+      "rangeLow": 3254,
+      "rangeHigh": 3414,
+      "predUpRate": 50.0,
+      "condN": 166,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-08",
+      "ticker": "2432.T",
+      "name": "ディー・エヌ・エー",
+      "basePrice": 2695.5,
+      "rangeLow": 2629,
+      "rangeHigh": 2762,
+      "predUpRate": 47.1,
+      "condN": 191,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -30558,6 +30588,18 @@
       "entry": 1838,
       "target": 1892,
       "stop": 1798,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-08",
+      "ticker": "2432.T",
+      "name": "ディー・エヌ・エー",
+      "basePrice": 2695.5,
+      "entry": 2662,
+      "target": 2795,
+      "stop": 2562,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
