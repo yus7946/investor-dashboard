@@ -229,16 +229,6 @@
     "theme": "その他"
    }
   ],
-  "3765.T": [
-   {
-    "title": "SON Financial、ガンホー・オンライン・エンターテイメント株22.58％のソニー・ミュージックエンタテインメントへの売却を完了",
-    "source": "Tokyo Brief",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG5RRlF0T0pLTlZ2Rl92S3Z2OTlIRUNBYmpqTnk4Wjk3MlU4LUZ5UzNoWlhsd3Y4bFhiRnlDcmw3SEdiaVJxdlV6cHNISXo4UmcyRDRBWG5ibFdvaU9SWjhTZTFYUGVxa2FQM3NON3NFajBZUE0zTFprbkRGREtxVUJReEJsaXd5MXlDQzN0Y0dhckhBeWl2Ymw4MzVObEVVeHdN?oc=5",
-    "pubDate": "Wed, 09 Dec 2026 10:51:56 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "7267.T": [
    {
     "title": "【ヤフコメで話題】「ホンダの高配当株に対する評価」「自動車業界の将来性と投資判断」 - NISA人気銘柄としてのホンダ株を巡る議論",
@@ -247,6 +237,16 @@
     "pubDate": "Thu, 10 Dec 2026 04:16:22 GMT",
     "sentiment": "pos",
     "theme": "自動車"
+   }
+  ],
+  "7751.T": [
+   {
+    "title": "キヤノンPPS、長尺給紙オプション接続の高速IJ機の見学・実機検証受付中",
+    "source": "印刷ジャーナルDIGITAL",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZUQ5LW5nSmV5cjNCMUQxYjg3S21lNXo1NzZrU1FISXRWZUlsTTZEal85MXlrWmwtOTVhdlpnQzlsM1k5bXk5N2QxVzB2aXJBVi1DdC0yRnBfUFpzMHdiTkFXdw?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 01:51:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
    }
   ]
  },
@@ -353,12 +353,12 @@
  },
  "backtest": {
   "annual": "+14.8%",
-  "benchmark": "+25.9%",
+  "benchmark": "+25.8%",
   "sharpe": "0.39",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.9%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.8%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-10 09:45",
@@ -3214,16 +3214,6 @@
    "2021-11-09",
    "2021-05-13"
   ],
-  "3765.T": [
-   "2026-11-12",
-   "2026-08-06",
-   "2026-05-07",
-   "2026-02-13",
-   "2025-11-06",
-   "2025-08-07",
-   "2025-05-08",
-   "2025-02-13"
-  ],
   "7267.T": [
    "2026-11-10",
    "2026-08-05",
@@ -3233,6 +3223,16 @@
    "2025-08-06",
    "2025-05-13",
    "2025-02-13"
+  ],
+  "7751.T": [
+   "2026-10-27",
+   "2026-07-26",
+   "2026-04-23",
+   "2026-01-29",
+   "2025-10-27",
+   "2025-07-24",
+   "2025-04-23",
+   "2025-01-30"
   ]
  }
 }

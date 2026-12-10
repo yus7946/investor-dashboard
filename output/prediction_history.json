@@ -20879,6 +20879,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-09",
+      "ticker": "7751.T",
+      "name": "キヤノン",
+      "basePrice": 5055.0,
+      "rangeLow": 4980,
+      "rangeHigh": 5130,
+      "predUpRate": null,
+      "condN": 9,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
