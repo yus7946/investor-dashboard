@@ -199,16 +199,6 @@
     "theme": "その他"
    }
   ],
-  "9735.T": [
-   {
-    "title": "セコム(株)【9735】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWHVHeG9XU2xiYjEwbHE5alM1N3BrcEpKMUFqeW5fMTZkVllKb3VlRHZlUURKT3dheXdPd3UxenJSV3huMTJtWDFBZXNLZExCVkNSTlhKRlNhNXJE?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "5411.T": [
    {
     "title": "JFEホールディングス株を2024年1月から100株、累計配当2万7000円。特定口座との差は配当1回分より大きい（LIMO）",
@@ -229,6 +219,16 @@
     "theme": "その他"
    }
   ],
+  "9735.T": [
+   {
+    "title": "セコム(株)【9735】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWHVHeG9XU2xiYjEwbHE5alM1N3BrcEpKMUFqeW5fMTZkVllKb3VlRHZlUURKT3dheXdPd3UxenJSV3huMTJtWDFBZXNLZExCVkNSTlhKRlNhNXJE?oc=5",
+    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "3765.T": [
    {
     "title": "SON Financial、ガンホー・オンライン・エンターテイメント株22.58％のソニー・ミュージックエンタテインメントへの売却を完了",
@@ -241,12 +241,12 @@
   ],
   "7267.T": [
    {
-    "title": "ホンダ株が急伸、社長人事報道を材料視 他社との連携に関心 | ロイター",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNXI1cFF2N2RCVE9kX0I4cjVwLW9lVVU0UTNPaUVWSXMzUC15bjlpejdwNENVdHdtYU93aXA1ODNBdUh4azF1SzFJaWs4aWxlVnhuUUsyVHVhU3Z2dG9LWmtndEczV2psQVdoYXR2eGZwaW5lTm9lbF9MZWtDcTFOd3pnSGd0QQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:44:06 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
+    "title": "【ヤフコメで話題】「ホンダの高配当株に対する評価」「自動車業界の将来性と投資判断」 - NISA人気銘柄としてのホンダ株を巡る議論",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BbnRpUmV3bnJhNFJBdUhDX0NJRWxONUhTN3V0THNYMWRZMXVsNHR1UTdBWFc0T2tXVlh4WU5GRTVDRHBXTVlDZnhHam1sbTRIRDM2bDZsRVJHWEhDZVdBM0xUSS1HS0ROQTlienZXemZWNGF5SkxjSTJFTlFheW8?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 04:16:22 GMT",
+    "sentiment": "pos",
+    "theme": "自動車"
    }
   ]
  },
@@ -315,10 +315,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 10,
+   "mentions": 9,
    "pos": 2,
    "neg": 0,
-   "prevMentions": 10
+   "prevMentions": 9
+  },
+  {
+   "theme": "自動車",
+   "mentions": 1,
+   "pos": 1,
+   "neg": 0,
+   "prevMentions": 1
   }
  ],
  "flow": {
@@ -346,12 +353,12 @@
  },
  "backtest": {
   "annual": "+14.8%",
-  "benchmark": "+25.6%",
+  "benchmark": "+25.9%",
   "sharpe": "0.39",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.6%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.9%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-10 09:45",
@@ -3177,16 +3184,6 @@
    "2025-05-08",
    "2025-02-06"
   ],
-  "9735.T": [
-   "2024-02-07",
-   "2023-05-10",
-   "2023-02-08",
-   "2022-11-09",
-   "2022-05-11",
-   "2022-02-09",
-   "2021-11-09",
-   "2021-05-13"
-  ],
   "5411.T": [
    "2026-11-05",
    "2026-08-05",
@@ -3206,6 +3203,16 @@
    "2025-05-02",
    "2025-02-14",
    "2024-11-01"
+  ],
+  "9735.T": [
+   "2024-02-07",
+   "2023-05-10",
+   "2023-02-08",
+   "2022-11-09",
+   "2022-05-11",
+   "2022-02-09",
+   "2021-11-09",
+   "2021-05-13"
   ],
   "3765.T": [
    "2026-11-12",
