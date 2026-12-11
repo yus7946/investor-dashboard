@@ -22123,6 +22123,15 @@
       "spxUp": true,
       "predUpRate": 65.4,
       "n": 266,
+      "actualDate": "2026-12-10",
+      "topixReturn": 0.79,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-10",
+      "spxUp": false,
+      "predUpRate": 43.4,
+      "n": 219,
       "actualDate": null,
       "topixReturn": null,
       "wentUp": null
@@ -31737,6 +31746,30 @@
       "entry": 3521,
       "target": 3626,
       "stop": 3442,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-10",
+      "ticker": "6532.T",
+      "name": "ベイカレント・コンサルティング",
+      "basePrice": 14285.0,
+      "entry": 14077,
+      "target": 14910,
+      "stop": 13452,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-10",
+      "ticker": "3659.T",
+      "name": "ネクソン",
+      "basePrice": 3366.0,
+      "entry": 3326,
+      "target": 3486,
+      "stop": 3206,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
