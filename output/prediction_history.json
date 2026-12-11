@@ -21254,6 +21254,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-10",
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "basePrice": 1974.5,
+      "rangeLow": 1942,
+      "rangeHigh": 2007,
+      "predUpRate": null,
+      "condN": 2,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [

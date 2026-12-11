@@ -159,16 +159,6 @@
     "theme": "その他"
    }
   ],
-  "4307.T": [
-   {
-    "title": "野村総合研究所株が上場来高値 ソフトウエア関連株に買い",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVXRQOHVhU2ZsZ1N2cjFUVUtSVzA2MERCX3E4RU1Jb1MwOWFsYnkxSjlKVEUwSzdZYXA2SzNvazZpLVZYc2hIM3FvN2tXb1NmdzNyS0lZNEJzSDVKRjRGemRKbTZHVURveTBVOQ?oc=5",
-    "pubDate": "Wed, 09 Dec 2026 05:18:16 GMT",
-    "sentiment": "pos",
-    "theme": "その他"
-   }
-  ],
   "3659.T": [
    {
     "title": "【アナリスト評価】ネクソン、レーティング中立を据置き、目標株価3,400円に引上げ（米系大手証券）(アイフィス株予報)",
@@ -181,10 +171,21 @@
   ],
   "9202.T": [
    {
-    "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
-    "source": "The Wall Street Journal",
-    "url": "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?siteid=yhoof2&yptr=yahoo",
-    "sentiment": "neu",
+    "title": "ANAHDなど空運株が安い 対中関係悪化で訪日客減の連想",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoNlJsNTlLbVV5Mk9GYmQyVXp0anNneThUcW5jd282VkFnTkFWUWc2X1cwa2tZdEF5NjFkSnNxd3ZITHFiVDJYcVN5Z0otVkdXNV9QS1VzSERWNXZxa2RYbEVCemtNWXd4WVhjeA?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:37:33 GMT",
+    "sentiment": "neg",
+    "theme": "その他"
+   }
+  ],
+  "4307.T": [
+   {
+    "title": "野村総合研究所株が上場来高値 ソフトウエア関連株に買い",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVXRQOHVhU2ZsZ1N2cjFUVUtSVzA2MERCX3E4RU1Jb1MwOWFsYnkxSjlKVEUwSzdZYXA2SzNvazZpLVZYc2hIM3FvN2tXb1NmdzNyS0lZNEJzSDVKRjRGemRKbTZHVURveTBVOQ?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 05:18:16 GMT",
+    "sentiment": "pos",
     "theme": "その他"
    }
   ],
@@ -194,6 +195,16 @@
     "source": "ダイヤモンド・オンライン",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NTUhldE1nTVJ4Y3JJUVdVZTFfRHZuWE56bUhGNFpiQTVRY2RBSEhOZGxxelc3MVJINHBWN3ZtbHhUazF5Y1IxczRUaUVLbk81NW1r?oc=5",
     "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "2432.T": [
+   {
+    "title": "ディー・エヌ・エー（ディーエヌエ）【2432】の株価チャート｜日足・分足・週足・月足・年足｜株探（かぶたん）",
+    "source": "株探",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rN0daQlBRUEUtMlhXX2JBdXd0aWE3cnVqeTFxdV92cW9IVE1SdnRRODhzYk1fcHgzTmJTaUxWdkZNbTN6ekswVUI1VWpRR1dIMnE0?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:30:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -208,24 +219,14 @@
     "theme": "その他"
    }
   ],
-  "2432.T": [
+  "9201.T": [
    {
-    "title": "ディー・エヌ・エー（ディーエヌエ）【2432】の株価チャート｜日足・分足・週足・月足・年足｜株探（かぶたん）",
-    "source": "株探",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rN0daQlBRUEUtMlhXX2JBdXd0aWE3cnVqeTFxdV92cW9IVE1SdnRRODhzYk1fcHgzTmJTaUxWdkZNbTN6ekswVUI1VWpRR1dIMnE0?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 06:30:00 GMT",
+    "title": "日本航空(株)【JAPSY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMEEtbHBKUXVDNVRQWTdxdDFYNkg3QmtyOTdxU2hGOGhieEVtTjlrNk00a2sySnBBVVBaM3NMVC1nazhPR0VPeVdpbHdraS1U?oc=5",
+    "pubDate": "Sat, 05 Dec 2026 20:22:27 GMT",
     "sentiment": "neu",
     "theme": "その他"
-   }
-  ],
-  "7201.T": [
-   {
-    "title": "【アナリスト評価】日産自動車、レーティング中立を据置き、目標株価270円に引下げ（日系大手証券）(アイフィス株予報)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2pTWXVsODFhYnhGMGlCZ1otSzF5SE5xT1pkQ2g3YXlUcDQwSDg1QnU4bEpvSGZNX3lFbDVqb2NhNFV2UDE3dkVnRzdOTUlZYlViblJTVkNiUGtSNjJ5YlczYWhqMzRsMW9EWHFsNUd4TUg3SElmeEJSWlIybmZTNTQ4N2ZOdDA?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 11:52:21 GMT",
-    "sentiment": "neu",
-    "theme": "自動車"
    }
   ],
   "3765.T": [
@@ -238,13 +239,13 @@
     "theme": "その他"
    }
   ],
-  "9201.T": [
+  "6902.T": [
    {
-    "title": "日本航空(株)【JAPSY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMEEtbHBKUXVDNVRQWTdxdDFYNkg3QmtyOTdxU2hGOGhieEVtTjlrNk00a2sySnBBVVBaM3NMVC1nazhPR0VPeVdpbHdraS1U?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 20:22:27 GMT",
-    "sentiment": "neu",
+    "title": "【日本株】｢連続増配＆株価上昇｣の両方狙える2銘柄！15期連続増配＆米国での成長を見込む｢積水ハウス｣、増配基調でもPBRが0.9倍で割安な｢デンソー｣に注目",
+    "source": "ダイヤモンド・オンライン",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaeTV1aVpCNmkxaFR6clBzQVpTQ0FPTFhQY3ZRTWgwa2hBNkFwTW9OMTlnYTBpNE14LTJVcjBKM2c2akFwZk9CS3drV2duVDkwRmZj?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "sentiment": "pos",
     "theme": "その他"
    }
   ]
@@ -315,17 +316,10 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 9,
-   "pos": 3,
-   "neg": 0,
-   "prevMentions": 9
-  },
-  {
-   "theme": "自動車",
-   "mentions": 1,
-   "pos": 0,
-   "neg": 0,
-   "prevMentions": 1
+   "mentions": 10,
+   "pos": 4,
+   "neg": 1,
+   "prevMentions": 10
   }
  ],
  "flow": {
@@ -352,13 +346,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+12.7%",
-  "benchmark": "+24.1%",
-  "sharpe": "0.34",
-  "dd": "-34.5%",
+  "annual": "+13.1%",
+  "benchmark": "+24.0%",
+  "sharpe": "0.35",
+  "dd": "-34.1%",
   "winrate": "52.2%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.1%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.0%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-11 06:08",
@@ -3134,16 +3128,6 @@
    "2023-10-12",
    "2023-07-13"
   ],
-  "4307.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-24",
-   "2026-01-29",
-   "2025-10-29",
-   "2025-07-28",
-   "2025-04-24",
-   "2025-01-30"
-  ],
   "3659.T": [
    "2026-11-10",
    "2026-08-13",
@@ -3164,6 +3148,16 @@
    "2025-04-30",
    "2025-02-03"
   ],
+  "4307.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-24",
+   "2026-01-29",
+   "2025-10-29",
+   "2025-07-28",
+   "2025-04-24",
+   "2025-01-30"
+  ],
   "4452.T": [
    "2026-11-04",
    "2026-08-05",
@@ -3173,16 +3167,6 @@
    "2025-08-06",
    "2025-05-08",
    "2025-02-06"
-  ],
-  "4565.T": [
-   "2026-10-29",
-   "2026-08-06",
-   "2026-02-13",
-   "2025-10-30",
-   "2025-08-07",
-   "2025-05-02",
-   "2025-02-14",
-   "2024-11-01"
   ],
   "2432.T": [
    "2026-11-09",
@@ -3194,15 +3178,25 @@
    "2025-05-08",
    "2025-02-07"
   ],
-  "7201.T": [
-   "2026-11-11",
-   "2026-08-03",
-   "2026-05-13",
-   "2026-02-12",
-   "2025-11-06",
-   "2025-07-30",
-   "2025-05-13",
-   "2025-02-13"
+  "4565.T": [
+   "2026-10-29",
+   "2026-08-06",
+   "2026-02-13",
+   "2025-10-30",
+   "2025-08-07",
+   "2025-05-02",
+   "2025-02-14",
+   "2024-11-01"
+  ],
+  "9201.T": [
+   "2026-11-01",
+   "2026-08-02",
+   "2026-04-29",
+   "2026-02-02",
+   "2025-10-29",
+   "2025-07-29",
+   "2025-05-01",
+   "2025-02-04"
   ],
   "3765.T": [
    "2026-11-12",
@@ -3214,15 +3208,15 @@
    "2025-05-08",
    "2025-02-13"
   ],
-  "9201.T": [
-   "2026-11-01",
-   "2026-08-02",
-   "2026-04-29",
+  "6902.T": [
+   "2026-10-28",
+   "2026-07-30",
+   "2026-04-27",
    "2026-02-02",
-   "2025-10-29",
-   "2025-07-29",
-   "2025-05-01",
-   "2025-02-04"
+   "2025-10-30",
+   "2025-07-30",
+   "2025-04-24",
+   "2025-01-30"
   ]
  }
 }
