@@ -161,22 +161,22 @@
   ],
   "9202.T": [
    {
-    "title": "ＡＮＡホールディングス(株)【9202】：掲示板",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91eFVjZFFuSW9GMXBRc3U2ZnROaUwzdklnYVY0c3ZHMjJua0s3RklTSGtZdDF0N1gzdkloZzdWSjdhUkNTTWdHdGEwSTh0THNkdVlzWlNTOW85Zw?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
+    "title": "ＪＡＬ、ＡＮＡＨＤといった空運株が高い、原油価格の下落が追い風に",
+    "source": "株探",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16a3pYN0I3MlR4SGpBQm1MYTNIUlFZWXY3WE1VQTR3UnVsQ3A3SjJXTGU0R1AxWDlVQkEydUpIaUJkVkJ3SmM0VWx6TjJTQ242ZVdvTmtleDJvMlNRWEUydw?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 02:14:00 GMT",
+    "sentiment": "neg",
+    "theme": "資源"
    }
   ],
   "9201.T": [
    {
-    "title": "日本航空(株)【9201】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JeWpTZWk5azdZS1FocjhtWFlLaXRmYW5OVUFvRlhmNmpVaGdPNVc2RzZ4MnBWcC1fdHJYUDhCTVlvVFhDYVBsdUVlb2hJYWlwWFE?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
+    "title": "日航とANAの空運株が続伸､原油下落を好感",
+    "source": "四季報オンライン",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zUUNvT29JXzV3NFR4WmR5ekpEd1htXy1sUHdBU3BJOTl6bl9ReHc5Y0g3SnNqcGd0M3NWRmtIT2l5T05TR1FOQzR3MU9wbFNMQkpsWThxVQ?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 00:57:43 GMT",
+    "sentiment": "neg",
+    "theme": "資源"
    }
   ],
   "4565.T": [
@@ -191,10 +191,10 @@
   ],
   "3659.T": [
    {
-    "title": "(株)ネクソン【3659】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xWUQtT29jQWxQT3owQnExTFlzZ21jd2FjbFZibWVub2JpbHVDRm10YmlkdlcwVEsxQ1YyWXIyc3hzdFF2akxBT0pSSlpXQmliaFE?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "title": "(株)ネクソン | 3659.T 株価動向とリアルタイム相場",
+    "source": "BigGo ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84Z3VwWkt1STVaY3JYTmNMSUN2TjZSVk1neGRCclBkTmduSFQwVkJnSk9OSG1QV3V2enFKSlg0Sk9mV1RfM3FPMnM3VExadw?oc=5",
+    "pubDate": "Sun, 13 Dec 2026 10:43:34 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -209,6 +209,16 @@
     "theme": "その他"
    }
   ],
+  "7201.T": [
+   {
+    "title": "日産自動車(株)【7201】：今の株価の理由は？値動きの背景をAIが解説",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Xakk0RENsUE81UDNRR1l0SEFiekF4NktsSHRjZlcyemhIWnFKRTBlNHdDZkpPc3FkNmluQjdONzZOaW92T1JLZ2V2WV9hRVBkZTlZeklXWFR6ZmJwSFU4?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 06:54:01 GMT",
+    "sentiment": "neu",
+    "theme": "AI"
+   }
+  ],
   "4452.T": [
    {
     "title": "花王(株)【4452】：株価・株式情報（夜間PTS含む）",
@@ -217,16 +227,6 @@
     "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
-   }
-  ],
-  "7201.T": [
-   {
-    "title": "日産自動車(株)【7201】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qNzFSX0ZTeVdFM1dnTWo5aDRUVVNwdVFpWGlkeXdwYXJnYTNTMm00N19UN3ZOOXpUR0l2eG5yUnFjM0lydGxiaEI1bkVDMU84S0E?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "自動車"
    }
   ],
   "2432.T": [
@@ -241,10 +241,10 @@
   ],
   "3765.T": [
    {
-    "title": "ガンホー・オンライン・エンターテイメント(株)【3765】：株価・株式情報（夜間PTS含む）",
+    "title": "ガンホー・オンライン・エンターテイメント(株)【3765】：ニュース・最新情報",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42X0F2ZVNsRE1uTV9PaXE5Y0d6ZW9pbGpfVzZBZEZrY2c1M1o0R29kS2JzVXhGR05HLTgtUmJybXkxLXR3VHRpM1FtMTk0eERwVkE?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYOEx4enJOU0RWREE4cTVUSWpUNGt2bkkyTW1QQTBCcW9ZNVJodWJWTXpPVlFNeU5vRHZrTzBETzJheHBnVF9DakxNbHNWSmMzLTNNNGt3VmI?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -313,13 +313,20 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 9,
+   "mentions": 7,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 9
+   "prevMentions": 7
   },
   {
-   "theme": "自動車",
+   "theme": "資源",
+   "mentions": 2,
+   "pos": 0,
+   "neg": 2,
+   "prevMentions": 2
+  },
+  {
+   "theme": "AI",
    "mentions": 1,
    "pos": 0,
    "neg": 0,
@@ -350,13 +357,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+13.2%",
-  "benchmark": "+24.6%",
+  "annual": "+13.4%",
+  "benchmark": "+24.5%",
   "sharpe": "0.35",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.6%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-14 10:41",
@@ -3173,16 +3180,6 @@
    "2025-04-24",
    "2025-01-30"
   ],
-  "4452.T": [
-   "2026-11-04",
-   "2026-08-05",
-   "2026-05-12",
-   "2026-02-05",
-   "2025-11-05",
-   "2025-08-06",
-   "2025-05-08",
-   "2025-02-06"
-  ],
   "7201.T": [
    "2026-11-11",
    "2026-08-03",
@@ -3192,6 +3189,16 @@
    "2025-07-30",
    "2025-05-13",
    "2025-02-13"
+  ],
+  "4452.T": [
+   "2026-11-04",
+   "2026-08-05",
+   "2026-05-12",
+   "2026-02-05",
+   "2025-11-05",
+   "2025-08-06",
+   "2025-05-08",
+   "2025-02-06"
   ],
   "2432.T": [
    "2026-11-09",
