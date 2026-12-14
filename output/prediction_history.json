@@ -32259,6 +32259,18 @@
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-11",
+      "ticker": "4452.T",
+      "name": "花王",
+      "basePrice": 4199.0,
+      "entry": 4171,
+      "target": 4282,
+      "stop": 4088,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
     }
   ]
 }
