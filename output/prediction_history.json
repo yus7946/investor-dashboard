@@ -22591,6 +22591,15 @@
       "spxUp": true,
       "predUpRate": 65.3,
       "n": 265,
+      "actualDate": "2026-12-14",
+      "topixReturn": 1.13,
+      "wentUp": true
+    },
+    {
+      "baseDate": "2026-12-14",
+      "spxUp": false,
+      "predUpRate": 43.8,
+      "n": 217,
       "actualDate": null,
       "topixReturn": null,
       "wentUp": null
