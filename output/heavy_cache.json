@@ -151,9 +151,9 @@
  "news_by_ticker": {
   "6532.T": [
    {
-    "title": "(株)ベイカレント【6532】：掲示板",
+    "title": "(株)ベイカレント【6532】：決算情報",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsNWF1NzV0eTUxbV82RF9ZOVh0RkJ3Y2pXMVU2ZlRTS0NKVzZhUHlDRmo1azA5b3h6WWYwalQwaGdnZVJrdTVGTkg5RkZOdXcxaGRyWWlsSWttQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwd3A2OUkxZTJlR1d6OG00OG9xUXV1RG9rNDQyYnBkWk44ak5CN1hSYkd4VTJUVFJkbTloRnV3T2tkRXlhSm5kdjJka3NwWGdEZWFIbFUxNEoxVHYyUmIyMQ?oc=5",
     "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
@@ -171,22 +171,22 @@
   ],
   "9201.T": [
    {
-    "title": "日航とANAの空運株が続伸､原油下落を好感",
-    "source": "四季報オンライン",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zUUNvT29JXzV3NFR4WmR5ekpEd1htXy1sUHdBU3BJOTl6bl9ReHc5Y0g3SnNqcGd0M3NWRmtIT2l5T05TR1FOQzR3MU9wbFNMQkpsWThxVQ?oc=5",
-    "pubDate": "Mon, 14 Dec 2026 00:57:43 GMT",
+    "title": "日本航空など空運株が高い 原油価格下落で",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zSll1TzVpQ0d5U25yd1lJWk9kWnVET29lc01sajRZODZyLTJENmFaRWtWaVlxR214RUVCbkRySm5ORG4zSmIxa1c2WjNpU0U1VlgyZDRHQVlCOVFUTm8zX0lmekNWUzEyMF96Ug?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 04:12:29 GMT",
     "sentiment": "neg",
     "theme": "資源"
    }
   ],
   "4565.T": [
    {
-    "title": "ネクセラファーマ(株)【4565】：株価・株式情報（夜間PTS含む）",
+    "title": "ネクセラファーマ(株)【4565】：今の株価の理由は？値動きの背景をAIが解説",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjcXdVX1Rwc2dEeFc2TkZYWVFMTXVtU1pBUzVQQzdMTXM2eGxBa2M3em1BUXdtOXlNbEJzaE5fTV9BRFlUTzEyVDlNdmROQ2ZSM2c?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RVlTdVJyTDV4djFqNzFkYjhGTkpEaXE2ZUVkWDhJZ2E5a0YwSkRHNVlwNVV1aHVCLWw2Wi1wS1RfUjlDcTdJbC1BbTdsNlA3QTdwNFh2TmhTYk5JVUNN?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 06:54:35 GMT",
     "sentiment": "neu",
-    "theme": "その他"
+    "theme": "AI"
    }
   ],
   "3659.T": [
@@ -195,16 +195,6 @@
     "source": "BigGo ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84Z3VwWkt1STVaY3JYTmNMSUN2TjZSVk1neGRCclBkTmduSFQwVkJnSk9OSG1QV3V2enFKSlg0Sk9mV1RfM3FPMnM3VExadw?oc=5",
     "pubDate": "Sun, 13 Dec 2026 10:43:34 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "4307.T": [
-   {
-    "title": "(株)野村総合研究所【4307】：掲示板",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sZ0h6NTlsLXFtN0RtX0htdnV0ejZ2MldlR3U2OGs3czhZZzYybzBmN2FzZEo2alVySXFacWdLNHlxMWFROTNWNWVFZ2VOOGFSV0JrdThZVnFHQQ?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -245,6 +235,16 @@
     "source": "Yahoo!ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYOEx4enJOU0RWREE4cTVUSWpUNGt2bkkyTW1QQTBCcW9ZNVJodWJWTXpPVlFNeU5vRHZrTzBETzJheHBnVF9DakxNbHNWSmMzLTNNNGt3VmI?oc=5",
     "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4307.T": [
+   {
+    "title": "(株)野村総合研究所【4307】：掲示板",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sZ0h6NTlsLXFtN0RtX0htdnV0ejZ2MldlR3U2OGs3czhZZzYybzBmN2FzZEo2alVySXFacWdLNHlxMWFROTNWNWVFZ2VOOGFSV0JrdThZVnFHQQ?oc=5",
+    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -313,10 +313,10 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 7,
+   "mentions": 6,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 7
+   "prevMentions": 6
   },
   {
    "theme": "資源",
@@ -327,10 +327,10 @@
   },
   {
    "theme": "AI",
-   "mentions": 1,
+   "mentions": 2,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 1
+   "prevMentions": 2
   }
  ],
  "flow": {
@@ -357,13 +357,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+13.4%",
-  "benchmark": "+24.5%",
+  "annual": "+13.2%",
+  "benchmark": "+24.4%",
   "sharpe": "0.35",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.4%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-14 10:41",
@@ -3170,16 +3170,6 @@
    "2025-05-12",
    "2025-02-12"
   ],
-  "4307.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-24",
-   "2026-01-29",
-   "2025-10-29",
-   "2025-07-28",
-   "2025-04-24",
-   "2025-01-30"
-  ],
   "7201.T": [
    "2026-11-11",
    "2026-08-03",
@@ -3219,6 +3209,16 @@
    "2025-08-07",
    "2025-05-08",
    "2025-02-13"
+  ],
+  "4307.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-24",
+   "2026-01-29",
+   "2025-10-29",
+   "2025-07-28",
+   "2025-04-24",
+   "2025-01-30"
   ]
  }
 }
