@@ -21554,6 +21554,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-11",
+      "ticker": "9501.T",
+      "name": "東京電力HD",
+      "basePrice": 442.0,
+      "rangeLow": 429,
+      "rangeHigh": 455,
+      "predUpRate": 48.3,
+      "condN": 172,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -32268,6 +32283,18 @@
       "entry": 4171,
       "target": 4282,
       "stop": 4088,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-11",
+      "ticker": "9501.T",
+      "name": "東京電力HD",
+      "basePrice": 442.0,
+      "entry": 436,
+      "target": 461,
+      "stop": 417,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
