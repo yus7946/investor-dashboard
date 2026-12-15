@@ -21869,6 +21869,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-14",
+      "ticker": "4307.T",
+      "name": "野村総合研究所",
+      "basePrice": 7224.0,
+      "rangeLow": 7049,
+      "rangeHigh": 7399,
+      "predUpRate": 55.3,
+      "condN": 161,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-14",
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "basePrice": 7275.0,
+      "rangeLow": 7127,
+      "rangeHigh": 7423,
+      "predUpRate": 46.3,
+      "condN": 164,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -32796,6 +32826,42 @@
       "entry": 4150,
       "target": 4260,
       "stop": 4067,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-14",
+      "ticker": "4565.T",
+      "name": "ネクセラファーマ",
+      "basePrice": 2076.0,
+      "entry": 2044,
+      "target": 2171,
+      "stop": 1949,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-14",
+      "ticker": "3659.T",
+      "name": "ネクソン",
+      "basePrice": 3445.0,
+      "entry": 3403,
+      "target": 3570,
+      "stop": 3278,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-14",
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "basePrice": 7275.0,
+      "entry": 7201,
+      "target": 7497,
+      "stop": 6979,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
