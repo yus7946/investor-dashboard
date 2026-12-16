@@ -135,7 +135,7 @@
   "8591.T": "2027-02-08",
   "2670.T": "2027-01-06",
   "4324.T": "2027-02-12",
-  "2413.T": "2027-02-03",
+  "2413.T": "2027-02-04",
   "9412.T": "2027-02-03",
   "9602.T": "2027-01-14",
   "4816.T": "2027-01-29",
@@ -161,11 +161,10 @@
   ],
   "6532.T": [
    {
-    "title": "【アナリスト予想】ベイカレント、27年2月期経常予想。対前週0.4%上昇。(アイフィス株予報)",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3VFc1FiQW1jMlFtb2tvZmxNOEdiUkZCQVp2bEpIM1Q2S0QxN3dVb0RyRGNXOVRnTmhJdHRHemV3LWhCSzZHNnlaNnNOTGJac2dMcE1BbTRUMTJNT2ZLdy1JYTRJNWZDMGxPSDlpaXUtdlJ5d3ZSVTNGcWdaaXhUT0xTa2tPWnM?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 13:46:30 GMT",
-    "sentiment": "pos",
+    "title": "Tech Rebound Amid General Caution Roils Asian Stock Markets",
+    "source": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-amid-general-caution-104226877.html",
+    "sentiment": "neu",
     "theme": "その他"
    }
   ],
@@ -201,34 +200,15 @@
   ],
   "4307.T": [
    {
-    "title": "野村総合研究所の保有銘柄一覧",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LXdlSU5FV1ZMNmRpcEpwNUltVzdiNUNDZEJsZ0dxc3pLZ0ZxOGZjR25NU0FLQzR2Ml9wZDlTNVg4N29FMFhmT2J1WFdsNU1XbTk2ZGRnd2R0N2M?oc=5",
-    "pubDate": "Tue, 15 Dec 2026 23:04:27 GMT",
+    "title": "Is Nomura Research Institute (TSE:4307) Priced Right Or Already Fully Valued?",
+    "source": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nomura-research-institute-tse-4307-181229159.html",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "3765.T": [
-   {
-    "title": "ガンホー・オンライン・エンターテイメント(株)【3765】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yeUw0dUFNbEdteDhxQkcxYWl6M25rTGJ6aG5NeHNkNEdBNzAtSWs0M2k4am1aQWRiYUktVF9zLVpVSFdDZm1PdFZqckg2ZGNyVy1EVFRrMFZpdUdpMldiWFJlaXhZMjVldHZNazBQWGdXWm4zM2c?oc=5",
-    "pubDate": "Thu, 26 Nov 2026 10:02:32 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9602.T": [
-   {
-    "title": "東宝株が1年2カ月ぶり高値 「VIVANT」興行収入、実写邦画で歴代4位",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EU2F1bkgwQjVLRTBtNDUyLUZ0OVozM2daSWdBc3ExaXhFbFptczJyd2hBdW1PcGUtbWkyTlR6WkZCMnBCM0Fwc2xUWWxZc0ZUd3F6a2hJS0pXT3YzWlIxekcwSHN4ekx3WlhfRg?oc=5",
-    "pubDate": "Tue, 15 Dec 2026 04:56:48 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
+  "3765.T": [],
+  "9602.T": [],
   "6027.T": [
    {
     "title": "【解説】弁護士ドットコム株を7割上昇させた「AIプロダクト」の正体",
@@ -317,10 +297,10 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 7,
-   "pos": 1,
+   "mentions": 5,
+   "pos": 0,
    "neg": 0,
-   "prevMentions": 7
+   "prevMentions": 5
   },
   {
    "theme": "資源",
