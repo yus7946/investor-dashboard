@@ -63,7 +63,7 @@
   "3003.T": "2027-01-28",
   "8955.T": "2027-02-15",
   "5020.T": "2027-02-10",
-  "5019.T": "2027-02-09",
+  "5019.T": "2027-02-10",
   "9501.T": "2027-01-28",
   "9502.T": "2027-02-01",
   "9503.T": "2027-01-28",
@@ -72,7 +72,7 @@
   "9104.T": "2027-02-05",
   "9107.T": "2027-02-02",
   "9983.T": "2027-01-14",
-  "3038.T": "2026-12-14",
+  "3038.T": "2027-03-12",
   "4661.T": "2027-01-28",
   "7974.T": "2027-02-04",
   "2914.T": "2027-02-10",
@@ -110,7 +110,7 @@
   "6273.T": "2027-02-09",
   "8593.T": "2027-02-12",
   "8697.T": "2027-01-28",
-  "9020.T": "2027-02-01",
+  "9020.T": "2027-02-02",
   "9022.T": "2027-02-01",
   "6301.T": "2027-01-28",
   "6305.T": "2027-01-28",
@@ -124,7 +124,7 @@
   "4578.T": "2027-02-12",
   "4507.T": "2027-02-05",
   "6178.T": "2027-02-12",
-  "2801.T": "2027-02-04",
+  "2801.T": "2027-02-05",
   "2897.T": "2027-02-03",
   "8113.T": "2027-02-11",
   "3092.T": "2027-01-29",
@@ -151,60 +151,10 @@
  "news_by_ticker": {
   "6532.T": [
    {
-    "title": "(株)ベイカレント【6532】：決算情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwd3A2OUkxZTJlR1d6OG00OG9xUXV1RG9rNDQyYnBkWk44ak5CN1hSYkd4VTJUVFJkbTloRnV3T2tkRXlhSm5kdjJka3NwWGdEZWFIbFUxNEoxVHYyUmIyMQ?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9202.T": [
-   {
-    "title": "ＪＡＬ、ＡＮＡＨＤといった空運株が高い、原油価格の下落が追い風に",
-    "source": "株探",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16a3pYN0I3MlR4SGpBQm1MYTNIUlFZWXY3WE1VQTR3UnVsQ3A3SjJXTGU0R1AxWDlVQkEydUpIaUJkVkJ3SmM0VWx6TjJTQ242ZVdvTmtleDJvMlNRWEUydw?oc=5",
-    "pubDate": "Mon, 14 Dec 2026 02:14:00 GMT",
-    "sentiment": "neg",
-    "theme": "資源"
-   }
-  ],
-  "9201.T": [
-   {
-    "title": "日本航空など空運株が高い 原油価格下落で",
+    "title": "「専門性より柔軟性」 ベイカレントや山岡家、人材戦略が呼ぶ株高",
     "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zSll1TzVpQ0d5U25yd1lJWk9kWnVET29lc01sajRZODZyLTJENmFaRWtWaVlxR214RUVCbkRySm5ORG4zSmIxa1c2WjNpU0U1VlgyZDRHQVlCOVFUTm8zX0lmekNWUzEyMF96Ug?oc=5",
-    "pubDate": "Mon, 14 Dec 2026 04:12:29 GMT",
-    "sentiment": "neg",
-    "theme": "資源"
-   }
-  ],
-  "4565.T": [
-   {
-    "title": "ネクセラファーマ(株)【4565】：今の株価の理由は？値動きの背景をAIが解説",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RVlTdVJyTDV4djFqNzFkYjhGTkpEaXE2ZUVkWDhJZ2E5a0YwSkRHNVlwNVV1aHVCLWw2Wi1wS1RfUjlDcTdJbC1BbTdsNlA3QTdwNFh2TmhTYk5JVUNN?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 06:54:35 GMT",
-    "sentiment": "neu",
-    "theme": "AI"
-   }
-  ],
-  "3659.T": [
-   {
-    "title": "(株)ネクソン | 3659.T 株価動向とリアルタイム相場",
-    "source": "BigGo ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84Z3VwWkt1STVaY3JYTmNMSUN2TjZSVk1neGRCclBkTmduSFQwVkJnSk9OSG1QV3V2enFKSlg0Sk9mV1RfM3FPMnM3VExadw?oc=5",
-    "pubDate": "Sun, 13 Dec 2026 10:43:34 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "4452.T": [
-   {
-    "title": "花王株を100株買うのに必要な金額は65万円台→32万円台、足元は40万円台に。株式分割から5カ月、株価はどう動いた？",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakdhRDkwTjFCZzNnQnZBR0pCLXFtSmxfanpTNTVjcmt1Yl80elpGbF9KbmNxa0NlVWNHS0FfdGUwOUlTajVXcEZDaV9FYnQ0Z3ItUHVBMGJFN3NYSzYwbjBrMnVKbUctOUU1YTl2ZTVJeGFQQU9tSHA3LU9uaDhvNFJqR29EaWFU?oc=5",
-    "pubDate": "Sun, 13 Dec 2026 21:20:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidzhUMkNlNFY1WkpXYmtueTlUZ3ppMFBrSm4xeXEwMmJPODFLcjlsNjJyLTkydkNlZmItR3l3QTE1Q1BVTXBtbDRqZGFOeDhhNnZWSE5MODYxNmF4V0dwZUZiajhDTXVwT3FXNQ?oc=5",
+    "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -219,32 +169,82 @@
     "theme": "その他"
    }
   ],
-  "7201.T": [
+  "9202.T": [
    {
-    "title": "日産自動車(株)【7201】：決算情報",
+    "title": "ＡＮＡホールディングス（株）第１回社債型種類株式【92025】：株価・株式情報",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LazVaV0owQXFCVnFmeENKOHVyUGFOQzhOTEUyU2NIeWdWaGJvbjBrc1hKdXRDY2ZwUzg2aVZRSVI5UF9yVWNfLUpmUnFnZEZSUWZCOHFGakp0dVZnX1JKVA?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "自動車"
-   }
-  ],
-  "2432.T": [
-   {
-    "title": "(株)ディー・エヌ・エー【2432】：ニュース・最新情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsMXdFeE03QzNIcjBhMkM3ODE3dXVTQmJSV1RUMHNsVm5HdlAxdzlxZTJWM29UemFyRkE0azBTaXlEbHdzMTRZSWxqXzhBckpEb3puZm14R2M?oc=5",
-    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mWHg4U3NnM3NhMncyOWoxbjZxUS1RSTZ6SGg4ZGQxeDVvQVlsaDVsVnBrTURwS2RtazBFb2xrMDVodjBaVFoyTmpIWVpPVDZ2V08w?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 20:45:55 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
+  "9201.T": [
+   {
+    "title": "日本航空など空運株が高い 原油価格下落で",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zSll1TzVpQ0d5U25yd1lJWk9kWnVET29lc01sajRZODZyLTJENmFaRWtWaVlxR214RUVCbkRySm5ORG4zSmIxa1c2WjNpU0U1VlgyZDRHQVlCOVFUTm8zX0lmekNWUzEyMF96Ug?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 04:12:29 GMT",
+    "sentiment": "neg",
+    "theme": "資源"
+   }
+  ],
+  "7201.T": [
+   {
+    "title": "【アナリスト予想】日産自動車、27年3月期経常予想。対前週5.5%下降。(アイフィス株予報)",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkdNNEFvMVdWVnk0YWNnOFF5RkpGSzVoTWxXMlBWOVc2M2xIWU9VcV9odGlxeGZPWlBCcVR1QXJaeDlwNkRNUlVZYnBmak9HVFZOQS1UQTlmNDNNRnBJaWMwS0tTZW5FV1EyX1phNTBmNFVEbTJoRW50WEdnMHFjRVJHVjc0NDQ?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 13:46:28 GMT",
+    "sentiment": "neu",
+    "theme": "自動車"
+   }
+  ],
   "3765.T": [
    {
-    "title": "ガンホー・オンライン・エンターテイメント(株)【3765】：ニュース・最新情報",
+    "title": "ガンホー・オンライン・エンターテイメント(株)【3765】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYOEx4enJOU0RWREE4cTVUSWpUNGt2bkkyTW1QQTBCcW9ZNVJodWJWTXpPVlFNeU5vRHZrTzBETzJheHBnVF9DakxNbHNWSmMzLTNNNGt3VmI?oc=5",
-    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yeUw0dUFNbEdteDhxQkcxYWl6M25rTGJ6aG5NeHNkNEdBNzAtSWs0M2k4am1aQWRiYUktVF9zLVpVSFdDZm1PdFZqckg2ZGNyVy1EVFRrMFZpdUdpMldiWFJlaXhZMjVldHZNazBQWGdXWm4zM2c?oc=5",
+    "pubDate": "Thu, 26 Nov 2026 10:02:32 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "7267.T": [
+   {
+    "title": "前場コメント No.10 アセンテック、三菱商、ホンダ、ＪＥＳＨＤ、セガサミーＨＤ、フリービット(トレーダーズ・ウェブ)",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmVGVUtjeU14N2FFbXRLWVhRLXNKN0U2dzR6enBMV1NvQXVXT2lkbDQxMXpoVGRMSk1PeV9meXBwQVd0YktfcXlEd1MwQngxYXoycFROWktFclVsOEZocGVTeUY4QmFHTE9fOWliN2RXNmJZNnJBWE9BZFBFSWhVdmFOYWxZamc?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 02:31:07 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "9404.T": [
+   {
+    "title": "【アナリスト評価】日本テレビＨ、レーティング強気を継続、目標株価3,600円に引下げ（米系大手証券）(アイフィス株予報)",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUtEVjZ5NnZXVkw1eV9CdXdWNUpwR2xBR3VNbE5PeVpWUjRhaVBXc2JzUXFtVFBzYVp5MDJCMHByWDM2QlZweEZ6MGN2MnhhZTd2NEFHSm0yMEVUQlBkOWlGdnUzcXlWZm03eFRJdzNYVFlZX0cwNkhkSlB3TS02bDZNU2RIM1k?oc=5",
+    "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4307.T": [
+   {
+    "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
+    "source": "Nomura Research Inst",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNmYtUGd5SF9HZTBDdEFqaWNOd29vYVBfSFRuZ0NUQjJSQ1ZCaVhsR3lSeXlJTTVVV0E5QWhZdE9mZ3R1UWRCMDRqVkFrYmxLOW8yNlVXNDVzR0g5?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 02:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "AI"
+   }
+  ],
+  "9602.T": [
+   {
+    "title": "東宝株が1年2カ月ぶり高値 「VIVANT」興行収入、実写邦画で歴代4位",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EU2F1bkgwQjVLRTBtNDUyLUZ0OVozM2daSWdBc3ExaXhFbFptczJyd2hBdW1PcGUtbWkyTlR6WkZCMnBCM0Fwc2xUWWxZc0ZUd3F6a2hJS0pXT3YzWlIxekcwSHN4ekx3WlhfRg?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 04:56:48 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -260,80 +260,86 @@
  "short_alerts": [
   {
    "type": "warn",
-   "title": "空売り残高: 東京電力HD (9501)",
-   "desc": "開示合計6.18%・前回比増加中（3件・出典JPX 12/11時点）"
+   "title": "空売り残高: マツダ (7261)",
+   "desc": "開示合計5.04%・前回比増加中（4件・出典JPX 12/15時点）"
   },
   {
    "type": "info",
-   "title": "空売り残高: 日産自動車 (7201)",
-   "desc": "開示合計5.80%・前回比減少中（3件・出典JPX 12/11時点）"
+   "title": "空売り残高: 東京電力HD (9501)",
+   "desc": "開示合計4.22%・前回比減少中（2件・出典JPX 12/15時点）"
   },
   {
-   "type": "warn",
-   "title": "空売り残高: カバー (5253)",
-   "desc": "開示合計5.73%・前回比増加中（3件・出典JPX 12/11時点）"
+   "type": "info",
+   "title": "空売り残高: メルカリ (4385)",
+   "desc": "開示合計3.69%・前回比横ばい（3件・出典JPX 12/15時点）"
   }
  ],
  "short_ratios": {
-  "9501.T": 6.18,
-  "7201.T": 5.8,
-  "5253.T": 5.73,
-  "6526.T": 5.65,
-  "6753.T": 5.04,
-  "7261.T": 4.71,
-  "4493.T": 4.06,
-  "4565.T": 3.74,
-  "7779.T": 3.56,
-  "6521.T": 3.52,
-  "3696.T": 3.18,
-  "3994.T": 3.18,
-  "4324.T": 2.27,
-  "7013.T": 2.11,
-  "2432.T": 1.92,
-  "4385.T": 1.69,
-  "3692.T": 1.57,
-  "3923.T": 1.53,
-  "6963.T": 1.24,
-  "2413.T": 1.23,
-  "4382.T": 1.07,
-  "3092.T": 0.95,
-  "9107.T": 0.94,
-  "2502.T": 0.8,
-  "9022.T": 0.79,
-  "5599.T": 0.76,
-  "9602.T": 0.68,
-  "4704.T": 0.65,
-  "6273.T": 0.6,
-  "6770.T": 0.6,
-  "4452.T": 0.59,
-  "9104.T": 0.55,
-  "9202.T": 0.53,
-  "4755.T": 0.46
+  "7261.T": 5.04,
+  "9501.T": 4.22,
+  "4385.T": 3.69,
+  "6753.T": 3.43,
+  "4382.T": 2.11,
+  "5253.T": 1.95,
+  "9166.T": 1.8,
+  "4493.T": 1.78,
+  "2413.T": 1.74,
+  "2502.T": 1.65,
+  "6770.T": 1.59,
+  "3436.T": 1.58,
+  "7201.T": 1.57,
+  "4425.T": 1.51,
+  "4452.T": 1.43,
+  "6521.T": 1.4,
+  "3003.T": 1.31,
+  "4911.T": 1.27,
+  "9602.T": 1.25,
+  "5401.T": 1.18,
+  "6526.T": 1.12,
+  "3923.T": 1.03,
+  "3994.T": 1.0,
+  "4478.T": 0.8,
+  "3692.T": 0.68,
+  "7012.T": 0.67,
+  "4180.T": 0.66,
+  "7779.T": 0.65,
+  "4565.T": 0.62,
+  "6326.T": 0.62,
+  "2503.T": 0.61,
+  "4704.T": 0.61,
+  "9104.T": 0.61,
+  "7013.T": 0.6,
+  "9502.T": 0.51,
+  "2432.T": 0.5,
+  "9843.T": 0.5,
+  "2181.T": 0.49,
+  "8303.T": 0.49,
+  "4755.T": 0.37
  },
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 6,
+   "mentions": 7,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 6
+   "prevMentions": 7
   },
   {
    "theme": "資源",
-   "mentions": 2,
+   "mentions": 1,
    "pos": 0,
-   "neg": 2,
-   "prevMentions": 2
+   "neg": 1,
+   "prevMentions": 1
   },
   {
-   "theme": "AI",
+   "theme": "自動車",
    "mentions": 1,
    "pos": 0,
    "neg": 0,
    "prevMentions": 1
   },
   {
-   "theme": "自動車",
+   "theme": "AI",
    "mentions": 1,
    "pos": 0,
    "neg": 0,
@@ -364,13 +370,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+13.1%",
-  "benchmark": "+24.4%",
+  "annual": "+13.3%",
+  "benchmark": "+23.4%",
   "sharpe": "0.35",
   "dd": "-34.0%",
-  "winrate": "52.2%",
+  "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+24.4%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+23.4%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-16 06:55",
@@ -3109,6 +3115,16 @@
    "2023-10-12",
    "2023-07-13"
   ],
+  "9501.T": [
+   "2026-07-29",
+   "2026-04-29",
+   "2026-01-29",
+   "2025-07-30",
+   "2024-04-29",
+   "2024-01-30",
+   "2023-10-30",
+   "2023-08-01"
+  ],
   "9202.T": [
    "2026-10-28",
    "2026-07-29",
@@ -3129,46 +3145,6 @@
    "2025-05-01",
    "2025-02-04"
   ],
-  "4565.T": [
-   "2026-10-29",
-   "2026-08-06",
-   "2026-02-13",
-   "2025-10-30",
-   "2025-08-07",
-   "2025-05-02",
-   "2025-02-14",
-   "2024-11-01"
-  ],
-  "3659.T": [
-   "2026-11-10",
-   "2026-08-13",
-   "2026-05-14",
-   "2026-02-12",
-   "2025-11-11",
-   "2025-08-13",
-   "2025-05-12",
-   "2025-02-12"
-  ],
-  "4452.T": [
-   "2026-11-04",
-   "2026-08-05",
-   "2026-05-12",
-   "2026-02-05",
-   "2025-11-05",
-   "2025-08-06",
-   "2025-05-08",
-   "2025-02-06"
-  ],
-  "9501.T": [
-   "2026-07-29",
-   "2026-04-29",
-   "2026-01-29",
-   "2025-07-30",
-   "2024-04-29",
-   "2024-01-30",
-   "2023-10-30",
-   "2023-08-01"
-  ],
   "7201.T": [
    "2026-11-11",
    "2026-08-03",
@@ -3179,16 +3155,6 @@
    "2025-05-13",
    "2025-02-13"
   ],
-  "2432.T": [
-   "2026-11-09",
-   "2026-08-05",
-   "2026-05-12",
-   "2026-02-05",
-   "2025-11-10",
-   "2025-08-06",
-   "2025-05-08",
-   "2025-02-07"
-  ],
   "3765.T": [
    "2026-11-12",
    "2026-08-06",
@@ -3198,6 +3164,46 @@
    "2025-08-07",
    "2025-05-08",
    "2025-02-13"
+  ],
+  "7267.T": [
+   "2026-11-10",
+   "2026-08-05",
+   "2026-05-14",
+   "2026-02-10",
+   "2025-11-07",
+   "2025-08-06",
+   "2025-05-13",
+   "2025-02-13"
+  ],
+  "9404.T": [
+   "2020-05-13",
+   "2020-02-05",
+   "2019-02-06",
+   "2018-01-31",
+   "2017-07-27",
+   "2017-05-10",
+   "2017-02-01",
+   "2016-11-09"
+  ],
+  "4307.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-24",
+   "2026-01-29",
+   "2025-10-29",
+   "2025-07-28",
+   "2025-04-24",
+   "2025-01-30"
+  ],
+  "9602.T": [
+   "2026-10-15",
+   "2026-07-15",
+   "2024-01-14",
+   "2023-04-13",
+   "2023-01-11",
+   "2022-10-11",
+   "2022-04-12",
+   "2020-01-13"
   ]
  }
 }
