@@ -100,53 +100,7 @@
   "3923.T": "2027-02-12",
   "4443.T": "2027-01-14",
   "4480.T": "2027-02-12",
-  "3994.T": "2027-01-14",
-  "6526.T": "2027-01-28",
-  "6532.T": "2027-01-14",
-  "2181.T": "2027-02-10",
-  "7011.T": "2027-02-03",
-  "7012.T": "2027-02-08",
-  "7013.T": "2027-02-10",
-  "6273.T": "2027-02-09",
-  "8593.T": "2027-02-12",
-  "8697.T": "2027-01-28",
-  "9020.T": "2027-02-02",
-  "9022.T": "2027-02-01",
-  "6301.T": "2027-01-28",
-  "6305.T": "2027-01-28",
-  "7269.T": "2027-02-04",
-  "7261.T": "2027-02-09",
-  "6981.T": "2027-02-02",
-  "6762.T": "2027-02-01",
-  "6503.T": "2027-02-03",
-  "5802.T": "2027-02-02",
-  "4901.T": "2027-02-04",
-  "4578.T": "2027-02-12",
-  "4507.T": "2027-02-05",
-  "6178.T": "2027-02-12",
-  "2801.T": "2027-02-05",
-  "2897.T": "2027-02-03",
-  "8113.T": "2027-02-11",
-  "3092.T": "2027-01-29",
-  "4755.T": "2027-02-12",
-  "4689.T": "2027-02-04",
-  "9843.T": "2027-02-12",
-  "8252.T": "2027-02-09",
-  "8591.T": "2027-02-08",
-  "2670.T": "2027-01-06",
-  "4324.T": "2027-02-12",
-  "2413.T": "2027-02-04",
-  "9412.T": "2027-02-03",
-  "9602.T": "2027-01-14",
-  "4816.T": "2027-01-29",
-  "2432.T": "2027-02-04",
-  "3765.T": "2027-02-19",
-  "6460.T": "2027-02-12",
-  "9401.T": "2027-02-04",
-  "9404.T": "2027-02-04",
-  "1928.T": "2027-03-11",
-  "1925.T": "2027-02-09",
-  "6963.T": "2027-02-09"
+  "3994.T": "2027-01-14"
  },
  "news_by_ticker": {
   "9501.T": [
@@ -161,10 +115,11 @@
   ],
   "6532.T": [
    {
-    "title": "Tech Rebound Amid General Caution Roils Asian Stock Markets",
-    "source": "MT Newswires",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-amid-general-caution-104226877.html",
-    "sentiment": "neu",
+    "title": "【アナリスト予想】ベイカレント、27年2月期経常予想。対前週0.4%上昇。(アイフィス株予報)",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3VFc1FiQW1jMlFtb2tvZmxNOEdiUkZCQVp2bEpIM1Q2S0QxN3dVb0RyRGNXOVRnTmhJdHRHemV3LWhCSzZHNnlaNnNOTGJac2dMcE1BbTRUMTJNT2ZLdy1JYTRJNWZDMGxPSDlpaXUtdlJ5d3ZSVTNGcWdaaXhUT0xTa2tPWnM?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 13:46:30 GMT",
+    "sentiment": "pos",
     "theme": "その他"
    }
   ],
@@ -188,6 +143,16 @@
     "theme": "資源"
    }
   ],
+  "4307.T": [
+   {
+    "title": "野村総合研究所の保有銘柄一覧",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LXdlSU5FV1ZMNmRpcEpwNUltVzdiNUNDZEJsZ0dxc3pLZ0ZxOGZjR25NU0FLQzR2Ml9wZDlTNVg4N29FMFhmT2J1WFdsNU1XbTk2ZGRnd2R0N2M?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 23:04:27 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "7201.T": [
    {
     "title": "日産自動車の保有銘柄一覧",
@@ -198,17 +163,36 @@
     "theme": "自動車"
    }
   ],
-  "4307.T": [
+  "6098.T": [
    {
-    "title": "Is Nomura Research Institute (TSE:4307) Priced Right Or Already Fully Valued?",
-    "source": "Simply Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nomura-research-institute-tse-4307-181229159.html",
+    "title": "リクルートHD株が反落 利益確定売り、AI関連に資金シフトか",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SSlMxUjV2U3FUUVJDR0FsRGFabXBZRUUxblNLMHNHcnFGU1JNbmU5cTdPYzFFUEtTOG5FZjI0MjRkOEtYTEdCblpDbDFZbnF2QXRRWjJ4c05rZUlDX1M3UTQtaTBOMy16TXB6bQ?oc=5",
+    "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "sentiment": "neg",
+    "theme": "AI"
+   }
+  ],
+  "4452.T": [
+   {
+    "title": "花王(株)【KAOOY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51V05IR1kyZVpHYnJoQVRJWmZyNTZFTy00NkI1NmstYVY0V0xwXzZWaV9NY0FuS08yQ3RRYU5GLXdHM3VtMWVaZnhBS1NFTjl3?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 02:27:53 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "3765.T": [],
-  "9602.T": [],
+  "7832.T": [
+   {
+    "title": "バンダイナムコホールディングスの保有銘柄一覧",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wcmlkaXBIMWJYV1cxUXZ2dHZJckxkTTlKMkxnMVNERWc3WmZjUmFRc2pCNU43Vm1VTDlRQ1hDcUZibWFScTdWTE1FMEpoOVJoSHVJbTRkUHhYRlE?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 23:04:27 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "6027.T": [
    {
     "title": "【解説】弁護士ドットコム株を7割上昇させた「AIプロダクト」の正体",
@@ -217,16 +201,6 @@
     "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
     "sentiment": "pos",
     "theme": "AI"
-   }
-  ],
-  "5599.T": [
-   {
-    "title": "Ｓ＆Ｊ(株)【5599】：現物信用売買内訳時系列",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55bjF2Y3dmUG9sOHl0OUIwTkdaZ280UHJndTQ0WFRMS3NEYWNxRkhXRl9hVmloZ3FtUTJpc2xxeFpLTmd4ZzBFUFpGRVM1SVpPVjFUYTBvNF9xaUkxWEtr?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
    }
   ]
  },
@@ -297,10 +271,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 5,
-   "pos": 0,
+   "mentions": 6,
+   "pos": 1,
    "neg": 0,
-   "prevMentions": 5
+   "prevMentions": 6
+  },
+  {
+   "theme": "AI",
+   "mentions": 2,
+   "pos": 1,
+   "neg": 1,
+   "prevMentions": 2
   },
   {
    "theme": "資源",
@@ -313,13 +294,6 @@
    "theme": "自動車",
    "mentions": 1,
    "pos": 0,
-   "neg": 0,
-   "prevMentions": 1
-  },
-  {
-   "theme": "AI",
-   "mentions": 1,
-   "pos": 1,
    "neg": 0,
    "prevMentions": 1
   }
@@ -3140,16 +3114,6 @@
    "2025-05-01",
    "2025-02-04"
   ],
-  "7201.T": [
-   "2026-11-11",
-   "2026-08-03",
-   "2026-05-13",
-   "2026-02-12",
-   "2025-11-06",
-   "2025-07-30",
-   "2025-05-13",
-   "2025-02-13"
-  ],
   "4307.T": [
    "2026-10-28",
    "2026-07-29",
@@ -3160,25 +3124,45 @@
    "2025-04-24",
    "2025-01-30"
   ],
-  "3765.T": [
-   "2026-11-12",
-   "2026-08-06",
-   "2026-05-07",
-   "2026-02-13",
+  "7201.T": [
+   "2026-11-11",
+   "2026-08-03",
+   "2026-05-13",
+   "2026-02-12",
    "2025-11-06",
-   "2025-08-07",
-   "2025-05-08",
+   "2025-07-30",
+   "2025-05-13",
    "2025-02-13"
   ],
-  "9602.T": [
-   "2026-10-15",
-   "2026-07-15",
-   "2024-01-14",
-   "2023-04-13",
-   "2023-01-11",
-   "2022-10-11",
-   "2022-04-12",
-   "2020-01-13"
+  "6098.T": [
+   "2026-11-11",
+   "2026-08-07",
+   "2026-05-14",
+   "2026-02-09",
+   "2025-11-06",
+   "2025-08-05",
+   "2025-05-09",
+   "2025-02-11"
+  ],
+  "4452.T": [
+   "2026-11-04",
+   "2026-08-05",
+   "2026-05-12",
+   "2026-02-05",
+   "2025-11-05",
+   "2025-08-06",
+   "2025-05-08",
+   "2025-02-06"
+  ],
+  "7832.T": [
+   "2026-11-09",
+   "2026-08-05",
+   "2026-02-04",
+   "2025-11-05",
+   "2025-08-04",
+   "2025-05-07",
+   "2025-02-04",
+   "2024-11-05"
   ],
   "6027.T": [
    "2023-07-25",
