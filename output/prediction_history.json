@@ -22589,6 +22589,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "6273.T",
+      "name": "SMC",
+      "basePrice": 64560.0,
+      "rangeLow": 62895,
+      "rangeHigh": 66225,
+      "predUpRate": 54.8,
+      "condN": 168,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -34098,6 +34113,18 @@
       "entry": 2009,
       "target": 2133,
       "stop": 1916,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "6273.T",
+      "name": "SMC",
+      "basePrice": 64560.0,
+      "entry": 63728,
+      "target": 67057,
+      "stop": 61231,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
