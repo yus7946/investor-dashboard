@@ -149,100 +149,102 @@
   "6963.T": "2027-02-09"
  },
  "news_by_ticker": {
-  "6861.T": [
+  "9501.T": [
    {
-    "title": "公益財団法人キーエンス財団の保有銘柄一覧",
+    "title": "東京電力HD株が一時6.4%高 非公開化報道を材料視",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zUjAtbnE3OTR3cHprcXByMGpnM2dNaTRrSW1iekhCMnV5VzlsTmRza2F3cmZRMUFlY1pxbFdMclhUblFVZ3N1YWZkeTl2eW9uYVJLTDNUbmJWbF83ZEVtOHc3VDVCd1Y1MjRQMA?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 01:09:56 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "6532.T": [
+   {
+    "title": "「専門性より柔軟性」 ベイカレントや山岡家、人材戦略が呼ぶ株高",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidzhUMkNlNFY1WkpXYmtueTlUZ3ppMFBrSm4xeXEwMmJPODFLcjlsNjJyLTkydkNlZmItR3l3QTE1Q1BVTXBtbDRqZGFOeDhhNnZWSE5MODYxNmF4V0dwZUZiajhDTXVwT3FXNQ?oc=5",
+    "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "9202.T": [
+   {
+    "title": "ＡＮＡホールディングス（株）第１回社債型種類株式【92025】：株価・株式情報",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pRkJDMlNiTnBaTkpjVEVEbm82Tzc1aE9uRGZQVVpqTzBIUHAzTVlUQW5Dek4tNW1mcjlPQ3lUNURSRWtXaDN1M3ozaTI5cUtleHk0ZXB5WGN3Vk1t?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mWHg4U3NnM3NhMncyOWoxbjZxUS1RSTZ6SGg4ZGQxeDVvQVlsaDVsVnBrTURwS2RtazBFb2xrMDVodjBaVFoyTmpIWVpPVDZ2V08w?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 14:00:21 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "9201.T": [
+   {
+    "title": "日本航空など空運株が高い 原油価格下落で",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zSll1TzVpQ0d5U25yd1lJWk9kWnVET29lc01sajRZODZyLTJENmFaRWtWaVlxR214RUVCbkRySm5ORG4zSmIxa1c2WjNpU0U1VlgyZDRHQVlCOVFUTm8zX0lmekNWUzEyMF96Ug?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 04:12:29 GMT",
+    "sentiment": "neg",
+    "theme": "資源"
+   }
+  ],
+  "3765.T": [
+   {
+    "title": "株式会社ストラテジックキャピタルがガンホー・オンライン・エンターテイメント株式会社に対する臨時株主総会の招集許可申立てを取下げ",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSTQ0cFVUX2M0NktxSFhZMkNFeVkxaWdqVFFoVzgtQnVabHJXMmE0N2o2V3NDbEJkNGhYY0hWZzRtVUFxcDRHRlFzZ01OTTlLTEZkZGlfcndyOVRzeWI1d2ZWR2xwcUFkVkE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 06:30:02 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4307.T": [
+   {
+    "title": "野村総合研究所の保有銘柄一覧",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03LXdlSU5FV1ZMNmRpcEpwNUltVzdiNUNDZEJsZ0dxc3pLZ0ZxOGZjR25NU0FLQzR2Ml9wZDlTNVg4N29FMFhmT2J1WFdsNU1XbTk2ZGRnd2R0N2M?oc=5",
+    "pubDate": "Wed, 16 Dec 2026 23:04:19 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4565.T": [
+   {
+    "title": "前月末比42.4%高のネクセラファーマなどバイオ株が逆行高。今週はAI株の反転上昇が続けば年末高に期待も",
+    "source": "トウシル",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xUm9UOEVYek5CQjdDbDE1UkE5UlYwNFcyazBvbnpxV09uZy1qdU4wUG1OYUZXaF9zcWZJTVZucWNDcmlXWXB5TVNyWUtOMXVXSDJlTEgtWlFTUQ?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "sentiment": "pos",
+    "theme": "AI"
+   }
+  ],
+  "6273.T": [
+   {
+    "title": "SMCの保有銘柄一覧",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueVNUblZQOEdUWnFHM0tPLTh2dDRSSzBESkgxTGk4d003YU80WURyQk5YZzZhdVdoRE9SdFNkMmQxenAxVVZRd2RqaGRDYzNtdkRnM2tOOXVxZlk?oc=5",
     "pubDate": "Tue, 15 Dec 2026 23:04:27 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "7203.T": [
+  "9404.T": [
    {
-    "title": "Toyota recalls 122,000 vehicles as owners await an engine fix",
-    "source": "TheStreet",
-    "url": "https://www.thestreet.com/automotive/toyota-recalls-122000-vehicles-as-owners-await-an-engine-fix",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "6758.T": [
-   {
-    "title": "【株式】ソニーグループが小反発 岡三証券は目標株価を5400円から5800円に引き上げ(gamebiz)",
+    "title": "日本テレビホールディングスの保有銘柄一覧",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWhRZmNmZ0NneU12TDFSanNVZlQxSGZjSWZmN09fNU5CMmFZcm1xdGtGWU95c1lxWVRIR3MyOHZTSVN2SzAyR01YSFNQaTVaVE5rbVdiQVhPbmg5UWk5OWotRlNvR3FvVngtcEw5WkJfeDk5ay12ZGR1NzdHaFBwQXliUU1fSUE?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 02:01:21 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kOWZIaThaM0wxSEdaTG9EcVlUTkxCVUhTSHZNMkhmRVBYam1PU3FRbHBnaGl3SWR1d2RaRmJHeTNaQzN2clhkQk9FV1lhSHN3VkdOQS1GdmdtdFly?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 23:04:27 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
   ],
-  "4063.T": [
+  "4452.T": [
    {
-    "title": "信越化学工業の保有銘柄一覧",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ca255TGRwRXU3cXJHMDBMQ1BOcGdPTHkxc1pCT19ZYTNHaERhYXNqWldHZ1diaXNwOUt3N2Zjb09hUDdwQzFSVUd2clNfdmdPUVNTa0F6c1ZWdw?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 23:04:19 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "6326.T": [
-   {
-    "title": "(株)クボタ【KUBTY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6aDkteFJyZl9WM1ZnWHRSXy1sWTdQdmppVTFGdjB6bXU5dkdwZW9ZZTVtWkdQZFVSZnJrbXhWYjJEQ1ZGT2ZqRE92SkVlSE1x?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 00:12:57 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "8035.T": [
-   {
-    "title": "Tokyo Electron Stocks Rise 5.88% as U.S. Fab Plans Brighten Equipment Demand",
-    "source": "GuruFocus.com",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/tokyo-electron-stocks-rise-5-175630140.html",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "6501.T": [
-   {
-    "title": "(株)日立製作所【6501】：今の株価の理由は？値動きの背景をAIが解説",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55YktlVWgwaFo0cHlWS0xqWDhtN2tQUGd1RVlXVkxFam82U1RnVy01V1hfYzgwcXc5cUE3NTFkMDRPN3p2WkNDWHA4UWZXQTdndmFsNDhMUUw1dGVYVS1r?oc=5",
-    "pubDate": "Fri, 11 Dec 2026 06:53:49 GMT",
-    "sentiment": "neu",
-    "theme": "AI"
-   }
-  ],
-  "6902.T": [
-   {
-    "title": "デンソーの保有銘柄一覧",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zc3Z1YjlYaVNfTDNrVGZrbDc0SzFXY0UyYlZEZ3lmM2N4U1YwZ0p1UUdrczBEMXV2eElSemxXS05WM2ZjM2tTbEZHQzAtMHJsNlF3ekVKcXJjUQ?oc=5",
-    "pubDate": "Wed, 16 Dec 2026 23:04:19 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "5108.T": [
-   {
-    "title": "ブリヂストン[5108]の株価・株主優待など。",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ha09ZQm1OVmVxVy1rZk9TTjIxVzdyVF9MWWprZjJuX2lpM0JtWFZEeTVFVHBxZ3dXNndYcWM2REQ4aV9OdWJEMmNXcFpDcUoxV2VxZzRhWFphUQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 12:03:02 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "4543.T": [
-   {
-    "title": "テルモ新中計は｢背伸びした｣M＆A視野､2つの誤算どう生かす",
-    "source": "四季報オンライン",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxVllfYnJDc1dEM2ZiTjNNU1czekRLVC1EUy1BeHBLcWNYRjJuZGQwZTVmN0VyNHFVN0hFbG9RMVhBM2Nqc1BFT2FLNFBoYnJ2cjdiVjV2QQ?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 03:00:00 GMT",
+    "title": "花王株を100株買うのに必要な金額は65万円台→32万円台、足元は40万円台に。株式分割から5カ月、株価はどう動いた？",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Tc005OF91RE1Cak5lYjUyWU9oNG9Xc2lYZzJFMHR3b2RfVWpLQlZva213dEtrM1hTTEtpdjYydEtMN1ZyZ2M5MDJaNGIwZjBJX2p1c1RiSmFidDhtOGJCejhxV0FDcGVjSDZ0ckU0WlpkTmY4S0h0Q1VUNG00U3M?oc=5",
+    "pubDate": "Tue, 15 Dec 2026 08:27:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -311,15 +313,22 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 9,
+   "mentions": 8,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 9
+   "prevMentions": 8
+  },
+  {
+   "theme": "資源",
+   "mentions": 1,
+   "pos": 0,
+   "neg": 1,
+   "prevMentions": 1
   },
   {
    "theme": "AI",
    "mentions": 1,
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
    "prevMentions": 1
   }
@@ -3103,105 +3112,105 @@
   "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
  },
  "past_earnings": {
-  "6861.T": [
-   "2026-10-29",
-   "2026-07-28",
+  "9501.T": [
+   "2026-07-29",
+   "2026-04-29",
+   "2026-01-29",
+   "2025-07-30",
+   "2024-04-29",
+   "2024-01-30",
+   "2023-10-30",
+   "2023-08-01"
+  ],
+  "6532.T": [
+   "2026-10-15",
+   "2026-07-15",
+   "2024-10-09",
+   "2024-07-10",
+   "2024-04-11",
+   "2024-01-11",
+   "2023-10-12",
+   "2023-07-13"
+  ],
+  "9202.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-29",
+   "2026-01-30",
+   "2025-10-29",
+   "2025-07-29",
+   "2025-04-30",
+   "2025-02-03"
+  ],
+  "9201.T": [
+   "2026-11-01",
+   "2026-08-02",
+   "2026-04-29",
+   "2026-02-02",
+   "2025-10-29",
+   "2025-07-29",
+   "2025-05-01",
+   "2025-02-04"
+  ],
+  "3765.T": [
+   "2026-11-12",
+   "2026-08-06",
+   "2026-05-07",
+   "2026-02-13",
+   "2025-11-06",
+   "2025-08-07",
+   "2025-05-08",
+   "2025-02-13"
+  ],
+  "4307.T": [
+   "2026-10-28",
+   "2026-07-29",
    "2026-04-24",
    "2026-01-29",
    "2025-10-29",
-   "2025-07-29",
-   "2025-04-25",
-   "2025-01-30"
-  ],
-  "7203.T": [
-   "2026-11-04",
-   "2026-08-04",
-   "2026-05-08",
-   "2026-02-06",
-   "2025-11-05",
-   "2025-08-06",
-   "2025-05-08",
-   "2025-02-04"
-  ],
-  "6758.T": [
-   "2026-11-05",
-   "2026-07-30",
-   "2026-05-07",
-   "2026-02-04",
-   "2025-11-10",
-   "2025-08-06",
-   "2025-05-13",
-   "2025-02-12"
-  ],
-  "4063.T": [
-   "2026-10-27",
-   "2026-07-24",
-   "2026-04-28",
-   "2026-01-27",
-   "2025-10-24",
-   "2025-07-23",
-   "2025-04-25",
-   "2025-01-28"
-  ],
-  "6326.T": [
-   "2026-11-08",
-   "2026-08-04",
-   "2026-05-08",
-   "2026-02-11",
-   "2025-11-06",
-   "2025-08-05",
-   "2025-05-08",
-   "2025-02-12"
-  ],
-  "8035.T": [
-   "2026-10-29",
-   "2026-07-30",
-   "2026-04-29",
-   "2026-02-06",
-   "2025-10-31",
-   "2025-07-31",
-   "2025-04-30",
-   "2025-02-06"
-  ],
-  "6501.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-27",
-   "2026-01-28",
-   "2025-10-30",
-   "2025-07-31",
-   "2025-04-27",
-   "2025-01-31"
-  ],
-  "6902.T": [
-   "2026-10-28",
-   "2026-07-30",
-   "2026-04-27",
-   "2026-02-02",
-   "2025-10-30",
-   "2025-07-30",
+   "2025-07-28",
    "2025-04-24",
    "2025-01-30"
   ],
-  "5108.T": [
-   "2026-11-12",
+  "4565.T": [
+   "2026-10-29",
+   "2026-08-06",
+   "2026-02-13",
+   "2025-10-30",
+   "2025-08-07",
+   "2025-05-02",
+   "2025-02-14",
+   "2024-11-01"
+  ],
+  "6273.T": [
+   "2026-11-13",
    "2026-08-07",
    "2026-05-14",
-   "2026-02-16",
-   "2025-11-12",
+   "2026-02-11",
+   "2025-11-13",
    "2025-08-08",
-   "2025-05-15",
-   "2025-02-17"
-  ],
-  "4543.T": [
-   "2026-11-12",
-   "2026-08-06",
-   "2026-05-15",
-   "2026-02-13",
-   "2025-11-12",
-   "2025-08-07",
    "2025-05-14",
-   "2025-02-13"
+   "2025-02-14"
+  ],
+  "9404.T": [
+   "2020-05-13",
+   "2020-02-05",
+   "2019-02-06",
+   "2018-01-31",
+   "2017-07-27",
+   "2017-05-10",
+   "2017-02-01",
+   "2016-11-09"
+  ],
+  "4452.T": [
+   "2026-11-04",
+   "2026-08-05",
+   "2026-05-12",
+   "2026-02-05",
+   "2025-11-05",
+   "2025-08-06",
+   "2025-05-08",
+   "2025-02-06"
   ]
  }
 }
