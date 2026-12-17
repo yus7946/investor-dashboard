@@ -22604,6 +22604,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "9404.T",
+      "name": "日本テレビホールディングス",
+      "basePrice": 2928.0,
+      "rangeLow": 2881,
+      "rangeHigh": 2975,
+      "predUpRate": 52.0,
+      "condN": 179,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -34125,6 +34140,18 @@
       "entry": 63728,
       "target": 67057,
       "stop": 61231,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "9404.T",
+      "name": "日本テレビホールディングス",
+      "basePrice": 2928.0,
+      "entry": 2905,
+      "target": 2998,
+      "stop": 2835,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
