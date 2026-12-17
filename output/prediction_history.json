@@ -22574,6 +22574,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "4565.T",
+      "name": "ネクセラファーマ",
+      "basePrice": 2040.0,
+      "rangeLow": 1978,
+      "rangeHigh": 2102,
+      "predUpRate": 50.9,
+      "condN": 173,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -34059,6 +34074,30 @@
       "entry": 6863,
       "target": 7145,
       "stop": 6651,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3479.0,
+      "entry": 3456,
+      "target": 3549,
+      "stop": 3386,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-16",
+      "ticker": "4565.T",
+      "name": "ネクセラファーマ",
+      "basePrice": 2040.0,
+      "entry": 2009,
+      "target": 2133,
+      "stop": 1916,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
