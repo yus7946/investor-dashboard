@@ -324,7 +324,7 @@ def main():
     overnight = cache.get("overnight") if light else _load_heavy_cache().get("overnight")
     rebuilt_overnight = False
     now_jst = datetime.now(JST)
-    in_window = (6, 0) <= (now_jst.hour, now_jst.minute) < (15, 30)
+    in_window = (6, 25) <= (now_jst.hour, now_jst.minute) < (15, 30)  # 米国の確定データ・先物の清算値が出そろう6:25以降
     if is_final_for_today(overnight):
         cache["overnight"] = overnight  # 保存し直すキャッシュにも残す
     elif not light or in_window:

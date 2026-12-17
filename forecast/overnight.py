@@ -733,32 +733,43 @@ def patch_missing_day(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp
     return px, n
 
 
-def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> list[str]:
-    """CMEの先物は米中部17:00（日本時間 冬8:00・夏7:00）に取引が再開すると、Yahooの最新の日足の終値が
-    清算値から「いまの価格」に置き換わる。寄付き後に実行すると、前日の終値のつもりで東京時間の値動きを含む価格を
-    使ってしまう（2026-11-18〜20に発生。11/19は前日比-0.29%を+0.75%と読み、寄付きの的中が41%に落ちた）。
-    学習データ（確定した日足＝清算値）とそろえるため、取引が再開していたら清算時刻ごろの1時間足の終値で置き換える。"""
+def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> tuple[pd.DataFrame, list[str]]:
+    """先物の「前日の終値」を、対象日より前で最後の清算値（清算時刻ごろの1時間足の終値）にそろえる。
+    Yahooの最新の日足の終値は、清算（米中部15:00）の後も取引が続く16:00まで（日本時間 冬6〜7時）と、夕方17:00の再開後
+    （冬8:00〜）は「いまの価格」になる。学習データの日足の終値はおおむね清算値なので、本番でも清算値を使う。
+    - 寄付き後の実行で東京時間の値動きが混ざる（2026-11-18〜20。11/19は-0.29%を+0.75%と読んだ）
+    - 6時台の実行で清算後の取引の価格になる（12/9・12/11・12/15に0.3〜0.4ptずれた）
+    - 月曜・祝日明けは日曜夕方からの取引の価格になり、前営業日の清算値にたどり着けなかった（12/14に約1ptずれた）
+    いずれも、1時間足から清算値を取り直し、その後〜対象日前日の日足は使わない（欠損にする）ことで防ぐ。"""
     syms = [s for s in FUT_SETTLE if s in px["Close"].columns]
     try:
-        h = yf.download(syms, period="5d", interval="1h", auto_adjust=True, group_by="column", progress=False)["Close"]
+        h = yf.download(syms, period="10d", interval="1h", auto_adjust=True, group_by="column", progress=False)["Close"]
         h.index = h.index.tz_convert("America/Chicago")
     except Exception as e:  # 取得できなければ日足のまま（予報は出す）
         print(f"  [警告] 先物の1時間足を取得できず: {e}")
-        return []
+        return px, []
     fixed = []
     for s in syms:
-        col = px["Close"][s].dropna()
-        col = col[col.index < target]
-        if col.empty or s not in h.columns:
+        if s not in h.columns:
             continue
-        d = col.index[-1]  # 予報が「前日の終値」として使う日足
         bars = h[s].dropna()
-        bars = bars[bars.index.date == d.date()]
-        settle = bars[bars.index.hour == FUT_SETTLE[s]]
-        if (bars.index.hour >= 17).any() and len(settle):  # 夕方の取引再開後＝日足が「いまの価格」になっている
-            px.loc[d, ("Close", s)] = float(settle.iloc[0])
+        settle = bars[bars.index.hour == FUT_SETTLE[s]]  # 米中部の日付ごとに1本（清算時刻ごろの足）
+        settle.index = settle.index.tz_localize(None).normalize()
+        settle = settle[settle.index < target]
+        if settle.empty:
+            continue
+        d, v = settle.index[-1], float(settle.iloc[-1])  # 対象日より前で最後の清算値
+        col = px["Close"][s]
+        later = col.index[(col.index > d) & (col.index < target) & col.notna()]
+        if len(later):  # 清算後〜対象日前日の日足（日曜夕方の取引・進行中の取引）は使わない
+            px.loc[later, ("Close", s)] = np.nan
+        if d not in px.index:
+            px = px.reindex(px.index.append(pd.DatetimeIndex([d])).sort_values())
+        old = px.loc[d, ("Close", s)]
+        if len(later) or pd.isna(old) or abs(old / v - 1) > 0.0005:
+            px.loc[d, ("Close", s)] = v
             fixed.append(s)
-    return fixed
+    return px, fixed
 
 
 def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | None = None,
@@ -773,8 +784,12 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     if px is None or px.empty:
         return None
     target = _target_date(now)
+    # 確定予報になるのは、対象日の6:25（米国の確定データ・先物の清算値が出そろう時刻）〜大引け前に作った予報だけ
+    final_window = target.date() == now.date() and (6, 25) <= (now.hour, now.minute) < (15, 30)
     px, patched = patch_missing_day(px, tickers, target)
-    fixed = fix_futures_close(px, target)
+    # 先物を清算値にそろえるのは確定予報を作る時だけ。夜の暫定予報は、東京の引け後の動きを含む「いまの価格」のほうが新しい
+    # （夜に清算値へそろえると、東京の取引より前の清算値と東京の終値を比べることになり、その日の東京の値動きが逆向きに出る）
+    px, fixed = fix_futures_close(px, target) if final_window else (px, [])
     panel, inputs = build_panel(px, tickers, target)
     inputs["futuresFixed"] = fixed  # 点検用: 取引再開後の価格を清算値に置き換えた先物
     inputs["patchedDay"] = patched  # 点検用: 前営業日の日足を1時間足から補った銘柄数
@@ -822,7 +837,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         with open(HISTORY_PATH, encoding="utf-8") as f:
             history = json.load(f)
     base = str(panel.date.max().date())
-    provisional = stale or not (target.date() == now.date() and (6, 0) <= (now.hour, now.minute) < (15, 30))
+    provisional = stale or not final_window
     pend = history.get("pending")
     replay = (_replay_pending(px, tickers, pend, panel)
               if pend and pend.get("preds") and pd.Timestamp(pend["b"]) < panel.date.max() else None)
