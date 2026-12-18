@@ -1,47 +1,26 @@
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: AJINY"}}}
 
-e2e last graded: {"d": "2026-11-20", "n": 163, "cc": 151, "gap": 139, "gn": 161, "hcN": 130, "hc": 121, "agN": 141, "ag": 130, "mp": 19.7, "mUp": false, "m": "v2", "at": "10:27", "x": "予報を寄付き後に作り、日経先物などの価格に東京の取引時間中の値動きが混ざる不具合（11/21修正済み）があった", "rp": {"nkd": -2.56, "cc": 92.6, "gap": 98.8}, "fl": ["寄付き後に作成（10:27）", "確定データでの再現と寄付きの的中が-12pt違う"]}
-e2e ok: 2026-11-24 stocks 163 inputs {'spxPct': -3.7, 'soxPct': -10.73, 'usdjpyPct': 0.2, 'usdjpy': 159.71, 'nkdPct': -3.27, 'nkd': 54590.0, 'n225': 56437.0, 'n225Estimated': False, 'ridgeMissing': [], 'futuresFixed': []} val 59.8 66.7
-
-replay 2026-10-22: 終値45.3% 寄付き56.5% 市場58%→下 先物0.67%
-replayjson {"d": "2026-10-22", "cc": 45.3, "gap": 56.5, "nkd": 0.67}
-replay 2026-10-23: 終値38.5% 寄付き73.9% 市場73%→下 先物-0.31%
-replayjson {"d": "2026-10-23", "cc": 38.5, "gap": 73.9, "nkd": -0.31}
-replay 2026-10-26: 終値40.6% 寄付き51.3% 市場44%→上 先物-0.01%
-replayjson {"d": "2026-10-26", "cc": 40.6, "gap": 51.3, "nkd": -0.01}
-replay 2026-10-27: 終値74.5% 寄付き74.8% 市場52%→上 先物1.12%
-replayjson {"d": "2026-10-27", "cc": 74.5, "gap": 74.8, "nkd": 1.12}
-replay 2026-10-28: 終値66.7% 寄付き77.4% 市場56%→下 先物1.86%
-replayjson {"d": "2026-10-28", "cc": 66.7, "gap": 77.4, "nkd": 1.86}
-replay 2026-10-29: 終値54.0% 寄付き43.4% 市場67%→下 先物1.67%
-replayjson {"d": "2026-10-29", "cc": 54.0, "gap": 43.4, "nkd": 1.67}
-replay 2026-10-30: 終値60.6% 寄付き63.1% 市場64%→下 先物0.43%
-replayjson {"d": "2026-10-30", "cc": 60.6, "gap": 63.1, "nkd": 0.43}
-replay 2026-11-02: 終値63.5% 寄付き68.2% 市場34%→下 先物-1.04%
-replayjson {"d": "2026-11-02", "cc": 63.5, "gap": 68.2, "nkd": -1.04}
-replay 2026-11-04: 終値47.2% 寄付き59.6% 市場59%→下 先物0.03%
-replayjson {"d": "2026-11-04", "cc": 47.2, "gap": 59.6, "nkd": 0.03}
-replay 2026-11-05: 終値77.4% 寄付き87.0% 市場83%→上 先物1.55%
-replayjson {"d": "2026-11-05", "cc": 77.4, "gap": 87.0, "nkd": 1.55}
-replay 2026-11-06: 終値98.1% 寄付き93.2% 市場21%→下 先物-6.02%
-replayjson {"d": "2026-11-06", "cc": 98.1, "gap": 93.2, "nkd": -6.02}
-replay 2026-11-09: 終値44.4% 寄付き59.2% 市場49%→上 先物1.45%
-replayjson {"d": "2026-11-09", "cc": 44.4, "gap": 59.2, "nkd": 1.45}
-replay 2026-11-10: 終値80.9% 寄付き78.6% 市場61%→上 先物3.73%
-replayjson {"d": "2026-11-10", "cc": 80.9, "gap": 78.6, "nkd": 3.73}
-replay 2026-11-11: 終値37.9% 寄付き50.3% 市場46%→上 先物-0.61%
-replayjson {"d": "2026-11-11", "cc": 37.9, "gap": 50.3, "nkd": -0.61}
-replay 2026-11-12: 終値31.9% 寄付き56.9% 市場42%→下 先物1.29%
-replayjson {"d": "2026-11-12", "cc": 31.9, "gap": 56.9, "nkd": 1.29}
-replay 2026-11-13: 終値60.5% 寄付き58.2% 市場61%→上 先物0.7%
-replayjson {"d": "2026-11-13", "cc": 60.5, "gap": 58.2, "nkd": 0.7}
-replay 2026-11-16: 終値55.8% 寄付き70.3% 市場64%→下 先物-0.09%
-replayjson {"d": "2026-11-16", "cc": 55.8, "gap": 70.3, "nkd": -0.09}
-replay 2026-11-17: 終値79.0% 寄付き74.5% 市場38%→下 先物-0.73%
-replayjson {"d": "2026-11-17", "cc": 79.0, "gap": 74.5, "nkd": -0.73}
-replay 2026-11-18: 終値67.5% 寄付き57.6% 市場48%→下 先物0.08%
-replayjson {"d": "2026-11-18", "cc": 67.5, "gap": 57.6, "nkd": 0.08}
-replay 2026-11-19: 終値44.7% 寄付き60.4% 市場39%→上 先物-0.29%
-replayjson {"d": "2026-11-19", "cc": 44.7, "gap": 60.4, "nkd": -0.29}
-replay 2026-11-20: 終値92.6% 寄付き98.8% 市場18%→下 先物-2.56%
-replayjson {"d": "2026-11-20", "cc": 92.6, "gap": 98.8, "nkd": -2.56}
+['SZKMY']: OperationalError('database is locked')
+panel (197478, 83) 2021-12-20〜2026-12-18 検証14四半期（古い期間＝2024-10-01より前）
+本番     905日 相対的中57.36%・順位相関+0.1944
+Traceback (most recent call last):
+  File "/home/runner/work/investor-dashboard/investor-dashboard/research/relative2.py", line 125, in <module>
+    main()
+  File "/home/runner/work/investor-dashboard/investor-dashboard/research/relative2.py", line 108, in main
+    reg = walk(panel, ov.FEATURES_REL, a.quarters, "reg")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/investor-dashboard/investor-dashboard/research/relative2.py", line 47, in walk
+    s = m.fit(tr[feats], (tr.y_rel / tr.vol20).clip(-5, 5)).predict(te[feats])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 448, in fit
+    y = _check_y(y, estimator=self)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 1369, in _check_y
+    _assert_all_finite(y, input_name="y", estimator_name=estimator_name)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 137, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 186, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input y contains NaN.
