@@ -29,13 +29,18 @@ jobs:
       - run: pip install -r requirements.txt lightgbm  # lightgbm は研究用（ランキング学習の実験）
       - name: Run experiments
         run: |
-          # request.txt の先頭が "relative2" なら選び分けの実験、それ以外は従来の experiment.py
-          REQ=$(cat research/request.txt)
-          case "$REQ" in
-            relative2*) CMD="research/relative2.py ${REQ#relative2}" ;;
-            *) CMD="research/experiment.py $REQ" ;;
-          esac
-          python -W ignore $CMD 2>&1 | grep -v "Failed download\|delisted\|possibly" | tee research/last_run.log
+          # request.txt の1行ごとに実験を順番に実行する（先頭が "relative2" なら選び分けの実験、それ以外は experiment.py）
+          : > research/last_run.log
+          while IFS= read -r REQ || [ -n "$REQ" ]; do
+            REQ="${REQ%$'\r'}"  # Windowsで編集した時の行末のCRを除く
+            [ -z "$REQ" ] && continue
+            case "$REQ" in
+              relative2*) CMD="research/relative2.py ${REQ#relative2}" ;;
+              *) CMD="research/experiment.py $REQ" ;;
+            esac
+            echo "=== $REQ ===" | tee -a research/last_run.log
+            python -W ignore $CMD < /dev/null 2>&1 | grep -v "Failed download\|delisted\|possibly" | tee -a research/last_run.log
+          done < research/request.txt
       - name: Commit results
         run: |
           git config user.name "github-actions"

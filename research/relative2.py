@@ -42,6 +42,7 @@ def walk(d: pd.DataFrame, feats: list[str], quarters: int, kind: str = "clf") ->
         if kind == "clf":
             s = ov._model().fit(tr[feats], (tr.y_rel > 0).astype(int)).predict_proba(te[feats])[:, 1]
         elif kind == "reg":
+            tr = tr[tr.vol20.notna() & (tr.vol20 > 0)]  # ふだんの値動きがまだ計算できない初期の行は除く
             m = HistGradientBoostingRegressor(max_iter=150, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=400,
                                               l2_regularization=1.0, random_state=0)
             s = m.fit(tr[feats], (tr.y_rel / tr.vol20).clip(-5, 5)).predict(te[feats])

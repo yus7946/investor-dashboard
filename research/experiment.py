@@ -39,6 +39,8 @@ RESULTS = os.path.join(HERE, "results.jsonl")
 BASE = ov.OVERNIGHT + ov.STOCK
 P = ov.FEATURES
 PRE = ["nkd_pre", "nkd_delta", "pred_delta", "es_delta"]  # 寄付き直前の先物（PDCA#12）
+# 米国の主要な経済指標の発表日（PDCA#17）: 前の晩の米国市場で発表があったか／対象日の夜（東京の引け後）に発表を控えているか
+USEVT = [f"{k}_{w}" for k in ("fomc", "nfp", "cpi") for w in ("prev", "next")]
 # 「この指標が上がるほど上がりやすい」が理屈で決まる特徴量（単調性制約の対象）
 UP = {"nkd", "spx", "pred_gap", "pred_sox", "pred_fx", "pred_all", "adr_imp", "ewj_imp", "pred_ridge", "pred_ridge_adr",
       *ov.EXTRA_SEC}
@@ -123,6 +125,8 @@ EXPERIMENTS = {
     "gbm_mf": (P, gbm(max_features=0.5)),  # 分岐ごとに特徴量の半分だけ見る
     "gbm_slow": (P, gbm(learning_rate=0.03, max_iter=400, min_samples_leaf=800)),  # ゆっくり・強い正則化
     "bag5": (P, Bag),  # 5本の平均
+    # PDCA#17（2026-12）: 米国の主要な経済指標の発表日
+    "usevt": (P + USEVT, None),
     # PDCA#12（2026-11）: 寄付き直前の先物（1時間足は直近730日のみ）
     "preopen": (P + PRE, None),
     "preopen_nkd": (P + ["nkd_pre", "nkd_delta", "pred_delta"], None),
@@ -239,6 +243,35 @@ def add_preopen(panel: pd.DataFrame, px: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
+def add_us_events(panel: pd.DataFrame) -> pd.DataFrame:
+    """data/us_events.json（FRB・米労働統計局の公式の発表日）から、行t（翌営業日の予報）ごとに
+    _prev: 米国の日付が [t, 翌営業日) の発表＝翌営業日の寄付き前に終わる米国市場で発表があった
+    _next: 米国の日付が 翌営業日 の発表＝翌営業日の東京の取引のあと（その夜）に発表を控えている"""
+    ev = json.load(open(os.path.join(os.path.dirname(HERE), "data", "us_events.json"), encoding="utf-8"))
+    days = pd.DatetimeIndex(sorted(panel.date.unique()))
+    nxt = days[1:].append(pd.DatetimeIndex([days[-1] + pd.Timedelta(days=1)]))
+    rows = pd.DataFrame(index=days)
+    for k in ("fomc", "nfp", "cpi"):
+        E = pd.DatetimeIndex(pd.to_datetime(ev[k])).values
+        rows[k + "_prev"] = [float(((E >= t.to_datetime64()) & (E < n.to_datetime64())).any()) for t, n in zip(days, nxt)]
+        rows[k + "_next"] = [float((E == n.to_datetime64()).any()) for n in nxt]
+    print("米国の発表日（予報の対象日の数）:", {c: int(rows[c].sum()) for c in rows.columns}, flush=True)
+    return panel.merge(rows, left_on="date", right_index=True, how="left")
+
+
+def event_report(base: dict, panel: pd.DataFrame):
+    """本番モデルの的中を、米国の発表の前の晩／当日（夜に発表）とそれ以外で比べる（効果の有無の目安）。"""
+    P = base["_preds"]["y_cc"].merge(panel[["date", "tk"] + USEVT], on=["date", "tk"])
+    G = base["_preds"]["y_gap"].merge(panel[["date", "tk"] + USEVT], on=["date", "tk"])
+    se = lambda x: x.std(ddof=1) / np.sqrt(len(x))
+    for c in USEVT:
+        dc = P.assign(h=(P.p > .5) == P.label).groupby("date").agg(h=("h", "mean"), e=(c, "first"))
+        dg = G.assign(h=(G.p > .5) == G.label).groupby("date").h.mean()
+        on, off = dc[dc.e == 1], dc[dc.e != 1]
+        print(f"   {c}: 該当{len(on)}日 終値{on.h.mean() * 100:.1f}%(±{se(on.h) * 100:.1f}) 寄付き{dg[on.index].mean() * 100:.1f}%"
+              f" ／ それ以外 終値{off.h.mean() * 100:.1f}% 寄付き{dg[off.index].mean() * 100:.1f}%", flush=True)
+
+
 def market_paired(base: dict, cand: dict) -> tuple[float, float]:
     """市場全体（銘柄の上昇確率の平均 vs 全銘柄の平均騰落）の的中の差。日ごとの0/1の差の平均と標準誤差。"""
     def daily(v):
@@ -314,6 +347,8 @@ def main():
     panel, _ = ov.build_panel(px, [t for t, _ in MASTER], target)
     if any(n.startswith("preopen") for n in a.names):
         panel = add_preopen(panel, px)
+    if any(n.startswith("usevt") for n in a.names):
+        panel = add_us_events(panel)
     print(f"panel rows={len(panel)} stocks={panel.tk.nunique()} last={panel.date.max().date()}", flush=True)
     names = a.names or list(EXPERIMENTS)
     baseline = names[0]  # 先頭の実験を比較の基準にする
@@ -329,6 +364,8 @@ def main():
         v["_mret"] = panel.groupby("date").y_cc.mean().rename("ret")
         if name == baseline:
             base = v
+            if any(n.startswith("usevt") for n in names):
+                event_report(base, panel)
         row = {
             "at": datetime.now(ov.JST).strftime("%Y-%m-%d %H:%M"), "name": name, "period": a.period,
             "from": v["from"], "to": v["to"], "nFeat": len(feats),
