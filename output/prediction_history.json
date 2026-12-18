@@ -22919,6 +22919,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-17",
+      "ticker": "6027.T",
+      "name": "弁護士ドットコム",
+      "basePrice": 4120.0,
+      "rangeLow": 3977,
+      "rangeHigh": 4263,
+      "predUpRate": 49.1,
+      "condN": 167,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -34701,6 +34716,18 @@
       "entry": 4060,
       "target": 4168,
       "stop": 3979,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-17",
+      "ticker": "6027.T",
+      "name": "弁護士ドットコム",
+      "basePrice": 4120.0,
+      "entry": 4049,
+      "target": 4335,
+      "stop": 3835,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
