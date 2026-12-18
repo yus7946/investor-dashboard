@@ -1,3 +1,1 @@
---quarters 14 prod fxfix glob glob_ridge
-relative2 --quarters 14 --exp sect,hi52
---quarters 4 prod lasthr
+e2e

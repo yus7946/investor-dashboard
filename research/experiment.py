@@ -126,7 +126,7 @@ EXPERIMENTS = {
     "gbm_slow": (P, gbm(learning_rate=0.03, max_iter=400, min_samples_leaf=800)),  # ゆっくり・強い正則化
     "bag5": (P, Bag),  # 5本の平均
     # PDCA#18（2026-12）: ドル円をFXY（米国の引け時点）から作る／世界の夜間の動き／前日の引け際の値動き
-    "fxfix": (P, None),  # 別の土台（FXYから作ったドル円）で作り直したパネルで検証する（main で処理）
+    "fxfix": (P, None),  # 本番の既定と逆のドル円の取り方で作り直したパネルで検証する（main で処理。v3以降は「従来のJPY=X」との比較）
     "glob": (P + [f"g_{k}" for k in ov.GLOBAL], None),
     "glob_ridge": ([{"pred_ridge_adr": "pred_ridge_g"}.get(f, f) for f in P], None),
     "lasthr": (P + ["lh_r", "lh_mkt", "lh_rel"], None),
@@ -367,6 +367,8 @@ def main():
     if "e2e" in a.names:
         e2e()
         a.names.remove("e2e")
+        if not a.names:  # e2e だけなら、ここで終わる（全実験を回さない）
+            return
     px = load_px(a.period, a.refresh)
     rp = [n for n in a.names if n.startswith("replay=")]
     if rp:
@@ -383,10 +385,11 @@ def main():
     if "lasthr" in a.names:
         panel = add_lasthour(panel)
     panel_fx = None
-    if "fxfix" in a.names:  # ドル円をFXYから作った土台
-        ov.FX_FROM_ETF = True
+    if "fxfix" in a.names:  # 本番の既定と逆のドル円の取り方で作った土台（既定は元に戻す）
+        prev = ov.FX_FROM_ETF
+        ov.FX_FROM_ETF = not prev
         panel_fx, _ = ov.build_panel(px, [t for t, _ in MASTER], target)
-        ov.FX_FROM_ETF = False
+        ov.FX_FROM_ETF = prev
     print(f"panel rows={len(panel)} stocks={panel.tk.nunique()} last={panel.date.max().date()}", flush=True)
     names = a.names or list(EXPERIMENTS)
     baseline = names[0]  # 先頭の実験を比較の基準にする
