@@ -1,26 +1,22 @@
+=== relative2 --quarters 14 --exp ens,more,rank,y10 ===
 
-['SZKMY']: OperationalError('database is locked')
 panel (197478, 83) 2021-12-20〜2026-12-18 検証14四半期（古い期間＝2024-10-01より前）
-本番     905日 相対的中57.36%・順位相関+0.1944
-Traceback (most recent call last):
-  File "/home/runner/work/investor-dashboard/investor-dashboard/research/relative2.py", line 125, in <module>
-    main()
-  File "/home/runner/work/investor-dashboard/investor-dashboard/research/relative2.py", line 108, in main
-    reg = walk(panel, ov.FEATURES_REL, a.quarters, "reg")
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/investor-dashboard/investor-dashboard/research/relative2.py", line 47, in walk
-    s = m.fit(tr[feats], (tr.y_rel / tr.vol20).clip(-5, 5)).predict(te[feats])
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/base.py", line 1403, in wrapper
-    return fit_method(estimator, *args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py", line 448, in fit
-    y = _check_y(y, estimator=self)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 1369, in _check_y
-    _assert_all_finite(y, input_name="y", estimator_name=estimator_name)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 137, in _assert_all_finite
-    _assert_all_finite_element_wise(
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 186, in _assert_all_finite_element_wise
-    raise ValueError(msg_err)
-ValueError: Input y contains NaN.
+本番     905日 相対的中57.37%・順位相関+0.1947
+ens    905日 相対的中57.13%・順位相関+0.1941 ／ vs 本番: 相対-0.24pt(±0.06) 順位相関-0.0006(±0.0007) ／ 古い期間だけ: 相対-0.22pt(±0.11) 順位相関-0.0001(±0.0011)
+more   905日 相対的中57.26%・順位相関+0.1942 ／ vs 本番: 相対-0.11pt(±0.08) 順位相関-0.0006(±0.0010) ／ 古い期間だけ: 相対-0.12pt(±0.13) 順位相関-0.0010(±0.0016)
+rank   905日 相対的中56.26%・順位相関+0.1651 ／ vs 本番: 相対-1.11pt(±0.18) 順位相関-0.0297(±0.0034) ／ 古い期間だけ: 相対-1.23pt(±0.29) 順位相関-0.0339(±0.0052)
+
+y10    905日 相対的中57.40%・順位相関+0.1961 ／ vs 本番: 相対+0.02pt(±0.08) 順位相関+0.0014(±0.0012) ／ 古い期間だけ: 相対+0.02pt(±0.15) 順位相関+0.0044(±0.0022)
+=== --quarters 14 prod usevt ===
+米国の発表日（予報の対象日の数）: {'fomc_prev': 40, 'fomc_next': 36, 'nfp_prev': 59, 'nfp_next': 55, 'cpi_prev': 58, 'cpi_next': 58}
+panel rows=197478 stocks=162 last=2026-12-18
+   fomc_prev: 該当30日 終値57.1%(±3.4) 寄付き68.8% ／ それ以外 終値60.8% 寄付き68.4%
+   fomc_next: 該当27日 終値59.6%(±3.3) 寄付き68.1% ／ それ以外 終値60.7% 寄付き68.4%
+   nfp_prev: 該当44日 終値64.0%(±2.8) 寄付き73.6% ／ それ以外 終値60.5% 寄付き68.1%
+   nfp_next: 該当40日 終値61.0%(±3.1) 寄付き66.8% ／ それ以外 終値60.6% 寄付き68.5%
+   cpi_prev: 該当43日 終値58.1%(±2.6) 寄付き71.1% ／ それ以外 終値60.8% 寄付き68.3%
+   cpi_next: 該当43日 終値61.0%(±2.4) 寄付き71.3% ／ それ以外 終値60.6% 寄付き68.2%
+prod     終値60.7%(高確信72.3%/37539件) 寄付き68.4%(高確信79.0%/71210件) 市場69.7%(強78.0%) AUC 0.6505/0.7516 45s
+usevt    終値60.5%(高確信72.3%/37424件) 寄付き68.4%(高確信78.9%/71303件) 市場68.8%(強78.0%) AUC 0.6498/0.7517 61s
+         vs prod: 終値-0.15pt(±0.11) 寄付き+0.02pt(±0.05) ／ 直近60日: 終値-0.11pt(±0.21) 寄付き-0.1pt(±0.11) ／ 市場-0.88pt(±0.56)
+         古い6四半期だけ: 終値-0.07pt(±0.19) 寄付き+0.08pt(±0.1)
