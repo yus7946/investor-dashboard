@@ -22934,6 +22934,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-17",
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "basePrice": 7162.0,
+      "rangeLow": 7016,
+      "rangeHigh": 7308,
+      "predUpRate": 46.1,
+      "condN": 165,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-17",
+      "ticker": "5599.T",
+      "name": "S&J",
+      "basePrice": 1957.0,
+      "rangeLow": 1874,
+      "rangeHigh": 2040,
+      "predUpRate": 51.5,
+      "condN": 68,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -34728,6 +34758,18 @@
       "entry": 4049,
       "target": 4335,
       "stop": 3835,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-17",
+      "ticker": "7832.T",
+      "name": "バンダイナムコHD",
+      "basePrice": 7162.0,
+      "entry": 7089,
+      "target": 7381,
+      "stop": 6870,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
