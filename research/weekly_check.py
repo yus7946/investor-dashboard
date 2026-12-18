@@ -39,7 +39,18 @@ def summarize(ds):
         "市場全体": f"{sum((d['mp'] >= 50) == d['mUp'] for d in mk)}/{len(mk)}日",
         "寄付き前に作成": f"{sum(1 for d in ds if d.get('at') and d['at'] < '09:00')}/{len(ds)}日",
         "再現(終値/寄付き)": f"{np.mean([r['cc'] for r in rps]):.1f}/{np.mean([r['gap'] for r in rps]):.1f}（{len(rps)}日）" if rps else None,
+        # 銘柄の選び分け（その日の市場平均より上か）。ほぼ全銘柄が同じ向きの日は終値の的中が市場の向きで決まるため、こちらで実力を見る
+        "選び分け": _rel_summary([d["rl"] for d in ds if d.get("rl")]),
     }
+
+
+def _rel_summary(rls):
+    if not rls:
+        return None
+    use = [(r.get("rel", r["v2"]), r["n"], r.get("icRel", r["icV2"])) for r in rls]
+    ic = np.array([u[2] for u in use])
+    return (f"{sum(u[0] for u in use) / sum(u[1] for u in use) * 100:.1f}%・順位相関{ic.mean():+.3f}"
+            + (f"(±{ic.std(ddof=1) / np.sqrt(len(ic)):.3f})" if len(ic) > 1 else "") + f"（{len(rls)}日）")
 
 
 def main():
@@ -56,8 +67,9 @@ def main():
     print("■ 最新の予報:", o.get("generatedAt"), "対象日", o.get("targetDate"),
           "暫定" if o.get("provisional") else "確定", "寄付き前" if o.get("beforeOpen") else "寄付き後/対象外")
     print("  入力:", json.dumps(o.get("inputs"), ensure_ascii=False))
+    rel = (v.get("relative") or {}).get("rel") or {}
     print("■ 検証時の成績: 終値", (v.get("y_cc") or {}).get("accuracy"), "寄付き", (v.get("y_gap") or {}).get("accuracy"),
-          "市場", (v.get("market") or {}).get("accuracy"))
+          "市場", (v.get("market") or {}).get("accuracy"), "選び分け", rel.get("acc"), "順位相関", rel.get("ic"))
     hl = (o.get("live") or {}).get("health") or {}
     print("■ 健康状態:", hl.get("status"), hl.get("note"), f"(直近{hl.get('days')}日 {hl.get('recentAccuracy')}% / 誤差幅±{hl.get('margin')})")
 
@@ -68,7 +80,9 @@ def main():
         rp = d.get("rp") or {}
         mk = "—" if d.get("mp") is None else ("○" if (d["mp"] >= 50) == d["mUp"] else "×")
         print(f"  {d['d']} {d.get('at') or '--:--'} {d.get('m', 'v1')} 終値{pct(d['cc'], d['n'])} 寄付き{pct(d['gap'], d.get('gn', d['n']))}"
-              f" 市場{mk} 再現{rp.get('cc')}/{rp.get('gap')}" + (" 集計外" if d.get("x") else ""))
+              f" 市場{mk} 再現{rp.get('cc')}/{rp.get('gap')}"
+              + (f" 選び分け{d['rl'].get('rel', d['rl']['v2']) / d['rl']['n'] * 100:.0f}%" if d.get("rl") and d["rl"]["n"] else "")
+              + (" 集計外" if d.get("x") else ""))
         for f in d.get("fl", []):
             if not f.startswith("前日の日経平均を日経225ETFで補完"):  # ほぼ毎朝出る既知の補完は省略
                 print("     ⚠", f)

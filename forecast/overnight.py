@@ -72,6 +72,9 @@ EXTRA_ADR = ["adr_imp", "adr_has"]
 EXTRA_RIDGE = ["pred_ridge_adr"]
 FEATURES_V1 = OVERNIGHT + STOCK + EXTRA_SEC + EXTRA_ADR  # 2026-10-13 PDCA#1で採用
 FEATURES = FEATURES_V1 + EXTRA_RIDGE  # 2026-11-18 PDCA#7で採用（research/results.jsonl）
+# 銘柄の選び分け（その日の平均より上か）専用モデルの特徴量（2026-12-17 PDCA#16で採用）。日ごとに平均を引いた値を足す
+REL_DM = ["pred_ridge_adr", "pred_all", "pred_gap", "adr_imp", "r1", "x5", "x20", "vol20", "beta", "gap_today", "rsi", "vratio"]
+FEATURES_REL = FEATURES + ["rel_ridge", "rank_ridge"] + [f + "_dm" for f in REL_DM]
 # 銘柄ごとのリッジ回帰で同時に使う夜間の海外指標（19個）
 RIDGE_FACTORS = ["nkd", "spx", "sox", "fx", "tnx", "oil", "copper", "gold", "ewj_imp"] + list(US_SECTORS) + list(US_SECTORS2)
 RIDGE_LAM, RIDGE_N = 0.1, 250  # 係数を0へ縮める強さ（指標の大きさを揃えた尺度）・推定に使う直近の営業日数
@@ -298,9 +301,14 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
         f["tk"] = s
         frames.append(f.iloc[:-1])  # 対象日の行自体は特徴量を持たないので落とす
     panel = pd.concat(frames).rename_axis("date").reset_index()
-    if RESEARCH:  # その日の全銘柄の中での位置（相対的な想定ギャップ）
-        g = panel.groupby("date").pred_ridge_adr
-        panel["rel_ridge"], panel["rank_ridge"] = panel.pred_ridge_adr - g.transform("mean"), g.rank(pct=True)
+    # その日の全銘柄の中での位置（選び分け用）と、その日の平均との差（答え）
+    by = panel.groupby("date")
+    g = by.pred_ridge_adr
+    panel["rel_ridge"], panel["rank_ridge"] = panel.pred_ridge_adr - g.transform("mean"), g.rank(pct=True)
+    for f in REL_DM:
+        panel[f + "_dm"] = panel[f] - by[f].transform("mean")
+    panel["y_rel"] = panel.y_cc - by.y_cc.transform("mean")
+    if RESEARCH:
         panel = _trust_features(panel)
     inputs = {
         "spxPct": _pct(spx.iloc[-1]), "soxPct": _pct(sox.iloc[-1]), "usdjpyPct": _pct(fx.iloc[-1]),
@@ -410,6 +418,21 @@ def _validate(panel: pd.DataFrame, quarters: int = 8, feats: list[str] | None = 
     out["y_cc"]["agreeAccuracy"] = round(float(((m.p > .5) == m.label)[agree].mean()) * 100, 1)
     out["y_cc"]["splitAccuracy"] = round(float(((m.p > .5) == m.label)[~agree].mean()) * 100, 1)
     out["regimes"] = _regime_table(m, kept["y_gap"], panel)
+    # 銘柄の選び分け（その日の平均より上か）。v2の確率と、選び分け専用モデルの確率で比べる（PDCA#16）
+    d = _labeled(panel, "y_rel")
+    rel_preds = []
+    for i, f0 in enumerate(folds):
+        f1 = folds[i + 1] if i + 1 < len(folds) else d.date.max() + pd.Timedelta(days=1)
+        tr, te = d[d.date < f0 - pd.Timedelta(days=3)], d[(d.date >= f0) & (d.date < f1)]
+        if len(te) == 0 or len(tr) < 20000:
+            continue
+        mr = (model_fn or _model)().fit(tr[FEATURES_REL], tr.label)
+        rel_preds.append(te[["date", "tk"]].assign(p=mr.predict_proba(te[FEATURES_REL])[:, 1]))
+    ycc = panel[["date", "tk", "y_cc"]]
+    out["relative"] = {"v2": _rel_metrics(kept["y_cc"][["date", "tk", "p"]].merge(ycc, on=["date", "tk"])),
+                       "rel": _rel_metrics(pd.concat(rel_preds).merge(ycc, on=["date", "tk"])) if rel_preds else None}
+    if keep_preds and rel_preds:
+        out.setdefault("_preds", {})["y_rel"] = pd.concat(rel_preds)
     out["paper"] = _paper_backtest(m, panel)
     hit = (mkt_rows.p > .5) == (mkt_rows.ret > 0)
     strong = (mkt_rows.p >= .6) | (mkt_rows.p <= .4)
@@ -422,6 +445,42 @@ def _validate(panel: pd.DataFrame, quarters: int = 8, feats: list[str] | None = 
         "bands": [{"lo": round(lo * 100), "hi": round(min(hi, 1) * 100), "n": int(sel.sum()), "acc": round(float(hit[sel].mean()) * 100, 1)}
                   for lo, hi in MKT_BANDS for sel in [(mkt_rows.p >= lo) & (mkt_rows.p < hi)] if sel.sum() >= 10],
     }
+    return out
+
+
+def _rel_metrics(d: pd.DataFrame) -> dict | None:
+    """日ごとの「選び分け」の成績: 予報の確率の平均からの上下と、実際の騰落の平均からの上下の一致率（相対的中）と、
+    銘柄間の順位相関（スピアマン）。ほぼ全銘柄が同じ向きの日でも、市場全体の向きと切り離して実力を測れる。"""
+    acc, ic = [], []
+    for _, g in d[d.y_cc.notna()].groupby("date"):
+        if len(g) < 30:
+            continue
+        ry, rp = g.y_cc - g.y_cc.mean(), g.p - g.p.mean()
+        ok = ry != 0
+        acc.append(float(((rp > 0) == (ry > 0))[ok].mean()) * 100)
+        ic.append(float(g.p.corr(g.y_cc, method="spearman")))
+    if not acc:
+        return None
+    return {"days": len(acc), "acc": round(float(np.mean(acc)), 1), "ic": round(float(np.mean(ic)), 3),
+            "icSE": round(float(np.std(ic, ddof=1) / np.sqrt(len(ic))), 3)}
+
+
+def _rel_day(preds: dict, rows: pd.DataFrame) -> dict | None:
+    """答え合わせの日の「選び分け」（v2の確率と、あれば選び分けモデルの確率）。"""
+    tks = [t for t in preds if t in rows.index and pd.notna(rows.at[t, "y_cc"])]
+    if len(tks) < 30:
+        return None
+    ac = rows.loc[tks, "y_cc"].astype(float).to_numpy()
+    ry = ac - ac.mean()
+    ok = ry != 0
+
+    def m(p):
+        rp = p - p.mean()
+        return int(((rp > 0) == (ry > 0))[ok].sum()), round(float(pd.Series(p).corr(pd.Series(ac), method="spearman")), 3)
+    out = {"n": int(ok.sum())}
+    out["v2"], out["icV2"] = m(np.array([preds[t][0] for t in tks], float))
+    if all(len(preds[t]) > 2 for t in tks):
+        out["rel"], out["icRel"] = m(np.array([preds[t][2] for t in tks], float))
     return out
 
 
@@ -538,8 +597,7 @@ def _day_flags(pend: dict, rec: dict, rp: dict | None) -> list[str]:
         fl.append(f"寄付き後に作成（{at}）")
     if inp.get("est"):
         fl.append("前日の日経平均を日経225ETFで補完")
-    if inp.get("fixed"):
-        fl.append("先物を清算値に補正: " + "・".join(inp["fixed"]))
+    # 先物を清算値にそろえるのは、2026-12-17以降は確定予報の通常の動作なので注意には出さない（入力の記録 futuresFixed には残す）
     if inp.get("miss"):
         fl.append("欠けた指標: " + "・".join(inp["miss"]))
     if rp:
@@ -591,6 +649,9 @@ def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None,
             }
             if replay:
                 rec["rp"] = replay
+            rl = _rel_day(pend["preds"], rows)
+            if rl:
+                rec["rl"] = rl
             fl = _day_flags(pend, rec, replay)
             if fl:
                 rec["fl"] = fl
@@ -636,7 +697,8 @@ def _day_row(d: dict) -> dict:
             "cc": round(d["cc"] / d["n"] * 100), "gap": round(d["gap"] / max(1, d.get("gn", d["n"])) * 100),
             "ag": round(d["ag"] / d["agN"] * 100) if d.get("agN") else None,
             "mkt": None if d.get("mp") is None else (d["mp"] >= 50) == d["mUp"],
-            "rp": d.get("rp"), "fl": d.get("fl", []), "x": bool(d.get("x"))}
+            "rp": d.get("rp"), "fl": d.get("fl", []), "x": bool(d.get("x")),
+            "rl": (round(d["rl"].get("rel", d["rl"]["v2"]) / d["rl"]["n"] * 100) if d.get("rl") and d["rl"]["n"] else None)}
 
 
 def _live_stats(history: dict, val_acc: float | None = None) -> dict | None:
@@ -661,7 +723,18 @@ def _live_stats(history: dict, val_acc: float | None = None) -> dict | None:
               "gap": round(float(np.mean([d["rp"]["gap"] for d in rps])), 1),
               "market": round(sum((d["rp"]["mp"] >= 50) == d["mUp"] for d in rps if d["rp"].get("mp") is not None)
                               / max(1, sum(d["rp"].get("mp") is not None for d in rps)) * 100)} if rps else None
+    rls = [d["rl"] for d in days if d.get("rl")]
+    relative = None
+    if rls:
+        nr = sum(r["n"] for r in rls)  # （変数名 n は上の終値の集計で使っているので別名にする）
+        relative = {"days": len(rls), "v2": round(sum(r["v2"] for r in rls) / nr * 100, 1),
+                    "icV2": round(float(np.mean([r["icV2"] for r in rls])), 3)}
+        rr = [r for r in rls if "rel" in r]
+        if rr:
+            relative.update({"relDays": len(rr), "rel": round(sum(r["rel"] for r in rr) / sum(r["n"] for r in rr) * 100, 1),
+                             "icRel": round(float(np.mean([r["icRel"] for r in rr])), 3)})
     return {
+        "relative": relative,
         "replay": replay,
         "excluded": excluded,
         "health": _health(days, val_acc) if val_acc is not None else None,
@@ -810,14 +883,17 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         d = _labeled(panel, y)
         m = _model().fit(d[FEATURES], d.label)
         probs[y] = m.predict_proba(latest[FEATURES])[:, 1]
+    d = _labeled(panel, "y_rel")  # 銘柄の選び分け（その日の平均より上か）
+    probs["y_rel"] = _model().fit(d[FEATURES_REL], d.label).predict_proba(latest[FEATURES_REL])[:, 1]
 
     stocks = []
     base_s, target_s = str(panel.date.max().date()), str(target.date())
-    for (_, row), pc, pg in zip(latest.iterrows(), probs["y_cc"], probs["y_gap"]):
+    for (_, row), pc, pg, pr in zip(latest.iterrows(), probs["y_cc"], probs["y_gap"], probs["y_rel"]):
         e = (earnings or {}).get(row.tk)
         stocks.append({
             "ticker": row.tk, "name": names.get(row.tk, row.tk), "close": _round(row.close, 1),
             "pUp": round(pc * 100), "pGapUp": round(pg * 100),
+            "pRel": round(pr * 100),  # その日の市場平均（全銘柄の平均）より上がる確率
             "expGapPct": _pct(row.pred_gap),
             "hitRate": _band_hit(validation["y_cc"]["bands"], pc),
             "gapHitRate": _band_hit(validation["y_gap"]["bands"], pg),
@@ -844,7 +920,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     history = _update_history(history, panel, None if provisional else {
         "b": base, "d": str(target.date()), "mkt": mkt_p, "model": MODEL_VERSION, "at": now.strftime("%H:%M"),
         "in": {"nkd": inputs["nkdPct"], "est": inputs["n225Estimated"], "fixed": fixed, "miss": inputs["ridgeMissing"]},
-        "preds": {s["ticker"]: [s["pUp"], s["pGapUp"]] for s in stocks},
+        "preds": {s["ticker"]: [s["pUp"], s["pGapUp"], s["pRel"]] for s in stocks},
         "paper": paper_today,
     }, replay)
     os.makedirs(os.path.dirname(HISTORY_PATH), exist_ok=True)
