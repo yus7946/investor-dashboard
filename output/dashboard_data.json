@@ -1,6 +1,6 @@
 {
-  "updated": "2026年12月18日 17:32",
-  "updatedAtMs": 1797582745690,
+  "updated": "2026年12月18日 18:57",
+  "updatedAtMs": 1797587822717,
   "updateMode": "light",
   "fetched": 163,
   "universeTotal": 166,
@@ -32,8 +32,8 @@
   "marketOutlook": {
     "spxChangePct": 3.19,
     "spxDate": "2026-12-17",
-    "usdjpy": 161.29,
-    "usdjpyChangePct": -0.53,
+    "usdjpy": 161.5,
+    "usdjpyChangePct": -0.4,
     "condition": "米S&P500が直近上昇",
     "topixUpRate": 65.9,
     "n": 267,
@@ -2787,12 +2787,12 @@
     "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
   },
   "marketReport": {
-    "generatedAt": "2026-12-18 17:32",
+    "generatedAt": "2026-12-18 18:56",
     "regime": {
       "n225Vol": 36.4,
       "n225VolTopPct": 8,
-      "vix": 21.2,
-      "vixTopPct": 28,
+      "vix": 20.8,
+      "vixTopPct": 30,
       "vixDate": "2026-12-18",
       "n225FromHigh": -14.4,
       "n225Daily10": [
@@ -2985,10 +2985,10 @@
           "label": "VIX（恐怖指数）",
           "group": "level",
           "base": 20.83,
-          "last": 21.18,
+          "last": 20.8,
           "react": -4.22,
-          "since": 0.35,
-          "day": 0.8,
+          "since": -0.03,
+          "day": 0.42,
           "unit": "pt",
           "lastDate": "2026-12-18"
         },
@@ -3009,10 +3009,10 @@
           "label": "ドル円",
           "group": "fx",
           "base": 157.91,
-          "last": 161.29,
+          "last": 161.51,
           "react": 0.35,
-          "since": 2.14,
-          "day": -0.53,
+          "since": 2.27,
+          "day": -0.39,
           "unit": "%",
           "lastDate": "2026-12-18"
         },
@@ -3890,7 +3890,7 @@
           "ccAgree": 62.1,
           "gap": 70.9,
           "title": "VIX（米国の恐怖指数）",
-          "value": 21.2
+          "value": 20.8
         }
       },
       "table": {
@@ -4251,7 +4251,7 @@
       "name": "ガンホー・オンライン・エンターテイメント",
       "score": 0.616,
       "f": 7,
-      "per": 48.1,
+      "per": 48.8,
       "pbr": 1.19,
       "roe": 4.5,
       "value": 0.14,
@@ -4373,7 +4373,7 @@
       "name": "日本航空",
       "score": 0.592,
       "f": 9,
-      "per": 15.9,
+      "per": 15.5,
       "pbr": 1.05,
       "roe": 8.3,
       "value": 0.166,
@@ -4494,7 +4494,7 @@
       "name": "ANAホールディングス",
       "score": 0.585,
       "f": 9,
-      "per": 11.4,
+      "per": 11.3,
       "pbr": 1.03,
       "roe": 12.4,
       "value": 0.172,
@@ -4838,7 +4838,7 @@
       "name": "バンダイナムコHD",
       "score": 0.574,
       "f": 6,
-      "per": 28.5,
+      "per": 28.2,
       "pbr": 4.91,
       "roe": 18.2,
       "value": 0.036,
@@ -4930,109 +4930,6 @@
     },
     {
       "rank": 9,
-      "ticker": "5599.T",
-      "name": "S&J",
-      "score": 0.574,
-      "f": 6,
-      "per": 31.0,
-      "pbr": 4.91,
-      "roe": 16.7,
-      "value": 0.035,
-      "quality": 0.983,
-      "momentum": 0.707,
-      "smart": 0.81,
-      "smartMoney": {
-        "score": 0.49,
-        "label": "買い集めの兆候",
-        "tone": "pos",
-        "cmf": 0.03,
-        "mfi": 79.6,
-        "obvSlope": 0.26,
-        "vwapDevPct": 24.5,
-        "factors": [
-          "上昇日に出来高が集中（OBV上向き）",
-          "直近平均コスト(VWAP)を上回って推移",
-          "直近5日は買い方向の出来高が優勢"
-        ]
-      },
-      "smartAdjusted": null,
-      "signal": "売り",
-      "rsi": 79.7,
-      "conf": "中",
-      "strategy": [
-        "growth"
-      ],
-      "dividend_yield": 1.0,
-      "volatility": 1.0526,
-      "short_ratio": 0.72,
-      "regime_adjusted": false,
-      "forecast": {
-        "price": 1957.0,
-        "rangeLow": 1874,
-        "rangeHigh": 2040,
-        "rangeLow2": 1790,
-        "rangeHigh2": 2124,
-        "volDPct": 4.26,
-        "calibrated": true,
-        "plan": {
-          "entry": 1915,
-          "target": 2082,
-          "stop": 1790,
-          "rr": 1.34,
-          "hi3m": 2277,
-          "lo3m": 1051,
-          "basis": "1日の実績振れ幅σ=4.3%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値2,277円 / 安値1,051円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
-        },
-        "cond": {
-          "upRate": 51.5,
-          "n": 68,
-          "condition": "RSI70以上（買われすぎ圏）×5日上昇局面",
-          "note": null
-        },
-        "factors": [
-          {
-            "label": "RSI 79.7（買われすぎ圏・反落しやすい傾向）",
-            "dir": "-"
-          },
-          {
-            "label": "出来高2.2倍で上昇（勢い継続に注意）",
-            "dir": "+"
-          }
-        ],
-        "basis": "レンジは過去2年の日次値動きの標準偏差を、答え合わせ実績で当たり幅に合わせて補正したもの。実績確率は同条件だった過去の日の翌日騰落を実際に集計。統計的傾向であり将来を保証しません。（答え合わせ実績に基づきレンジ幅を0.93倍に自動補正済み。目標カバー率は約75%）"
-      },
-      "impact": {
-        "price": 1957.0,
-        "normalYen": 90,
-        "normalPct": 4.6,
-        "bigVol": {
-          "n": 19,
-          "avgAbsPct": 10.8,
-          "maxAbsPct": 26.0,
-          "avgYen": 211
-        },
-        "earnings": null,
-        "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
-      },
-      "risk": {
-        "safety": 45,
-        "level": "中",
-        "penalties": [
-          "値動きが大きい（年率105%）→ 建玉は小さめに",
-          "買われすぎ（RSI80）→ 反落で損切りに当たりやすい"
-        ],
-        "supports": [
-          "機関の買い集め兆候"
-        ],
-        "stopPct": 6.53,
-        "rr": 1.34
-      },
-      "earnings": null,
-      "yutai": null,
-      "news": []
-    },
-    {
-      "rank": 10,
       "ticker": "4307.T",
       "name": "野村総合研究所",
       "score": 0.572,
@@ -5153,6 +5050,109 @@
           "theme": "その他"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "ticker": "5599.T",
+      "name": "S&J",
+      "score": 0.572,
+      "f": 6,
+      "per": 31.0,
+      "pbr": 4.91,
+      "roe": 16.7,
+      "value": 0.035,
+      "quality": 0.983,
+      "momentum": 0.707,
+      "smart": 0.802,
+      "smartMoney": {
+        "score": 0.478,
+        "label": "買い集めの兆候",
+        "tone": "pos",
+        "cmf": 0.02,
+        "mfi": 79.6,
+        "obvSlope": 0.26,
+        "vwapDevPct": 24.5,
+        "factors": [
+          "上昇日に出来高が集中（OBV上向き）",
+          "直近平均コスト(VWAP)を上回って推移",
+          "直近5日は買い方向の出来高が優勢"
+        ]
+      },
+      "smartAdjusted": null,
+      "signal": "売り",
+      "rsi": 79.7,
+      "conf": "中",
+      "strategy": [
+        "growth"
+      ],
+      "dividend_yield": 1.0,
+      "volatility": 1.0526,
+      "short_ratio": 0.72,
+      "regime_adjusted": false,
+      "forecast": {
+        "price": 1957.0,
+        "rangeLow": 1874,
+        "rangeHigh": 2040,
+        "rangeLow2": 1790,
+        "rangeHigh2": 2124,
+        "volDPct": 4.26,
+        "calibrated": true,
+        "plan": {
+          "entry": 1915,
+          "target": 2082,
+          "stop": 1790,
+          "rr": 1.34,
+          "hi3m": 2277,
+          "lo3m": 1051,
+          "basis": "1日の実績振れ幅σ=4.3%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値2,277円 / 安値1,051円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
+        },
+        "cond": {
+          "upRate": 51.5,
+          "n": 68,
+          "condition": "RSI70以上（買われすぎ圏）×5日上昇局面",
+          "note": null
+        },
+        "factors": [
+          {
+            "label": "RSI 79.7（買われすぎ圏・反落しやすい傾向）",
+            "dir": "-"
+          },
+          {
+            "label": "出来高2.2倍で上昇（勢い継続に注意）",
+            "dir": "+"
+          }
+        ],
+        "basis": "レンジは過去2年の日次値動きの標準偏差を、答え合わせ実績で当たり幅に合わせて補正したもの。実績確率は同条件だった過去の日の翌日騰落を実際に集計。統計的傾向であり将来を保証しません。（答え合わせ実績に基づきレンジ幅を0.93倍に自動補正済み。目標カバー率は約75%）"
+      },
+      "impact": {
+        "price": 1957.0,
+        "normalYen": 90,
+        "normalPct": 4.6,
+        "bigVol": {
+          "n": 19,
+          "avgAbsPct": 10.8,
+          "maxAbsPct": 26.0,
+          "avgYen": 211
+        },
+        "earnings": null,
+        "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
+      },
+      "risk": {
+        "safety": 45,
+        "level": "中",
+        "penalties": [
+          "値動きが大きい（年率105%）→ 建玉は小さめに",
+          "買われすぎ（RSI80）→ 反落で損切りに当たりやすい"
+        ],
+        "supports": [
+          "機関の買い集め兆候"
+        ],
+        "stopPct": 6.53,
+        "rr": 1.34
+      },
+      "earnings": null,
+      "yutai": null,
+      "news": []
     }
   ],
   "stockMaster": [
@@ -5268,7 +5268,7 @@
       "divPerShare": 74.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 3.82,
-      "per": 12.4,
+      "per": 12.2,
       "pbr": 0.95,
       "roe": 8.9,
       "rsi": 47.1,
@@ -5538,7 +5538,7 @@
       "divPerShare": 104.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 3.48,
-      "per": 12.6,
+      "per": 12.3,
       "pbr": 1.48,
       "roe": 9.6,
       "rsi": 32.4,
@@ -5583,7 +5583,7 @@
       "divPerShare": 70.0,
       "exDivDate": "2026-09-29",
       "dividendYield": 5.18,
-      "per": 10.1,
+      "per": 10.0,
       "pbr": 1.07,
       "roe": 11.5,
       "rsi": 32.6,
@@ -5658,7 +5658,7 @@
       "divPerShare": 198.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 7.18,
-      "per": 14.8,
+      "per": 15.1,
       "pbr": 1.06,
       "roe": 7.2,
       "rsi": 26.6,
@@ -5718,7 +5718,7 @@
       "divPerShare": 84.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 2.97,
-      "per": 15.3,
+      "per": 15.4,
       "pbr": 2.13,
       "roe": 14.5,
       "rsi": 68.0,
@@ -5898,7 +5898,7 @@
       "divPerShare": 30.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 1.68,
-      "per": 17.3,
+      "per": 16.9,
       "pbr": 1.86,
       "roe": 13.3,
       "rsi": 28.8,
@@ -5928,7 +5928,7 @@
       "divPerShare": 48.0,
       "exDivDate": "2026-09-29",
       "dividendYield": 0.69,
-      "per": 28.5,
+      "per": 28.2,
       "pbr": 4.91,
       "roe": 18.2,
       "rsi": 45.0,
@@ -6033,7 +6033,7 @@
       "divPerShare": 37.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 2.4,
-      "per": 15.9,
+      "per": 16.0,
       "pbr": 1.25,
       "roe": 7.9,
       "rsi": 60.0,
@@ -6123,7 +6123,7 @@
       "divPerShare": 44.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 4.07,
-      "per": 10.2,
+      "per": 9.8,
       "pbr": 0.76,
       "roe": 26.1,
       "rsi": 21.1,
@@ -6258,7 +6258,7 @@
       "divPerShare": 72.0,
       "exDivDate": "2027-10-28",
       "dividendYield": 2.58,
-      "per": 21.7,
+      "per": 20.5,
       "pbr": 3.46,
       "roe": 17.7,
       "rsi": 59.2,
@@ -6273,7 +6273,7 @@
       "divPerShare": 18.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 0.52,
-      "per": 44.2,
+      "per": 42.7,
       "pbr": 5.03,
       "roe": 12.4,
       "rsi": 36.9,
@@ -6333,7 +6333,7 @@
       "divPerShare": 76.0,
       "exDivDate": "2026-12-29",
       "dividendYield": 2.49,
-      "per": 12.5,
+      "per": 12.4,
       "pbr": 1.79,
       "roe": 14.9,
       "rsi": 40.7,
@@ -6423,7 +6423,7 @@
       "divPerShare": 96.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 2.64,
-      "per": 15.9,
+      "per": 15.5,
       "pbr": 1.05,
       "roe": 8.3,
       "rsi": 59.5,
@@ -6438,7 +6438,7 @@
       "divPerShare": 60.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 1.72,
-      "per": 11.4,
+      "per": 11.3,
       "pbr": 1.03,
       "roe": 12.4,
       "rsi": 61.3,
@@ -6603,7 +6603,7 @@
       "divPerShare": 2.5,
       "exDivDate": "2026-12-29",
       "dividendYield": 19.0,
-      "per": 31.9,
+      "per": 32.0,
       "pbr": 3.31,
       "roe": 11.3,
       "rsi": 40.0,
@@ -6633,7 +6633,7 @@
       "divPerShare": null,
       "exDivDate": null,
       "dividendYield": null,
-      "per": 242.4,
+      "per": 246.2,
       "pbr": 0.85,
       "roe": 0.3,
       "rsi": 44.4,
@@ -6753,7 +6753,7 @@
       "divPerShare": null,
       "exDivDate": null,
       "dividendYield": null,
-      "per": 127.1,
+      "per": 121.8,
       "pbr": 6.67,
       "roe": 5.7,
       "rsi": 58.5,
@@ -6843,7 +6843,7 @@
       "divPerShare": 24.0,
       "exDivDate": "2027-06-29",
       "dividendYield": 3.06,
-      "per": 17.7,
+      "per": 12.4,
       "pbr": 0.73,
       "roe": 4.7,
       "rsi": 46.3,
@@ -7068,7 +7068,7 @@
       "divPerShare": 66.68,
       "exDivDate": "2027-03-30",
       "dividendYield": 1.36,
-      "per": 12.4,
+      "per": 12.3,
       "pbr": 1.15,
       "roe": 10.4,
       "rsi": 48.7,
@@ -7128,7 +7128,7 @@
       "divPerShare": 45.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 1.74,
-      "per": 13.0,
+      "per": 13.3,
       "pbr": 2.12,
       "roe": 12.4,
       "rsi": 58.7,
@@ -7428,8 +7428,8 @@
       "divPerShare": 8.0,
       "exDivDate": "2027-01-28",
       "dividendYield": 1.85,
-      "per": 41.9,
-      "pbr": 1.26,
+      "per": 24.5,
+      "pbr": 1.22,
       "roe": 3.1,
       "rsi": 17.5,
       "vol": 0.6026,
@@ -7458,7 +7458,7 @@
       "divPerShare": 5.5,
       "exDivDate": "2026-06-29",
       "dividendYield": 0.68,
-      "per": 47.8,
+      "per": 21.3,
       "pbr": 2.65,
       "roe": 5.9,
       "rsi": 53.8,
@@ -7533,7 +7533,7 @@
       "divPerShare": 90.0,
       "exDivDate": "2025-12-29",
       "dividendYield": 3.36,
-      "per": 48.1,
+      "per": 48.8,
       "pbr": 1.19,
       "roe": 4.5,
       "rsi": 69.9,
@@ -7548,7 +7548,7 @@
       "divPerShare": 55.0,
       "exDivDate": "2027-03-30",
       "dividendYield": 1.73,
-      "per": 233.3,
+      "per": 235.4,
       "pbr": 1.8,
       "roe": 0.7,
       "rsi": 42.4,
