@@ -24,6 +24,40 @@ import forecast.overnight as ov  # noqa: E402
 import research.experiment as ex  # noqa: E402
 from data.universe import MASTER  # noqa: E402
 
+SECT = [f"{c}.T" for c in range(1617, 1634)]  # TOPIX-17業種のETF（NEXT FUNDS 1617〜1633）
+
+
+def add_sector_hi52(panel: pd.DataFrame, cut: pd.Timestamp) -> pd.DataFrame:
+    """PDCA#18: 選び分けの新しい手がかり。
+    sect: 各銘柄を、検証期間より前（cut より前）の値動きで最も相関の高い業種ETFに割り当て、昨日・5日の「業種に対する行き過ぎ」
+    hi52: 52週（250日）高値・安値からの距離（投資家の心理的な節目）"""
+    import yfinance as yf
+    sp = yf.download(SECT, period="5y", interval="1d", auto_adjust=True, group_by="column", progress=False, threads=True)["Close"]
+    sr = sp.pct_change()
+    r = panel.pivot(index="date", columns="tk", values="r1")
+    sr = sr.reindex(r.index)
+    pre = r.index < cut
+    best = {}
+    for tk in r.columns:
+        c = sr[pre].corrwith(r.loc[pre, tk])
+        if c.notna().any():
+            best[tk] = c.idxmax()
+    print(f"業種ETFの割り当て: {len(best)}銘柄（{len(set(best.values()))}業種）", flush=True)
+    s1 = pd.DataFrame({tk: sr[best[tk]] for tk in best})  # 各銘柄の業種の日次リターン
+    s5 = pd.DataFrame({tk: sp[best[tk]].reindex(r.index).pct_change(5) for tk in best})
+    c = panel.pivot(index="date", columns="tk", values="close")
+    feat = {
+        "sec_r1": (r - s1).stack(), "sec_x5": ((c / c.shift(5) - 1) - s5).stack(), "sec_mom": s1.stack(),
+        "hi52": (c / c.rolling(250, min_periods=120).max() - 1).stack(), "lo52": (c / c.rolling(250, min_periods=120).min() - 1).stack(),
+    }
+    F = pd.DataFrame(feat).rename_axis(["date", "tk"]).reset_index()
+    out = panel.merge(F, on=["date", "tk"], how="left")
+    by = out.groupby("date")
+    for f in feat:
+        out[f + "_dm"] = out[f] - by[f].transform("mean")
+    return out
+
+
 EXTRA = ["pred_xlf", "pred_xle", "pred_xli", "pred_xlv", "gbeta", "sbeta", "fbeta", "pred_sox", "pred_fx", "clv", "x1"]
 
 
@@ -99,6 +133,8 @@ def main():
         panel[f + "_dm"] = panel[f] - by[f].transform("mean")
     ycc = panel[["date", "tk", "y_cc"]]
     old_end = folds_of(panel, 8)[0] if a.quarters > 8 else None
+    if "sect" in exps or "hi52" in exps:
+        panel = add_sector_hi52(panel, folds_of(panel, a.quarters)[0])
     print(f"panel {panel.shape} {panel.date.min().date()}〜{panel.date.max().date()} 検証{a.quarters}四半期"
           + (f"（古い期間＝{old_end.date()}より前）" if old_end is not None else ""), flush=True)
 
@@ -116,6 +152,12 @@ def main():
     if "rank" in exps:
         rk = walk(panel, ov.FEATURES_REL, a.quarters, "rank")
         report("rank", rel_daily(rk.merge(ycc, on=["date", "tk"])), B, old_end)
+    if "sect" in exps:
+        se_ = walk(panel, ov.FEATURES_REL + ["sec_r1", "sec_x5", "sec_mom", "sec_r1_dm", "sec_x5_dm", "sec_mom_dm"], a.quarters, "clf")
+        report("sect", rel_daily(se_.merge(ycc, on=["date", "tk"])), B, old_end)
+    if "hi52" in exps:
+        h5 = walk(panel, ov.FEATURES_REL + ["hi52", "lo52", "hi52_dm", "lo52_dm"], a.quarters, "clf")
+        report("hi52", rel_daily(h5.merge(ycc, on=["date", "tk"])), B, old_end)
     if "y10" in exps:
         p10, _ = ov.build_panel(ex.load_px("10y", a.refresh), tickers, target)
         y10 = walk(p10, ov.FEATURES_REL, a.quarters, "clf")

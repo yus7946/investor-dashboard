@@ -81,6 +81,13 @@ RIDGE_LAM, RIDGE_N = 0.1, 250  # 係数を0へ縮める強さ（指標の大き�
 BANDS = [0, .2, .3, .4, .45, .55, .6, .7, .8, 1.0001]
 CLEAN = True  # 異常値の除去（研究用に切り替え可能）
 HIGH_CONF = 0.7  # p>=0.7 または p<=0.3 を「高確信」とする
+# ドル円の取り方（PDCA#18）: Yahooの JPY=X の日足は日本時間9時区切りで、対象日より前の日足は「前日の朝9時」の値＝約1日古く、
+# 前の晩（米国の取引時間）の為替の動きが入らない（相関0.23）。米国の取引所の円ETF（FXY）は米国の引け＝日本時間6時に値が決まり、
+# 前の晩までの動きが入る（米国の引け区切りの1日の動きと相関0.94）。True で FXY から作ったドル円を使う
+FX_ETF = "FXY"
+FX_FROM_ETF = False
+# 研究用: 世界の夜間の動き（欧州株・社債・ドル指数）
+GLOBAL = {"dax": "^GDAXI", "sx5e": "^STOXX50E", "ftse": "^FTSE", "hyg": "HYG", "lqd": "LQD", "dxy": "DX-Y.NYB"}
 RESEARCH = False  # True で研究用の候補特徴量も作る（research/experiment.py が設定。本番は作らない）
 MODEL_VERSION = "v2"
 # AIの仮想運用（2026-11-22 PDCA#11）: 毎朝の予報で「終値が上がる確率60%以上・寄付きと同じ向き」の上位5銘柄を
@@ -186,6 +193,11 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
     """銘柄×日付の特徴量パネル。行tの海外系特徴は「t翌営業日の寄付き前に既知の値」。"""
     px = px[px.index < target]  # 対象日当日の値動き（寄付き後の実行時など）を絶対に使わない
     C, O, H, L = (_clean_spikes(px[k]) if CLEAN else px[k] for k in ("Close", "Open", "High", "Low"))
+    if FX_FROM_ETF and FX_ETF in C.columns and C[FX_ETF].notna().sum() > 250:
+        inv = 1 / C[FX_ETF]  # 円の価値の逆数＝ドル円に比例
+        scale = (C[FX] / inv).dropna().tail(60).median()  # 表示用にドル円の水準へそろえる（変化率・比率には影響しない）
+        C = C.copy()
+        C[FX] = inv * scale
     V = px["Volume"]
     jp = C[MKT].dropna().index
     jp = jp[jp < target]
@@ -219,7 +231,7 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
         return raw / ratio - 1
 
     ext = {}
-    for k, sym in {**US_EXTRA, **US_SECTORS, **US_SECTORS2}.items():
+    for k, sym in {**US_EXTRA, **US_SECTORS, **US_SECTORS2, **(GLOBAL if RESEARCH else {})}.items():
         if sym in C.columns and C[sym].notna().sum() >= 120:
             l = _last_before(C, sym, idx)
             ext[k] = (l - l.shift(1)) / 100 if k == "tnx" else l / l.shift(1) - 1  # 金利は%ポイント差
@@ -246,6 +258,8 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
             warnings.simplefilter("ignore", category=RuntimeWarning)
             adrb = np.nanmean(np.vstack(list(adrs.values())), axis=0)  # 日本企業ADRの想定ギャップの平均（ADRバスケット）
         research["pred_ridge_b"] = {k: v[1] for k, v in _ridge_preds(gaps, adrs, np.hstack([fac, adrb[:, None]]))[0].items()}
+        fac_g = np.column_stack([fac] + [fac_all[k].to_numpy(float) for k in GLOBAL])  # 19指標＋世界の夜間の動き
+        research["pred_ridge_g"] = {k: v[1] for k, v in _ridge_preds(gaps, adrs, fac_g)[0].items()}
         nxt = pd.Series(idx[1:].append(pd.DatetimeIndex([pd.NaT])), index=idx)  # 行tの「翌営業日」
         cal = pd.DataFrame({"dow": nxt.dt.dayofweek, "gapdays": (nxt - nxt.index).dt.days,
                             "monthpos": nxt.groupby(nxt.dt.to_period("M")).cumcount(),
@@ -294,6 +308,8 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
             f[k] = v[s]
         if RESEARCH:
             f[list(cal.columns)] = cal
+            for k in GLOBAL:
+                f[f"g_{k}"] = ext[k].shift(-1)  # 翌営業日の寄付き前に終わった欧州・米国の市場の動き
         f["vixlvl"] = vix_lvl.shift(-1)  # 分析用（学習には使わない）
         f["y_cc"] = r.shift(-1)
         f["y_gap"] = gap.shift(-1)
@@ -759,7 +775,7 @@ def is_final_for_today(fc: dict | None, now: datetime | None = None) -> bool:
 def download(tickers: list[str], period: str = "5y") -> pd.DataFrame:
     """予報に使う全データを1回の一括リクエストで取得する。"""
     extra = [MKT, N225, N225_ETF, SPX, SOX, FX, NKD] + list(US_EXTRA.values()) + list(US_SECTORS.values())
-    extra += list(US_SECTORS2.values())
+    extra += list(US_SECTORS2.values()) + [FX_ETF] + (list(GLOBAL.values()) if RESEARCH else [])
     extra += [ADR[t] for t in tickers if t in ADR]
     return yf.download(list(dict.fromkeys(tickers + extra)), period=period, interval="1d",
                        auto_adjust=True, group_by="column", threads=True, progress=False)

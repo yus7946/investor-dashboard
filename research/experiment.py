@@ -125,6 +125,11 @@ EXPERIMENTS = {
     "gbm_mf": (P, gbm(max_features=0.5)),  # 分岐ごとに特徴量の半分だけ見る
     "gbm_slow": (P, gbm(learning_rate=0.03, max_iter=400, min_samples_leaf=800)),  # ゆっくり・強い正則化
     "bag5": (P, Bag),  # 5本の平均
+    # PDCA#18（2026-12）: ドル円をFXY（米国の引け時点）から作る／世界の夜間の動き／前日の引け際の値動き
+    "fxfix": (P, None),  # 別の土台（FXYから作ったドル円）で作り直したパネルで検証する（main で処理）
+    "glob": (P + [f"g_{k}" for k in ov.GLOBAL], None),
+    "glob_ridge": ([{"pred_ridge_adr": "pred_ridge_g"}.get(f, f) for f in P], None),
+    "lasthr": (P + ["lh_r", "lh_mkt", "lh_rel"], None),
     # PDCA#17（2026-12）: 米国の主要な経済指標の発表日
     "usevt": (P + USEVT, None),
     # PDCA#12（2026-11）: 寄付き直前の先物（1時間足は直近730日のみ）
@@ -272,6 +277,32 @@ def event_report(base: dict, panel: pd.DataFrame):
               f" ／ それ以外 終値{off.h.mean() * 100:.1f}% 寄付き{dg[off.index].mean() * 100:.1f}%", flush=True)
 
 
+def add_lasthour(panel: pd.DataFrame) -> pd.DataFrame:
+    """PDCA#18: 前日（行tの日）の大引け前30分の値動き（1時間足の15:00〜15:30の足。Yahooの1時間足は直近730日のみ）。"""
+    import yfinance as yf
+    path = os.path.join(CACHE, "jp_60m.pkl")
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < 86400:
+        h = pickle.load(open(path, "rb"))
+    else:
+        tks = sorted(panel.tk.unique()) + [ov.MKT]
+        h = yf.download(tks, period="730d", interval="60m", auto_adjust=True, group_by="column", progress=False, threads=True)["Close"]
+        pickle.dump(h, open(path, "wb"))
+    h.index = h.index.tz_convert("Asia/Tokyo")
+    day = h.index.tz_localize(None).normalize()
+    close = h.groupby(day).last()  # 大引けの値段（15:00の足の終値）
+    p15 = h[h.index.hour == 14].copy()  # 14:00の足の終値＝15:00の値段
+    p15.index = p15.index.tz_localize(None).normalize()
+    lh = (close / p15.reindex(close.index) - 1)
+    lh = lh[(lh.abs() < 0.2)]
+    long = lh.drop(columns=[ov.MKT], errors="ignore").stack().rename("lh_r").reset_index()
+    long.columns = ["date", "tk", "lh_r"]
+    long = long.merge(lh[ov.MKT].rename("lh_mkt"), left_on="date", right_index=True, how="left")
+    long["lh_rel"] = long.lh_r - long.lh_mkt
+    out = panel.merge(long, on=["date", "tk"], how="left")
+    print(f"前日の引け際の値動き: 行の{out.lh_r.notna().mean() * 100:.0f}%で取得（{long.date.min().date()}〜）", flush=True)
+    return out
+
+
 def market_paired(base: dict, cand: dict) -> tuple[float, float]:
     """市場全体（銘柄の上昇確率の平均 vs 全銘柄の平均騰落）の的中の差。日ごとの0/1の差の平均と標準誤差。"""
     def daily(v):
@@ -349,6 +380,13 @@ def main():
         panel = add_preopen(panel, px)
     if any(n.startswith("usevt") for n in a.names):
         panel = add_us_events(panel)
+    if "lasthr" in a.names:
+        panel = add_lasthour(panel)
+    panel_fx = None
+    if "fxfix" in a.names:  # ドル円をFXYから作った土台
+        ov.FX_FROM_ETF = True
+        panel_fx, _ = ov.build_panel(px, [t for t, _ in MASTER], target)
+        ov.FX_FROM_ETF = False
     print(f"panel rows={len(panel)} stocks={panel.tk.nunique()} last={panel.date.max().date()}", flush=True)
     names = a.names or list(EXPERIMENTS)
     baseline = names[0]  # 先頭の実験を比較の基準にする
@@ -360,7 +398,10 @@ def main():
         feats, model_fn, *rest = EXPERIMENTS[name]
         kw = rest[0] if rest and isinstance(rest[0], dict) else {"half_life": rest[0] if rest else None}
         t0 = time.time()
-        v = ov._validate(panel, quarters=a.quarters, feats=feats, model_fn=model_fn, keep_preds=True, **kw)
+        v = ov._validate(panel_fx if name == "fxfix" else panel, quarters=a.quarters, feats=feats, model_fn=model_fn, keep_preds=True, **kw)
+        rel = v.get("relative") or {}
+        if rel.get("rel"):
+            print(f"   {name}: 選び分け{rel['rel']['acc']}%・順位相関{rel['rel']['ic']}", flush=True)
         v["_mret"] = panel.groupby("date").y_cc.mean().rename("ret")
         if name == baseline:
             base = v

@@ -1,2 +1,3 @@
-relative2 --quarters 14 --exp ens,more,rank,y10
---quarters 14 prod usevt
+--quarters 14 prod fxfix glob glob_ridge
+relative2 --quarters 14 --exp sect,hi52
+--quarters 4 prod lasthr
