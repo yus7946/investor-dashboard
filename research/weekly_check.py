@@ -94,6 +94,11 @@ def main():
     print(f"■ {a.since}以降（修正後）の累計:", json.dumps(s, ensure_ascii=False))
     if s and s["日数"] >= 20:
         print("  → 20営業日に到達。検証時との差を「日次SEの2倍」で判定し、PDCAに記録すること")
+    ev = [d["ev"] for d in post if d.get("ev") and not d.get("x")]
+    if ev:  # 引け後の適時開示があった銘柄（v4〜、PDCA#19）: 開示を反映する前→後の的中
+        t = {k: sum(e[k] for e in ev) for k in ev[0]}
+        print(f"■ 開示のあった銘柄（{len(ev)}日・{t['n']}件）: 終値{pct(t['cc0'], t['n'])}→{pct(t['cc'], t['n'])}% 寄付き{pct(t['gap0'], t['gn'])}→{pct(t['gap'], t['gn'])}%"
+              "（検証: 終値58.9→62.4%・寄付き64.0→66.8%。合計1,000件までは誤差の範囲とみなす）")
     c = Counter(re.sub(r"（.*|:.*|[+-]?\d+pt", "", f) for d in post for f in d.get("fl", []))
     print("■ 修正後の注意の件数:", dict(c) or "なし")
     # AIの仮想運用（寄付き前に出た予報の日だけ数える）

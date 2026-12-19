@@ -347,7 +347,11 @@ def e2e():
         with open(ov.HISTORY_PATH, encoding="utf-8") as f, open(tmp, "w", encoding="utf-8") as g:
             g.write(f.read())
     ov.HISTORY_PATH = tmp
-    fc = ov.build_overnight_forecast(MASTER)
+    # 前営業日の朝6:30の確定予報→今の予報（前営業日分の答え合わせ）の順に通す。記録の形を変えた時の不具合を見つけるため（PDCA#19）
+    now = datetime.now(ov.JST)
+    prev = ov._prev_trading_day(ov._target_date(now))
+    ov.build_overnight_forecast(MASTER, now=now.replace(year=prev.year, month=prev.month, day=prev.day, hour=6, minute=30))
+    fc = ov.build_overnight_forecast(MASTER, now=now)
     json.dumps(fc, ensure_ascii=False)
     with open(tmp, encoding="utf-8") as f:
         last = json.load(f)["days"][-1]

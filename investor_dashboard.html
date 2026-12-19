@@ -1961,13 +1961,19 @@ function onFind(code) {
   const c = String(code).replace(/\.T$/, '');
   return o.stocks.find(x => x.ticker.replace(/\.T$/, '') === c) || null;
 }
+// 前日の引け後に出た適時開示（分類・見出し・反映前の確率）。PDCA#19
+function onEv(x) {
+  if (!x.ev) return '';
+  const t = (x.ev.t || []).map(d => d.u ? `<a href="${d.u}" target="_blank" rel="noopener" style="color:var(--accent2)">${d.t}</a>` : d.t).join(' ／ ');
+  return `<div style="grid-column:1/-1;font-size:11px;line-height:1.5;color:var(--muted);margin-top:-6px">📄 引け後の開示${x.ev.c.length ? `「${x.ev.c.join('・')}」` : ''}を反映（反映前 終値↑${x.ev.p0}%）<br>${t}</div>`;
+}
 function onRow(x) {
   const l = x.split ? { t: '寄付きと向きが割れ、終値は予報なし', c: 'var(--muted)' } : onLabel(x.pUp);
   const hit = x.split ? '五分五分' : x.hitRate != null ? `過去同帯の的中${x.hitRate}%` : '';
   return `<div class="on-row">
     <div class="on-name">${x.name}<small>${x.ticker.replace('.T', '')} ・ ${x.earnings ? '<b style="color:var(--stop)">決算発表をまたぐため予報は参考外</b>' : l.t}${x.pRel != null && !x.earnings ? ` ・ <span style="color:${x.pRel >= 55 ? 'var(--green)' : x.pRel <= 45 ? 'var(--red)' : 'inherit'}">平均比↑${x.pRel}%</span>` : ''}</small></div>
-    <div class="on-p" style="color:${onLabel(x.pGapUp).c}">寄り↑${x.pGapUp}%<small>目安${onSigned(x.expGapPct, 1)}</small></div>
-    <div class="on-p" style="color:${l.c}">${x.split ? '終値 —' : `終値↑${x.pUp}%`}<small>${hit}</small></div>
+    <div class="on-p" style="color:${onLabel(x.pGapUp).c}">寄り↑${x.pGapUp}%<small>${x.ev ? '' : '目安' + onSigned(x.expGapPct, 1)}</small></div>
+    <div class="on-p" style="color:${l.c}">${x.split ? '終値 —' : `終値↑${x.pUp}%`}<small>${hit}</small></div>${onEv(x)}
   </div>`;
 }
 function renderOvernight() {
@@ -1983,6 +1989,7 @@ function renderOvernight() {
   const warn = onStatus(o).warn;
   const m = onLabel(o.market.pUp);
   const v = o.validation, inp = o.inputs;
+  const evv = o.events && o.events.validation;
   const chip = (lbl, val) => `<span class="on-chip">${lbl} <b style="color:${val == null ? 'var(--muted)' : val >= 0 ? 'var(--green)' : 'var(--red)'}">${onSigned(val)}</b></span>`;
   // 保有銘柄（持株ページの登録）に予報があれば最優先で表示
   let mine = [];
@@ -1992,6 +1999,7 @@ function renderOvernight() {
   const rk = x => x.pRel != null ? x.pRel : x.pUp;
   const ups = o.stocks.filter(x => x.pUp >= 60 && !x.earnings && !x.split).sort((a, b) => rk(b) - rk(a)).slice(0, 5);
   const downs = o.stocks.filter(x => x.pUp <= 40 && !x.earnings && !x.split).sort((a, b) => rk(a) - rk(b)).slice(0, 5);
+  const evs = o.stocks.filter(x => x.ev && x.ev.c.length).sort((a, b) => Math.abs(b.pUp - b.ev.p0) - Math.abs(a.pUp - a.ev.p0)).slice(0, 30);
   const live = o.live;
   const liveTxt = live && live.n > 0
     ? `<div style="margin-top:4px"><b>運用開始後の実績</b>（${live.since}〜・${live.days}営業日）: 終値の方向 <b>${live.ccAccuracy}%</b>・寄付き <b>${live.gapAccuracy}%</b>${live.agreeAccuracy != null ? `・同じ向きの終値予報 <b>${live.agreeAccuracy}%</b>` : ''}${live.highConfAccuracy != null ? `・高確信時 <b>${live.highConfAccuracy}%</b>（${live.highConfN}件）` : ''}${live.marketAccuracy != null ? `・市場全体 <b>${live.marketAccuracy}%</b>` : ''}${live.relative ? `・選び分け <b>${live.relative.rel != null ? live.relative.rel : live.relative.v2}%</b>（${live.relative.rel != null ? live.relative.relDays : live.relative.days}日）` : ''}</div>`
@@ -2040,6 +2048,7 @@ function renderOvernight() {
     ${mine.length ? `<div class="on-sec">あなたの保有銘柄</div>${mine.map(onRow).join('')}` : ''}
     ${ups.length ? `<div class="on-sec" style="color:var(--green)">上がる確率が高い銘柄 <span style="font-weight:400;font-size:10px;color:var(--muted)">市場平均より強い順</span></div>${ups.map(onRow).join('')}` : ''}
     ${downs.length ? `<div class="on-sec" style="color:var(--red)">下がる確率が高い銘柄 <span style="font-weight:400;font-size:10px;color:var(--muted)">市場平均より弱い順</span></div>${downs.map(onRow).join('')}` : ''}
+    ${evs.length ? `<details style="margin-top:8px"><summary style="cursor:pointer;font-size:12px"><b>引け後に決算・自社株買いなどの開示があった銘柄</b>（${evs.length}）</summary>${evs.map(onRow).join('')}</details>` : ''}
     ${!ups.length && !downs.length ? '<div class="on-sec" style="color:var(--muted)">今日は海外の動きが小さく、方向に自信を持てる銘柄はありません（無理に予報しません）。</div>' : ''}
     <details class="on-val"><summary style="cursor:pointer;color:var(--text)"><b>この予報の成績</b>（過去2年の検証・運用実績・日々の答え合わせ）</summary>
       <div style="margin-top:6px"><b>過去2年の検証</b>（${v.from}〜${v.to}・各時点より前のデータだけで学習して答え合わせ）:
@@ -2047,6 +2056,7 @@ function renderOvernight() {
       寄付きの方向 <b>${v.y_gap.accuracy}%</b>、高確信時 <b>${v.y_gap.highConfAccuracy}%</b>。</div>
       ${v.relative && v.relative.rel ? `<div style="margin-top:4px"><b>銘柄の選び分け</b>（その日の市場平均より上か。ほぼ全銘柄が同じ向きの日でも、市場の向きと切り離して実力を測る）:
       平均比の確率で <b>${v.relative.rel.acc}%</b>・順位相関 <b>${v.relative.rel.ic}</b>（終値の確率の順だと ${v.relative.v2.acc}%・${v.relative.v2.ic}）</div>` : ''}
+      ${evv ? `<div style="margin-top:4px"><b>引け後に開示があった銘柄</b>（過去約3年半・${evv.y_cc.n.toLocaleString()}件）: 開示を反映すると終値 ${evv.y_cc.before}→<b>${evv.y_cc.after}%</b>・寄付き ${evv.y_gap.before}→<b>${evv.y_gap.after}%</b>${live && live.events ? `。運用の実績（${live.events.days}日・${live.events.n}件）は終値 ${live.events.cc0}→<b>${live.events.cc}%</b>・寄付き ${live.events.gap0}→<b>${live.events.gap}%</b>` : ''}</div>` : ''}
       ${liveTxt}${rplTxt}${exTxt}${healthTxt}${dailyTxt}
       <div style="margin-top:4px">寄付きでほとんどの値動きが織り込まれ、寄付き後〜大引けや数日先は予測力が確認できないため対象外です。確率は保証ではありません。</div>
     </details>`;

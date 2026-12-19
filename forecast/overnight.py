@@ -32,6 +32,8 @@ except ImportError:
 
 warnings.filterwarnings("ignore", category=RuntimeWarning)
 
+from data import tdnet
+
 JST = timezone(timedelta(hours=9))
 HISTORY_PATH = "output/overnight_history.json"
 MKT, N225, SPX, SOX, FX, NKD = "1306.T", "^N225", "^GSPC", "^SOX", "JPY=X", "NKD=F"
@@ -91,7 +93,9 @@ FX_FROM_ETF = True
 # 研究用: 世界の夜間の動き（欧州株・社債・ドル指数）
 GLOBAL = {"dax": "^GDAXI", "sx5e": "^STOXX50E", "ftse": "^FTSE", "hyg": "HYG", "lqd": "LQD", "dxy": "DX-Y.NYB"}
 RESEARCH = False  # True で研究用の候補特徴量も作る（research/experiment.py が設定。本番は作らない）
-MODEL_VERSION = "v3"  # 運用記録に残し、モデルごとの実績を分けて点検する（v1:〜11/18、v2: リッジ回帰、v3: ドル円をFXYから・12/21〜）
+# 運用記録に残し、モデルごとの実績を分けて点検する（v1:〜11/18、v2: リッジ回帰、v3: ドル円をFXYから、
+# v4: 引け後の適時開示があった銘柄の確率を出し直す。2026-12-19 PDCA#19、data/tdnet.py）
+MODEL_VERSION = "v4"
 # AIの仮想運用（2026-11-22 PDCA#11）: 毎朝の予報で「終値が上がる確率60%以上・寄付きと同じ向き」の上位5銘柄を
 # 寄付き成行で買い、引け成行で売る（決算またぎは除く）。寄付き・大引けとも板寄せで約定するので、検証の値段＝約定する値段
 PAPER_TOP, PAPER_MIN_P = 5, 0.6  # 運用記録に残し、モデルごとの実績を分けて点検できるようにする（v1: 〜2026-11-18、v2: リッジ回帰）
@@ -593,14 +597,19 @@ def _replay_pending(px: pd.DataFrame, tickers: list[str], pend: dict, panel_now:
         last = last[last[OVERNIGHT + STOCK].notna().all(axis=1) & last.tk.isin(list(pend["preds"]))]
         ans = panel_now[panel_now.date == base].set_index("tk")
         out = {"nkd": inp["nkdPct"]}
-        for y, key in (("y_cc", "cc"), ("y_gap", "gap")):
+        probs = {}
+        for y in ("y_cc", "y_gap"):
             d = _labeled(old, y)
-            p = _model().fit(d[FEATURES], d.label).predict_proba(last[FEATURES])[:, 1]
+            probs[y] = _model().fit(d[FEATURES], d.label).predict_proba(last[FEATURES])[:, 1]
+        mp = float(probs["y_cc"].mean())
+        probs = tdnet.adjust(last, probs, {t: {"c": v["c"]} for t, v in (pend.get("ev") or {}).items()})  # 予報の時に使った開示
+        for y, key in (("y_cc", "cc"), ("y_gap", "gap")):
+            p = probs[y]
             a = ans[y].reindex(last.tk).to_numpy(float)
             ok = ~np.isnan(a) & (a != 0)
             out[key] = round(float(((p > .5) == (a > 0))[ok].mean()) * 100, 1) if ok.any() else None
             if y == "y_cc":
-                out["mp"] = round(float(p.mean()) * 100, 1)  # 市場全体の上昇確率（再現）
+                out["mp"] = round(mp * 100, 1)  # 市場全体の上昇確率（再現）
         return out
     except Exception as e:  # 点検の失敗で予報を止めない
         print(f"  [警告] 前回予報の再現に失敗: {e}")
@@ -616,6 +625,8 @@ def _day_flags(pend: dict, rec: dict, rp: dict | None) -> list[str]:
     if inp.get("est"):
         fl.append("前日の日経平均を日経225ETFで補完")
     # 先物を清算値にそろえるのは、2026-12-17以降は確定予報の通常の動作なので注意には出さない（入力の記録 futuresFixed には残す）
+    if inp.get("ev") is False:
+        fl.append("適時開示を取得できず、開示の反映なし")
     if inp.get("miss"):
         fl.append("欠けた指標: " + "・".join(inp["miss"]))
     if rp:
@@ -641,7 +652,7 @@ def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None,
             pend = {**pend, "x": f"予報の基準日（{pend['b']}）が古く、対象日（{pend['d']}）とは別の日（{nxt.date()}）の結果と比べることになった"}
         rows = panel[panel.date == base].set_index("tk")
         cc_hit = gap_hit = n = gap_n = hc_n = hc_hit = ag_n = ag_hit = 0
-        for tk, (pc, pg) in pend["preds"].items():
+        for tk, (pc, pg, *_) in pend["preds"].items():  # 3つ目は平均比（pRel。PDCA#16で追加）
             if tk not in rows.index:
                 continue
             ac, ag = rows.at[tk, "y_cc"], rows.at[tk, "y_gap"]
@@ -670,6 +681,18 @@ def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None,
             rl = _rel_day(pend["preds"], rows)
             if rl:
                 rec["rl"] = rl
+            ev = {"n": 0, "cc0": 0, "cc": 0, "gn": 0, "gap0": 0, "gap": 0}  # 0が付くのは開示を反映する前の確率での的中
+            for tk, v in (pend.get("ev") or {}).items():
+                if tk not in rows.index or tk not in pend["preds"]:
+                    continue
+                for y, k, kn, j in (("y_cc", "cc", "n", 0), ("y_gap", "gap", "gn", 1)):
+                    a = rows.at[tk, y]
+                    if pd.notna(a) and a != 0:
+                        ev[kn] += 1
+                        ev[k + "0"] += int((v["p"][j] >= 50) == (a > 0))
+                        ev[k] += int((pend["preds"][tk][j] >= 50) == (a > 0))
+            if ev["n"]:
+                rec["ev"] = ev
             fl = _day_flags(pend, rec, replay)
             if fl:
                 rec["fl"] = fl
@@ -741,6 +764,12 @@ def _live_stats(history: dict, val_acc: float | None = None) -> dict | None:
               "gap": round(float(np.mean([d["rp"]["gap"] for d in rps])), 1),
               "market": round(sum((d["rp"]["mp"] >= 50) == d["mUp"] for d in rps if d["rp"].get("mp") is not None)
                               / max(1, sum(d["rp"].get("mp") is not None for d in rps)) * 100)} if rps else None
+    evs = [d["ev"] for d in days if d.get("ev")]
+    events = None
+    if evs:  # 開示のあった銘柄だけの的中（反映前→反映後）
+        t = {k: sum(e[k] for e in evs) for k in evs[0]}
+        events = {"days": len(evs), "n": t["n"], "cc0": round(t["cc0"] / t["n"] * 100, 1), "cc": round(t["cc"] / t["n"] * 100, 1),
+                  "gap0": round(t["gap0"] / max(1, t["gn"]) * 100, 1), "gap": round(t["gap"] / max(1, t["gn"]) * 100, 1)}
     rls = [d["rl"] for d in days if d.get("rl")]
     relative = None
     if rls:
@@ -752,6 +781,7 @@ def _live_stats(history: dict, val_acc: float | None = None) -> dict | None:
             relative.update({"relDays": len(rr), "rel": round(sum(r["rel"] for r in rr) / sum(r["n"] for r in rr) * 100, 1),
                              "icRel": round(float(np.mean([r["icRel"] for r in rr])), 3)})
     return {
+        "events": events,
         "relative": relative,
         "replay": replay,
         "excluded": excluded,
@@ -903,11 +933,23 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         probs[y] = m.predict_proba(latest[FEATURES])[:, 1]
     d = _labeled(panel, "y_rel")  # 銘柄の選び分け（その日の平均より上か）
     probs["y_rel"] = _model().fit(d[FEATURES_REL], d.label).predict_proba(latest[FEATURES_REL])[:, 1]
+    mkt_p = round(float(np.mean(probs["y_cc"])) * 100, 1)
+    # 前営業日の引け後に適時開示（決算・自社株買いなど）があった銘柄は、その反応を見込んで確率を出し直す
+    events = tdnet.after_close(panel.date.max(), target, tickers)
+    raw, probs = probs, tdnet.adjust(latest, probs, events)
+    ev_model = tdnet.load_model() or {}
+    inputs["events"] = None if events is None else len(events)  # 点検用: 開示のあった銘柄数（None は取得失敗）
 
     stocks = []
     base_s, target_s = str(panel.date.max().date()), str(target.date())
-    for (_, row), pc, pg, pr in zip(latest.iterrows(), probs["y_cc"], probs["y_gap"], probs["y_rel"]):
+    ev_pend, over = {}, set()
+    for (_, row), pc, pg, pr, pc0, pg0 in zip(latest.iterrows(), probs["y_cc"], probs["y_gap"], probs["y_rel"], raw["y_cc"], raw["y_gap"]):
         e = (earnings or {}).get(row.tk)
+        ev = (events or {}).get(row.tk)
+        if ev:
+            ev_pend[row.tk] = {"c": ev["c"], "p": [round(pc0 * 100), round(pg0 * 100)]}
+        if e and base_s <= e <= target_s:
+            over.add(row.tk)  # 決算発表をまたぐ銘柄（仮想運用では従来どおり買わない）
         stocks.append({
             "ticker": row.tk, "name": names.get(row.tk, row.tk), "close": _round(row.close, 1),
             "pUp": round(pc * 100), "pGapUp": round(pg * 100),
@@ -915,16 +957,17 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
             "expGapPct": _pct(row.pred_gap),
             "hitRate": _band_hit(validation["y_cc"]["bands"], pc),
             "gapHitRate": _band_hit(validation["y_gap"]["bands"], pg),
-            # 決算発表をまたぐ日は値動きが決算内容で決まり、海外要因の予報は当てにならない
-            "earnings": bool(e and base_s <= e <= target_s),
+            # 決算発表をまたぐ日は値動きが決算内容で決まり、海外要因の予報は当てにならない。
+            # 前日の引け後に決算が出た銘柄は、開示とADRの反応を反映した予報が普段並みに当たる（終値62%、PDCA#19）ので参考外にしない
+            "earnings": row.tk in over and not (ev and "kessan" in ev["c"] and ev_model),
+            **({"ev": {"c": [tdnet.CATS[k][0] for k in ev["c"]], "t": ev["t"], "p0": round(pc0 * 100)}} if ev else {}),
             # 寄付きと終値の予報が逆向き＝終値は五分五分（検証で的中約50%）なので終値の予報は出さない
             "split": bool((pc >= .5) != (pg >= .5)),
         })
     stocks.sort(key=lambda s: -abs(s["pUp"] - 50))
     paper_today = [s["ticker"] for s in sorted(
-        (s for s in stocks if s["pUp"] >= PAPER_MIN_P * 100 and s["pGapUp"] >= 50 and not s["earnings"]),
+        (s for s in stocks if s["pUp"] >= PAPER_MIN_P * 100 and s["pGapUp"] >= 50 and s["ticker"] not in over),
         key=lambda s: -s["pUp"])[:PAPER_TOP]]
-    mkt_p = round(float(np.mean(probs["y_cc"])) * 100, 1)
 
     history = {}
     if os.path.exists(HISTORY_PATH):
@@ -937,8 +980,10 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
               if pend and pend.get("preds") and pd.Timestamp(pend["b"]) < panel.date.max() else None)
     history = _update_history(history, panel, None if provisional else {
         "b": base, "d": str(target.date()), "mkt": mkt_p, "model": MODEL_VERSION, "at": now.strftime("%H:%M"),
-        "in": {"nkd": inputs["nkdPct"], "est": inputs["n225Estimated"], "fixed": fixed, "miss": inputs["ridgeMissing"]},
+        "in": {"nkd": inputs["nkdPct"], "est": inputs["n225Estimated"], "fixed": fixed, "miss": inputs["ridgeMissing"],
+               "ev": events is not None},
         "preds": {s["ticker"]: [s["pUp"], s["pGapUp"], s["pRel"]] for s in stocks},
+        "ev": ev_pend,  # 開示のあった銘柄: 分類と、反映する前の確率（運用での効果の点検用）
         "paper": paper_today,
     }, replay)
     os.makedirs(os.path.dirname(HISTORY_PATH), exist_ok=True)
@@ -955,12 +1000,14 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         "inputs": inputs,
         "market": {"pUp": mkt_p},
         "stocks": stocks,
+        "events": {"n": inputs["events"], "validation": ev_model.get("validation"), "through": ev_model.get("through")},
         "validation": validation,
         "live": _live_stats(history, validation["y_cc"]["accuracy"]),
         "paper": {"today": paper_today, "backtest": validation.get("paper"), "live": _paper_live(history),
                   "rule": f"毎朝の予報で、終値が上がる確率{round(PAPER_MIN_P * 100)}%以上かつ寄付きも上がる向きの銘柄から上位{PAPER_TOP}銘柄を、"
                           "寄付きで買って大引けで売る（決算発表をまたぐ銘柄は除く）。同じ金額ずつ買う"},
         "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、"
-                 "銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。的中率はすべて、その時点より前のデータだけで"
+                 "銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。"
+                 "前日の引け後に決算や自社株買いなどの適時開示が出た銘柄は、過去の似た開示の翌日の反応とADRの動きで出し直す。的中率はすべて、その時点より前のデータだけで"
                  "学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。",
     }
