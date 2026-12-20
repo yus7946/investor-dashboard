@@ -1,12 +1,12 @@
 {
   "name": "株コンパス",
   "short_name": "株コンパス",
-  "description": "実データで導く、今日の売買判断ダッシュボード",
+  "description": "夜間の海外の動きから、翌日の値動きを予報",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FAF6EC",
-  "theme_color": "#FAF6EC",
+  "background_color": "#0F1C30",
+  "theme_color": "#0F1C30",
   "orientation": "portrait",
   "icons": [
     { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
