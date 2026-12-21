@@ -212,11 +212,12 @@
   ],
   "7832.T": [
    {
-    "title": "Is BANDAI NAMCO Holdings (TSE:7832) Trading Below Fair Value On Cash Flow?",
-    "source": "Simply Wall St.",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bandai-namco-holdings-tse-7832-221038963.html",
+    "title": "バンダイナムコホールディングスの保有銘柄一覧",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wcmlkaXBIMWJYV1cxUXZ2dHZJckxkTTlKMkxnMVNERWc3WmZjUmFRc2pCNU43Vm1VTDlRQ1hDcUZibWFScTdWTE1FMEpoOVJoSHVJbTRkUHhYRlE?oc=5",
+    "pubDate": "Thu, 17 Dec 2026 23:04:43 GMT",
     "sentiment": "neu",
-    "theme": "AI"
+    "theme": "その他"
    }
   ],
   "4565.T": [
@@ -326,17 +327,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 8,
+   "mentions": 9,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 8
+   "prevMentions": 9
   },
   {
    "theme": "AI",
-   "mentions": 2,
+   "mentions": 1,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 2
+   "prevMentions": 1
   }
  ],
  "flow": {
