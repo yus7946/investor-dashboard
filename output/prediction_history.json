@@ -23129,6 +23129,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-18",
+      "ticker": "7267.T",
+      "name": "ホンダ",
+      "basePrice": 1848.0,
+      "rangeLow": 1812,
+      "rangeHigh": 1884,
+      "predUpRate": 57.7,
+      "condN": 189,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -35052,6 +35067,18 @@
       "entry": 4927,
       "target": 5077,
       "stop": 4815,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-18",
+      "ticker": "7267.T",
+      "name": "ホンダ",
+      "basePrice": 1848.0,
+      "entry": 1830,
+      "target": 1903,
+      "stop": 1775,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
