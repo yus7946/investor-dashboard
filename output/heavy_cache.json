@@ -172,50 +172,10 @@
   ],
   "3765.T": [
    {
-    "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnWVNNdGxYNmtJQjM0MGtQNnVYcXE0LXU2ZkluU1FqRk5PQlVoYk82RFctZzdMWVpEbTBTWm1EVnRIeGxFbzlYeUFZdGtpaDZsTUdZQlk4TVhOTW9Uci04V1ZzekRpWGNwTVhF?oc=5",
-    "pubDate": "Tue, 15 Dec 2026 02:17:40 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9201.T": [
-   {
-    "title": "日本航空(株)【JAPSY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMEEtbHBKUXVDNVRQWTdxdDFYNkg3QmtyOTdxU2hGOGhieEVtTjlrNk00a2sySnBBVVBaM3NMVC1nazhPR0VPeVdpbHdraS1U?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 08:46:04 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9202.T": [
-   {
-    "title": "ＡＮＡホールディングス(株)【ALNPY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TdHA0NUNORG9qbGZCUm1tQlhqMHdvTjFCOWJTaHlIU25weTE2YjFxTnZZRnBzcVRZNkF0c0c1Rndud3kwMzRJblVuV2RYV2Ex?oc=5",
-    "pubDate": "Sat, 19 Dec 2026 18:33:23 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "4307.T": [
-   {
-    "title": "野村総研、「個人年収と世帯構成等に関するアンケート調査」の結果を発表",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsNkdFVkczcjlUSE5BWURvS1hIb1JBdnNGVDRUUFczWWcxTGdUQVp0WW4yV1RWSmtrMm5xajBFbEkzd3J2MG9Xdi1QQzJfeG9VZ0Z3cGRJNEtONG44c01kT1N0bnRvcUZFOHF4WQ?oc=5",
-    "pubDate": "Mon, 21 Dec 2026 06:21:10 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "7832.T": [
-   {
-    "title": "バンダイナムコホールディングスの保有銘柄一覧",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wcmlkaXBIMWJYV1cxUXZ2dHZJckxkTTlKMkxnMVNERWc3WmZjUmFRc2pCNU43Vm1VTDlRQ1hDcUZibWFScTdWTE1FMEpoOVJoSHVJbTRkUHhYRlE?oc=5",
-    "pubDate": "Thu, 17 Dec 2026 23:04:43 GMT",
+    "title": "SON Financial、ガンホー・オンライン・エンターテイメント株22.58％のソニー・ミュージックエンタテインメントへの売却を完了",
+    "source": "Tokyo Brief",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG5RRlF0T0pLTlZ2Rl92S3Z2OTlIRUNBYmpqTnk4Wjk3MlU4LUZ5UzNoWlhsd3Y4bFhiRnlDcmw3SEdiaVJxdlV6cHNISXo4UmcyRDRBWG5ibFdvaU9SWjhTZTFYUGVxa2FQM3NON3NFajBZUE0zTFprbkRGREtxVUJReEJsaXd5MXlDQzN0Y0dhckhBeWl2Ymw4MzVObEVVeHdN?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -230,13 +190,43 @@
     "theme": "その他"
    }
   ],
+  "9201.T": [
+   {
+    "title": "日本航空(株)【JAPSY】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMEEtbHBKUXVDNVRQWTdxdDFYNkg3QmtyOTdxU2hGOGhieEVtTjlrNk00a2sySnBBVVBaM3NMVC1nazhPR0VPeVdpbHdraS1U?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 08:46:04 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "9022.T": [
+   {
+    "title": "JR東海株が逆行安 リニアの掘削工事完了「25%どまり」報道",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "7832.T": [
+   {
+    "title": "テクニカルで選ぶ注目銘柄：バンナムＨＤ＝２５日線突破しミニＧＣ形成迫る(ウエルスアドバイザー)",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWdrZjRlUFdtZ2hQbzRpa0JqSFQ1Mm5xWThpWVdNd0xmdE03dUQ0YlpPdk9DU3Zyc25WRmVWQTJmSGNfMzNiejNSVGxQUzNRUDlfc3RsRGhhRy1uVWhqRS1fMDIzZkJ6eGxlVkRIZDdlaVR3SUpBcnk0NnNQMzlpS1NUc0ZUSEk?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 23:40:12 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "6027.T": [
    {
-    "title": "弁護士ドットコムの元栄社長「法務AIにも安全保障の観点が必要」",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQUZ4LUhWMDhMX25rRTJzLUtPQ0hqOE5jLTliNWN5VGJsd1U3OXlYNlRKemlhNDhqNm4xS3FlYldjY29lMW9sWml6Z3RzenZuREJ6ZUxmb2ZMY1JTNl9pWE5ab2FOUzJoQUxGbw?oc=5",
-    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
+    "title": "【解説】弁護士ドットコム株を7割上昇させた「AIプロダクト」の正体",
+    "source": "トウシル",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5UXktWXZqQ1lHOHdYSEJ1WUwyc3gycUhZS20xbXkyQkFjNWdXUE5wMlBjblJjRS1RYTY2UXZqVWRVV25PV3FCdUNNOVhYZnR5aXdsNWxvTXdTdw?oc=5",
+    "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
+    "sentiment": "pos",
     "theme": "AI"
    }
   ],
@@ -248,6 +238,16 @@
     "pubDate": "Mon, 21 Dec 2026 13:44:51 GMT",
     "sentiment": "neu",
     "theme": "その他"
+   }
+  ],
+  "4307.T": [
+   {
+    "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
+    "source": "Nomura Research Inst",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNmYtUGd5SF9HZTBDdEFqaWNOd29vYVBfSFRuZ0NUQjJSQ1ZCaVhsR3lSeXlJTTVVV0E5QWhZdE9mZ3R1UWRCMDRqVkFrYmxLOW8yNlVXNDVzR0g5?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "AI"
    }
   ]
  },
@@ -327,17 +327,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 9,
+   "mentions": 8,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 9
+   "prevMentions": 8
   },
   {
    "theme": "AI",
-   "mentions": 1,
-   "pos": 0,
+   "mentions": 2,
+   "pos": 1,
    "neg": 0,
-   "prevMentions": 1
+   "prevMentions": 2
   }
  ],
  "flow": {
@@ -364,13 +364,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+15.8%",
-  "benchmark": "+25.9%",
-  "sharpe": "0.41",
+  "annual": "+16.2%",
+  "benchmark": "+26.2%",
+  "sharpe": "0.42",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.9%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.2%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-22 06:26",
@@ -3389,6 +3389,16 @@
    "2025-05-08",
    "2025-02-13"
   ],
+  "4565.T": [
+   "2026-10-29",
+   "2026-08-06",
+   "2026-02-13",
+   "2025-10-30",
+   "2025-08-07",
+   "2025-05-02",
+   "2025-02-14",
+   "2024-11-01"
+  ],
   "9201.T": [
    "2026-11-01",
    "2026-08-02",
@@ -3399,25 +3409,15 @@
    "2025-05-01",
    "2025-02-04"
   ],
-  "9202.T": [
+  "9022.T": [
    "2026-10-28",
-   "2026-07-29",
-   "2026-04-29",
-   "2026-01-30",
-   "2025-10-29",
+   "2026-07-30",
+   "2026-04-28",
+   "2026-02-02",
+   "2025-10-28",
    "2025-07-29",
-   "2025-04-30",
-   "2025-02-03"
-  ],
-  "4307.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-24",
-   "2026-01-29",
-   "2025-10-29",
-   "2025-07-28",
-   "2025-04-24",
-   "2025-01-30"
+   "2025-04-29",
+   "2025-02-02"
   ],
   "7832.T": [
    "2026-11-09",
@@ -3428,16 +3428,6 @@
    "2025-05-07",
    "2025-02-04",
    "2024-11-05"
-  ],
-  "4565.T": [
-   "2026-10-29",
-   "2026-08-06",
-   "2026-02-13",
-   "2025-10-30",
-   "2025-08-07",
-   "2025-05-02",
-   "2025-02-14",
-   "2024-11-01"
   ],
   "6027.T": [
    "2023-07-25",
@@ -3458,6 +3448,16 @@
    "2025-08-06",
    "2025-05-13",
    "2025-02-13"
+  ],
+  "4307.T": [
+   "2026-10-28",
+   "2026-07-29",
+   "2026-04-24",
+   "2026-01-29",
+   "2025-10-29",
+   "2025-07-28",
+   "2025-04-24",
+   "2025-01-30"
   ]
  }
 }

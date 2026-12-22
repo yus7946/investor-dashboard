@@ -23444,6 +23444,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-21",
+      "ticker": "9022.T",
+      "name": "JR東海",
+      "basePrice": 4479.0,
+      "rangeLow": 4408,
+      "rangeHigh": 4550,
+      "predUpRate": 50.6,
+      "condN": 158,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -35583,6 +35598,30 @@
       "entry": 1830,
       "target": 1903,
       "stop": 1775,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-21",
+      "ticker": "6532.T",
+      "name": "ベイカレント・コンサルティング",
+      "basePrice": 15565.0,
+      "entry": 15331,
+      "target": 16265,
+      "stop": 14630,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-21",
+      "ticker": "9022.T",
+      "name": "JR東海",
+      "basePrice": 4479.0,
+      "entry": 4444,
+      "target": 4586,
+      "stop": 4338,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
