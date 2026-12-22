@@ -9342,6 +9342,53 @@ function callShort(x) {
   if (x.split || !l.c) return ['五分五分', '', 0];
   return [`${ARROW}<span aria-label="${l.c === 'up' ? '上がる' : '下がる'}確率">${p}</span><small>%</small>`, `big ${l.c}`, (p - 50) * 2];
 }
+// ── 世界の動きと日本株のつながり（DATA.overnight.world。説明用で、予報の確率は別に計算） ──
+const WL = {
+  spx: ['米S&P500', '米国株高', '米国株安'], ixic: ['米ナスダック', 'ナスダック高', 'ナスダック安'], rut: ['米小型株', '米小型株高', '米小型株安'],
+  sox: ['米半導体SOX', '半導体高', '半導体安'], fx: ['ドル円', '円安', '円高'], tnx: ['米10年金利', '米金利上昇', '米金利低下'],
+  vix: ['VIX（米国の不安の大きさ）', '不安の高まり', '不安の後退'], oil: ['原油', '原油高', '原油安'], gold: ['金', '金高', '金安'], copper: ['銅', '銅高', '銅安'],
+  xlf: ['米金融株', '米金融株高', '米金融株安'], xle: ['米エネルギー株', '米エネルギー株高', '米エネルギー株安'], xli: ['米資本財株', '米資本財株高', '米資本財株安'],
+  xlv: ['米ヘルスケア株', '米ヘルスケア株高', '米ヘルスケア株安'], xlk: ['米ハイテク株', '米ハイテク株高', '米ハイテク株安'], xly: ['米一般消費財株', '米消費関連株高', '米消費関連株安'],
+  xlp: ['米生活必需品株', '米生活必需品株高', '米生活必需品株安'], xlb: ['米素材株', '米素材株高', '米素材株安'], xlu: ['米公益株', '米公益株高', '米公益株安'],
+  xlc: ['米通信株', '米通信株高', '米通信株安'], xlre: ['米不動産株', '米不動産株高', '米不動産株安'],
+};
+const MAIN_W = ['spx', 'ixic', 'sox', 'fx', 'tnx', 'vix', 'oil', 'gold', 'copper'];
+// その指標が「上がる」と、この銘柄はどう動きやすいか（市場全体との差で見たつながり）
+function linkText(k, c) {
+  const n = WL[k] ? WL[k][0] : k;
+  if (k === 'fx') return `${c > 0 ? '円安' : '円高'}で上がりやすい`;
+  if (k === 'tnx') return `米金利が${c > 0 ? '上がる' : '下がる'}と上がりやすい`;
+  return `${n}と${c > 0 ? '同じ向き' : '逆の向き'}`;
+}
+// 銘柄の「海外とのつながり」（相関の強い順に最大2つ）
+function worldLinks(t) {
+  const W = DATA.overnight && DATA.overnight.world, L = (W && W.stock && t && W.stock[t]) || [];
+  return L.map(([k, c]) => ['海外とのつながり', `${linkText(k, c)} <small>相関${(c / 100).toFixed(2)}</small>`]);
+}
+function worldRow() {
+  const W = DATA.overnight && DATA.overnight.world;
+  if (!W || !W.moves) return '';
+  const M = W.moves, nm = t => (onFind(t) || {}).name || t.replace('.T', '');
+  const mv = (k, pt) => { const [v, z] = M[k] || []; return v == null ? null : `${sg(v, 2, k === 'tnx' ? 'pt' : '%')}${z >= 1.5 ? ' <span class="tag">大きめ</span>' : ''}`; };
+  // 1行の結論: ふだんより大きく動いた指標（上位2つ）
+  const big = Object.keys(WL).filter(k => M[k] && M[k][0] && M[k][1] >= 1).sort((a, b) => M[b][1] - M[a][1]);
+  const words = [];
+  for (const k of big) {
+    const w = WL[k][M[k][0] > 0 ? 1 : 2];
+    if (!words.includes(w)) words.push(w);
+    if (words.length === 2) break;
+  }
+  const links = Object.entries(W.links || {}).filter(([k, v]) => WL[k] && v.length).sort(([a], [b]) => (M[b] ? M[b][1] : 0) - (M[a] ? M[a][1] : 0));
+  const closed = M.spx && M.spx[0] === 0;  // 米国の休日（前の営業日から値が変わらない）
+  return row('世界の動き', closed ? '米国は休場' : words.length ? words.join('・') : '落ち着いた動き',
+    kv(MAIN_W.filter(k => M[k]).map(k => [WL[k][0] + (k === 'fx' ? ' <small>＋は円安</small>' : ''), mv(k)]))
+    + more('米国の業種別', kv(Object.keys(WL).filter(k => k.startsWith('xl') && M[k]).map(k => [WL[k][0], mv(k)])))
+    + (links.length ? more('つながりの強い日本株', links.map(([k, v]) => `<div><b>${WL[k][0]}</b>　${mv(k) || ''}<div class="sub">${
+        v.filter(e => e[1] > 0).map(e => nm(e[0])).join('・') || '—'}${v.some(e => e[1] < 0) ? `<br>逆の向き: ${v.filter(e => e[1] < 0).map(e => nm(e[0])).join('・')}` : ''}</div></div>`).join('')
+      + `<div class="sub">過去${W.n || 250}営業日で、その指標が動いた翌朝に「市場全体より大きく同じ向き（または逆の向き）に動いた」銘柄です（相関0.2以上）。</div>`) : '')
+    + '<div class="sub">米国の引け（日本時間の朝6時）までの動き。「大きめ」はふだんの1日の動きの1.5倍以上。</div>');
+}
+
 // 銘柄の1行: 名前と終値の確率だけ。開くと寄付き・的中・発表の内容
 function onRow(x) {
   const l = onLabel(x.pUp), [v, c, ln] = callShort(x);
@@ -9353,6 +9400,7 @@ function onRow(x) {
       ['寄付き', `${onLabel(x.pGapUp).t} <small>${arrow(x.pGapUp)}${x.ev || x.expGapPct == null ? '' : `・目安 ${x.expGapPct >= 0 ? '+' : ''}${x.expGapPct.toFixed(1)}%`}</small>`],
       c && x.hitRate != null && ['同じ確率のときの過去の的中', `${x.hitRate}%`],
       x.pRel != null && !x.earnings && ['市場の平均より上になる確率', `${x.pRel}%`],
+      ...worldLinks(x.ticker).slice(0, 1),
       x.close && ['前日の終値', `${x.close.toLocaleString()}円`],
       ['証券コード', x.ticker.replace('.T', '')],
     ]), c, '', ln);
@@ -9389,7 +9437,7 @@ function renderForecast() {
       + (downs.length ? `<div class="h">下がりそう<small>終値が下がる確率</small></div><div class="list">${downs.map(x => onRow(x)).join('')}${allBtn('down', downs.length)}</div>` : '')
     : '<div class="h">注目の銘柄</div><div class="list"><div class="empty">今日は自信を持てる銘柄がありません。</div></div>');
   set('fc-more', `<div class="h">くわしく</div><div class="list">${evs.length ? row('発表があった銘柄', `${evs.length}件`, `<div class="list">${evs.map(x => onRow(x)).join('')}</div>`) : ''}${
-    [scoreRow, paperRow, marketRow].map(f => { try { return f(); } catch (e) { console.error(e); return ''; } }).join('')}</div>${COPY_BTN}`);
+    [worldRow, scoreRow, paperRow, marketRow].map(f => { try { return f(); } catch (e) { console.error(e); return ''; } }).join('')}</div>${COPY_BTN}`);
 }
 
 // いちばん上の1枚: 東京市場全体が上がるか下がるか
@@ -9758,6 +9806,7 @@ function showSearchResult(code) {
     ])}
     ${more('くわしく', kv([
       on && ['寄付きの予報', arrow(on.pGapUp)],
+      ...worldLinks(code),
       inTop && ['スコアの目安（参考）', inTop.signal],
       ['証券コード', m.code],
       ['一株配当', m.divPerShare != null ? `¥${m.divPerShare}／年` : ''],

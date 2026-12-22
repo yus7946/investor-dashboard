@@ -195,6 +195,46 @@ def _roll_beta(y: pd.Series, x: pd.Series, n: int = 250) -> pd.Series:
     return y.rolling(n, min_periods=60).cov(x) / x.rolling(n, min_periods=60).var()
 
 
+def _world_links(fac_all: dict, gaps: dict, n: int = 250) -> dict:
+    """世界の動きと日本株のつながり（画面の説明用。予報の計算には使わない）。
+    moves: 各指標の今朝の動き [%（金利は%ポイント）, ふだんの1日の何倍か]
+    stock: 銘柄ごとに、市場全体と違う動き（その日の全銘柄平均との差）と相関が強い指標 上位2つ [指標, 相関×100]
+    links: 指標ごとに、その動きと同じ向き（+）・逆向き（-）に動きやすい銘柄 [銘柄, 相関×100]"""
+    tks = list(gaps)
+    if len(tks) < 30:
+        return {}
+    G = np.column_stack([gaps[s] for s in tks])[:-1]  # 最終行（対象日）は寄付き前で答えが無い
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", category=RuntimeWarning)
+        R = G - np.nanmean(G, axis=1, keepdims=True)  # 市場全体の動きを除いた、銘柄ごとの違い
+    out = {"moves": {}, "links": {}, "stock": {s: [] for s in tks}, "n": n}
+    for k, ser in fac_all.items():
+        x_all = ser.to_numpy(float)
+        x_last, x = x_all[-1], x_all[:-1][-n:]
+        sd = np.nanstd(x)
+        out["moves"][k] = [_pct(x_last), None if not sd or np.isnan(x_last) else round(float(abs(x_last) / sd), 1)]
+        if k in ("nkd", "ewj_imp"):  # 日本株そのものの夜間の値段なので、つながりの説明には使わない
+            continue
+        Y = R[-n:]
+        ok = np.isfinite(x)[:, None] & np.isfinite(Y)
+        cnt = ok.sum(0)
+        xm = np.where(ok, x[:, None], np.nan)
+        xc, yc = xm - np.nanmean(xm, 0), np.where(ok, Y, np.nan) - np.nanmean(np.where(ok, Y, np.nan), 0)
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", category=RuntimeWarning)
+            c = np.nansum(xc * yc, 0) / np.sqrt(np.nansum(xc ** 2, 0) * np.nansum(yc ** 2, 0))
+        c = np.where(cnt >= n // 2, c, np.nan)
+        order = np.argsort(-np.nan_to_num(c, nan=0))
+        pos = [[tks[i], round(float(c[i]) * 100)] for i in order[:3] if c[i] >= .2]
+        neg = [[tks[i], round(float(c[i]) * 100)] for i in order[::-1][:3] if c[i] <= -.2]
+        out["links"][k] = pos + neg
+        for i, s in enumerate(tks):
+            if np.isfinite(c[i]) and abs(c[i]) >= .2:
+                out["stock"][s].append([k, round(float(c[i]) * 100)])
+    out["stock"] = {s: sorted(v, key=lambda e: -abs(e[1]))[:2] for s, v in out["stock"].items() if v}
+    return out
+
+
 def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
     """銘柄×日付の特徴量パネル。行tの海外系特徴は「t翌営業日の寄付き前に既知の値」。"""
     px = px[px.index < target]  # 対象日当日の値動き（寄付き後の実行時など）を絶対に使わない
@@ -255,6 +295,12 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
             if s in ADR:
                 adrs[s] = implied_gap(ADR[s], c).to_numpy(float)
     ridge, B_mean, Ba_mean = _ridge_preds(gaps, adrs, fac)
+    world = {}  # 画面の「世界の動き」用（inputs["_world"] で返し、build_overnight_forecast が取り出す）
+    if not RESEARCH:
+        try:
+            world = _world_links(fac_all, gaps)
+        except Exception as e:  # 説明用なので、失敗しても予報は出す
+            print(f"  [警告] 世界の動きのつながりを計算できませんでした: {e}")
     research = {}
     if RESEARCH:
         for lam in (0.3, 1.0):  # 全銘柄平均の係数へ縮める（経験ベイズ）
@@ -337,6 +383,7 @@ def build_panel(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp):
         "usdjpy": _round(lv[FX].iloc[-1], 2), "nkdPct": _pct(nkd_raw.iloc[-1]), "nkd": _round(lv[NKD].iloc[-1], 0),
         "n225": _round(n225.iloc[-2], 0), "n225Estimated": n225_missing,
         "ridgeMissing": ridge_missing,  # 点検用: 対象日の朝に欠けていた海外指標（0とみなした）
+        "_world": world,
     }
     return panel, inputs
 
@@ -912,6 +959,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     # （夜に清算値へそろえると、東京の取引より前の清算値と東京の終値を比べることになり、その日の東京の値動きが逆向きに出る）
     px, fixed = fix_futures_close(px, target) if final_window else (px, [])
     panel, inputs = build_panel(px, tickers, target)
+    world = inputs.pop("_world", {})
     inputs["futuresFixed"] = fixed  # 点検用: 取引再開後の価格を清算値に置き換えた先物
     inputs["patchedDay"] = patched  # 点検用: 前営業日の日足を1時間足から補った銘柄数
     expected_base = _prev_trading_day(target)
@@ -1000,6 +1048,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         "inputs": inputs,
         "market": {"pUp": mkt_p},
         "stocks": stocks,
+        "world": world,
         "events": {"n": inputs["events"], "validation": ev_model.get("validation"), "through": ev_model.get("through")},
         "validation": validation,
         "live": _live_stats(history, validation["y_cc"]["accuracy"]),
