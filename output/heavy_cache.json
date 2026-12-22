@@ -170,22 +170,22 @@
     "theme": "その他"
    }
   ],
-  "3765.T": [
-   {
-    "title": "SON Financial、ガンホー・オンライン・エンターテイメント株22.58％のソニー・ミュージックエンタテインメントへの売却を完了",
-    "source": "Tokyo Brief",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG5RRlF0T0pLTlZ2Rl92S3Z2OTlIRUNBYmpqTnk4Wjk3MlU4LUZ5UzNoWlhsd3Y4bFhiRnlDcmw3SEdiaVJxdlV6cHNISXo4UmcyRDRBWG5ibFdvaU9SWjhTZTFYUGVxa2FQM3NON3NFajBZUE0zTFprbkRGREtxVUJReEJsaXd5MXlDQzN0Y0dhckhBeWl2Ymw4MzVObEVVeHdN?oc=5",
-    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "4565.T": [
    {
     "title": "ネクセラファーマ(株)【4565】：現物信用売買内訳時系列",
     "source": "Yahoo!ファイナンス",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ddy1hN2ItQU9MaUs4cW1TT2ZnNTExYjE0LVlhcjBaN1g5amY0VkxrWjhidGpWWmRXZW5FRUV2WGNOaGVzMThGNHd6OW5BbTZJeGt2clRIZkFkczlQUEVJ?oc=5",
     "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "3765.T": [
+   {
+    "title": "SON Financial、ガンホー・オンライン・エンターテイメント株22.58％のソニー・ミュージックエンタテインメントへの売却を完了",
+    "source": "Tokyo Brief",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG5RRlF0T0pLTlZ2Rl92S3Z2OTlIRUNBYmpqTnk4Wjk3MlU4LUZ5UzNoWlhsd3Y4bFhiRnlDcmw3SEdiaVJxdlV6cHNISXo4UmcyRDRBWG5ibFdvaU9SWjhTZTFYUGVxa2FQM3NON3NFajBZUE0zTFprbkRGREtxVUJReEJsaXd5MXlDQzN0Y0dhckhBeWl2Ymw4MzVObEVVeHdN?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -200,12 +200,32 @@
     "theme": "その他"
    }
   ],
+  "7267.T": [
+   {
+    "title": "ホンダ【HMC】：株価・株式情報",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0ybjY0Unk3QXlNWk1VUGstQ3lBTVZZNzNYTUpDVmd6b0plYXctOHBFSC1HTzhSS1hHY1pWckpDOVZkQ3pjVlNTd3JodXpxdw?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 13:44:51 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "9022.T": [
    {
     "title": "JR東海株が逆行安 リニアの掘削工事完了「25%どまり」報道",
     "source": "日本経済新聞",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5",
     "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "4901.T": [
+   {
+    "title": "新NISAで2024年1月に100株買った富士フイルムHD株、12月21日に上場来高値。分割で300株、配当は6回で「5万9750円」",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb2xGNG90STY1SWZWRDNyRnBSYVR3eUZzbk5VWko4QnVXMUtUNDhPWjFfbEFCS3NhZXpzeHUzQUZtaDI4RER0U3M5UF9YUmpEdk9IMFJoSXdPWXl2ZlJfQWY1bFgyWVJFMUtIbUtidlZMU2dnd2pHZUJEaVlLd3VXUUZZR3dtOWM?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 22:55:36 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -222,30 +242,10 @@
   ],
   "6027.T": [
    {
-    "title": "【解説】弁護士ドットコム株を7割上昇させた「AIプロダクト」の正体",
-    "source": "トウシル",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5UXktWXZqQ1lHOHdYSEJ1WUwyc3gycUhZS20xbXkyQkFjNWdXUE5wMlBjblJjRS1RYTY2UXZqVWRVV25PV3FCdUNNOVhYZnR5aXdsNWxvTXdTdw?oc=5",
-    "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT",
-    "sentiment": "pos",
-    "theme": "AI"
-   }
-  ],
-  "7267.T": [
-   {
-    "title": "ホンダ【HMC】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0ybjY0Unk3QXlNWk1VUGstQ3lBTVZZNzNYTUpDVmd6b0plYXctOHBFSC1HTzhSS1hHY1pWckpDOVZkQ3pjVlNTd3JodXpxdw?oc=5",
-    "pubDate": "Mon, 21 Dec 2026 13:44:51 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "4307.T": [
-   {
-    "title": "野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
-    "source": "Nomura Research Inst",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hNmYtUGd5SF9HZTBDdEFqaWNOd29vYVBfSFRuZ0NUQjJSQ1ZCaVhsR3lSeXlJTTVVV0E5QWhZdE9mZ3R1UWRCMDRqVkFrYmxLOW8yNlVXNDVzR0g5?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "title": "弁護士ドットコムの元栄社長「法務AIにも安全保障の観点が必要」",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQUZ4LUhWMDhMX25rRTJzLUtPQ0hqOE5jLTliNWN5VGJsd1U3OXlYNlRKemlhNDhqNm4xS3FlYldjY29lMW9sWml6Z3RzenZuREJ6ZUxmb2ZMY1JTNl9pWE5ab2FOUzJoQUxGbw?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "AI"
    }
@@ -327,17 +327,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 8,
+   "mentions": 9,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 8
+   "prevMentions": 9
   },
   {
    "theme": "AI",
-   "mentions": 2,
-   "pos": 1,
+   "mentions": 1,
+   "pos": 0,
    "neg": 0,
-   "prevMentions": 2
+   "prevMentions": 1
   }
  ],
  "flow": {
@@ -364,13 +364,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+16.2%",
-  "benchmark": "+26.2%",
+  "annual": "+15.9%",
+  "benchmark": "+26.4%",
   "sharpe": "0.42",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.2%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.4%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-22 06:26",
@@ -3379,16 +3379,6 @@
    "2023-10-30",
    "2023-08-01"
   ],
-  "3765.T": [
-   "2026-11-12",
-   "2026-08-06",
-   "2026-05-07",
-   "2026-02-13",
-   "2025-11-06",
-   "2025-08-07",
-   "2025-05-08",
-   "2025-02-13"
-  ],
   "4565.T": [
    "2026-10-29",
    "2026-08-06",
@@ -3398,6 +3388,16 @@
    "2025-05-02",
    "2025-02-14",
    "2024-11-01"
+  ],
+  "3765.T": [
+   "2026-11-12",
+   "2026-08-06",
+   "2026-05-07",
+   "2026-02-13",
+   "2025-11-06",
+   "2025-08-07",
+   "2025-05-08",
+   "2025-02-13"
   ],
   "9201.T": [
    "2026-11-01",
@@ -3409,6 +3409,16 @@
    "2025-05-01",
    "2025-02-04"
   ],
+  "7267.T": [
+   "2026-11-10",
+   "2026-08-05",
+   "2026-05-14",
+   "2026-02-10",
+   "2025-11-07",
+   "2025-08-06",
+   "2025-05-13",
+   "2025-02-13"
+  ],
   "9022.T": [
    "2026-10-28",
    "2026-07-30",
@@ -3418,6 +3428,16 @@
    "2025-07-29",
    "2025-04-29",
    "2025-02-02"
+  ],
+  "4901.T": [
+   "2026-11-09",
+   "2026-08-06",
+   "2026-05-12",
+   "2026-02-05",
+   "2025-11-06",
+   "2025-08-06",
+   "2025-05-08",
+   "2025-02-06"
   ],
   "7832.T": [
    "2026-11-09",
@@ -3438,26 +3458,6 @@
    "2022-01-26",
    "2021-10-26",
    "2021-07-29"
-  ],
-  "7267.T": [
-   "2026-11-10",
-   "2026-08-05",
-   "2026-05-14",
-   "2026-02-10",
-   "2025-11-07",
-   "2025-08-06",
-   "2025-05-13",
-   "2025-02-13"
-  ],
-  "4307.T": [
-   "2026-10-28",
-   "2026-07-29",
-   "2026-04-24",
-   "2026-01-29",
-   "2025-10-29",
-   "2025-07-28",
-   "2025-04-24",
-   "2025-01-30"
   ]
  }
 }

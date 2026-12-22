@@ -23459,6 +23459,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-21",
+      "ticker": "4901.T",
+      "name": "富士フイルムHD",
+      "basePrice": 4217.0,
+      "rangeLow": 4141,
+      "rangeHigh": 4293,
+      "predUpRate": 45.1,
+      "condN": 51,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
