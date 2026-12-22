@@ -128,6 +128,7 @@ EXPERIMENTS = {
     # PDCA#18（2026-12）: ドル円をFXY（米国の引け時点）から作る／世界の夜間の動き／前日の引け際の値動き
     "fxfix": (P, None),  # 本番の既定と逆のドル円の取り方で作り直したパネルで検証する（main で処理。v3以降は「従来のJPY=X」との比較）
     "glob": (P + [f"g_{k}" for k in ov.GLOBAL], None),
+    "settle": (ov.FEATURES, None),  # v4までの日経先物＝清算値（v5は引け後1時間の値。PDCA#21）。本番と同じ特徴量
     "glob_ridge": ([{"pred_ridge_adr": "pred_ridge_g"}.get(f, f) for f in P], None),
     "lasthr": (P + ["lh_r", "lh_mkt", "lh_rel"], None),
     # PDCA#17（2026-12）: 米国の主要な経済指標の発表日
@@ -149,14 +150,16 @@ EXPERIMENTS = {
 }
 
 
-def load_px(period: str, refresh: bool):
+def load_px(period: str, refresh: bool, after: bool = True):
+    """本番と同じ日足。after=True なら本番（v5）と同じく、日経先物を引け後1時間の値にそろえる（False は清算値＝v4まで）。"""
     os.makedirs(CACHE, exist_ok=True)
     path = os.path.join(CACHE, f"px_{period}.pkl")
     if os.path.exists(path) and not refresh:
-        return pickle.load(open(path, "rb"))
-    px = ov.download([t for t, _ in MASTER], period=period)
-    pickle.dump(px, open(path, "wb"))
-    return px
+        px = pickle.load(open(path, "rb"))
+    else:
+        px = ov.download([t for t, _ in MASTER], period=period)
+        pickle.dump(px, open(path, "wb"))
+    return nkd_after_px(px, refresh) if after else px
 
 
 def paired(base: dict, cand: dict, y: str, last_days: int | None = None, before=None) -> tuple[float, float]:
@@ -174,6 +177,20 @@ def paired(base: dict, cand: dict, y: str, last_days: int | None = None, before=
 
 DAY_FEATS = ["nkd", "spx", "sox", "fx", "ewj_imp", "ixic", "rut", "vix", "tnx", "oil"]
 DAY_MEANS = ["pred_all", "pred_gap", "adr_imp", "pred_ridge_adr", "r1", "x5"] + ov.EXTRA_SEC
+
+
+def nkd_after_px(px: pd.DataFrame, refresh: bool = False) -> pd.DataFrame:
+    """本番（v5）と同じく、日経先物の日足の終値（≒清算値）を引け後1時間（取引休止の直前）の値にそろえる（ov.nkd_after_close）。
+    1時間足は research/cache/truth/nkd_1h.pkl に保存（無ければ取得）。取れなければ清算値のまま。"""
+    path = os.path.join(CACHE, "truth", "nkd_1h.pkl")
+    if os.path.exists(path) and not refresh:
+        h = pd.read_pickle(path)
+    else:
+        h = ov.nkd_hourly()
+        if h is not None:
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            h.to_pickle(path)
+    return ov.nkd_after_close(px, h, pd.Timestamp("2100-01-01"))[0]
 
 
 def market_eval(panel, base_v):
@@ -394,6 +411,8 @@ def main():
         ov.FX_FROM_ETF = not prev
         panel_fx, _ = ov.build_panel(px, [t for t, _ in MASTER], target)
         ov.FX_FROM_ETF = prev
+    if "settle" in a.names:
+        panel_fx, _ = ov.build_panel(load_px(a.period, False, after=False), [t for t, _ in MASTER], target)
     print(f"panel rows={len(panel)} stocks={panel.tk.nunique()} last={panel.date.max().date()}", flush=True)
     names = a.names or list(EXPERIMENTS)
     baseline = names[0]  # 先頭の実験を比較の基準にする
@@ -405,7 +424,7 @@ def main():
         feats, model_fn, *rest = EXPERIMENTS[name]
         kw = rest[0] if rest and isinstance(rest[0], dict) else {"half_life": rest[0] if rest else None}
         t0 = time.time()
-        v = ov._validate(panel_fx if name == "fxfix" else panel, quarters=a.quarters, feats=feats, model_fn=model_fn, keep_preds=True, **kw)
+        v = ov._validate(panel_fx if name in ("fxfix", "settle") else panel, quarters=a.quarters, feats=feats, model_fn=model_fn, keep_preds=True, **kw)
         rel = v.get("relative") or {}
         if rel.get("rel"):
             print(f"   {name}: 選び分け{rel['rel']['acc']}%・順位相関{rel['rel']['ic']}", flush=True)

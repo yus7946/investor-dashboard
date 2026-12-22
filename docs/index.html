@@ -9378,15 +9378,26 @@ function worldRow() {
     if (!words.includes(w)) words.push(w);
     if (words.length === 2) break;
   }
+  // 米国の引け後1時間の日経先物（引け後の発言・決算への反応。予報に反映済み）。0.5%以上なら結論の先頭に
+  const af = (DATA.overnight.inputs || {}).nkdAfter, afp = af && af.pct;
+  if (afp != null && Math.abs(afp) >= 0.5) words.unshift(`引け後に日経先物${afp > 0 ? '高' : '安'}`);
+  if (words.length > 2) words.length = 2;
+  const P = W.posts;
+  const posts = P && P.n != null ? more(`トランプ大統領の投稿 ${P.n}件`,
+    (P.items.length ? P.items.map(it => `<div><a href="${it.url}" target="_blank" rel="noopener">${it.t}　${it.tags.join('・')}</a></div>`).join('')
+      : '<div>相場に関係しそうな語（関税・中国・日本・金利・紛争・株価）を含む投稿はありません。</div>')
+    + `<div class="sub">${P.since}（米国の引け）以降の投稿。予報の確率には使っていません（過去約3.8万件で、投稿の言葉から翌朝の向きは読めませんでした）。発言への市場の反応は「引け後の日経先物」で予報に入っています。</div>`) : '';
   const links = Object.entries(W.links || {}).filter(([k, v]) => WL[k] && v.length).sort(([a], [b]) => (M[b] ? M[b][1] : 0) - (M[a] ? M[a][1] : 0));
   const closed = M.spx && M.spx[0] === 0;  // 米国の休日（前の営業日から値が変わらない）
   return row('世界の動き', closed ? '米国は休場' : words.length ? words.join('・') : '落ち着いた動き',
-    kv(MAIN_W.filter(k => M[k]).map(k => [WL[k][0] + (k === 'fx' ? ' <small>＋は円安</small>' : ''), mv(k)]))
+    kv([afp != null && ['引け後の日経先物 <small>予報に反映</small>', `${sg(afp)}${Math.abs(afp) >= 0.5 ? ' <span class="tag">大きめ</span>' : ''}`],
+      ...MAIN_W.filter(k => M[k]).map(k => [WL[k][0] + (k === 'fx' ? ' <small>＋は円安</small>' : ''), mv(k)])])
+    + posts
     + more('米国の業種別', kv(Object.keys(WL).filter(k => k.startsWith('xl') && M[k]).map(k => [WL[k][0], mv(k)])))
     + (links.length ? more('つながりの強い日本株', links.map(([k, v]) => `<div><b>${WL[k][0]}</b>　${mv(k) || ''}<div class="sub">${
         v.filter(e => e[1] > 0).map(e => nm(e[0])).join('・') || '—'}${v.some(e => e[1] < 0) ? `<br>逆の向き: ${v.filter(e => e[1] < 0).map(e => nm(e[0])).join('・')}` : ''}</div></div>`).join('')
       + `<div class="sub">過去${W.n || 250}営業日で、その指標が動いた翌朝に「市場全体より大きく同じ向き（または逆の向き）に動いた」銘柄です（相関0.2以上）。</div>`) : '')
-    + '<div class="sub">米国の引け（日本時間の朝6時）までの動き。「大きめ」はふだんの1日の動きの1.5倍以上。</div>');
+    + '<div class="sub">米国の引け（朝6時ごろ）までの動き。「大きめ」はふだんの1.5倍以上。引け後の日経先物は、米国の引けから先物の取引が休むまでの1時間の動き（0.5%以上動いた日は、過去2年で20日中19日がその向きに寄り付き）。</div>');
 }
 
 // 銘柄の1行: 名前と終値の確率だけ。開くと寄付き・的中・発表の内容

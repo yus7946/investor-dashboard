@@ -32,7 +32,7 @@ except ImportError:
 
 warnings.filterwarnings("ignore", category=RuntimeWarning)
 
-from data import tdnet
+from data import tdnet, truth
 
 JST = timezone(timedelta(hours=9))
 HISTORY_PATH = "output/overnight_history.json"
@@ -94,8 +94,9 @@ FX_FROM_ETF = True
 GLOBAL = {"dax": "^GDAXI", "sx5e": "^STOXX50E", "ftse": "^FTSE", "hyg": "HYG", "lqd": "LQD", "dxy": "DX-Y.NYB"}
 RESEARCH = False  # True で研究用の候補特徴量も作る（research/experiment.py が設定。本番は作らない）
 # 運用記録に残し、モデルごとの実績を分けて点検する（v1:〜11/18、v2: リッジ回帰、v3: ドル円をFXYから、
-# v4: 引け後の適時開示があった銘柄の確率を出し直す。2026-12-19 PDCA#19、data/tdnet.py）
-MODEL_VERSION = "v4"
+# v4: 引け後の適時開示があった銘柄の確率を出し直す。2026-12-19 PDCA#19、data/tdnet.py、
+# v5: 日経先物を清算値ではなく米国の引け後1時間（取引休止の直前）の値に。2026-12-22 PDCA#21、nkd_after_close）
+MODEL_VERSION = "v5"
 # AIの仮想運用（2026-11-22 PDCA#11）: 毎朝の予報で「終値が上がる確率60%以上・寄付きと同じ向き」の上位5銘柄を
 # 寄付き成行で買い、引け成行で売る（決算またぎは除く）。寄付き・大引けとも板寄せで約定するので、検証の値段＝約定する値段
 PAPER_TOP, PAPER_MIN_P = 5, 0.6  # 運用記録に残し、モデルごとの実績を分けて点検できるようにする（v1: 〜2026-11-18、v2: リッジ回帰）
@@ -175,6 +176,12 @@ def _ridge_preds(gaps: dict, adrs: dict, fac: np.ndarray, lam: float = None, pri
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", category=RuntimeWarning)
         return out, np.nanmean(Bs, axis=0), np.nanmean(Ba, axis=0) if Ba else None
+
+
+def _us_close_utc(day: pd.Timestamp) -> datetime:
+    """米国の取引日 day の引け（ニューヨーク16時）。夏時間・冬時間を自動で扱う。"""
+    from zoneinfo import ZoneInfo
+    return datetime(day.year, day.month, day.day, 16, tzinfo=ZoneInfo("America/New_York")).astimezone(timezone.utc)
 
 
 def _next(X: np.ndarray) -> np.ndarray:
@@ -940,6 +947,42 @@ def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> tuple[pd.DataFr
     return px, fixed
 
 
+def nkd_hourly(period: str = "730d") -> pd.Series | None:
+    """日経先物の1時間足（米中部時間、Yahooで取れる約2年分）。取れなければ None（予報は清算値のまま出す）。"""
+    try:
+        h = yf.download(NKD, period=period, interval="1h", auto_adjust=True, progress=False)["Close"].squeeze().dropna()
+        h.index = h.index.tz_convert("America/Chicago").tz_localize(None)
+        return h if len(h) > 100 else None
+    except Exception as e:
+        print(f"  [警告] 日経先物の1時間足を取得できず、清算値のまま使います: {e}")
+        return None
+
+
+def nkd_after_close(px: pd.DataFrame, h: pd.Series | None, target: pd.Timestamp) -> tuple[pd.DataFrame, dict | None]:
+    """日経先物の各日の値を、清算（米中部15:00＝米国の引け）の値から、取引が休止する16:00直前の値に置き換える（PDCA#21、v5）。
+    米国の引け後に出た発表（大統領の発言・決算など）への市場の反応が入る。言葉の向きを読まなくても、値段が向きを示す。
+    検証（直近2年、先読みなし）: 引け後に0.5%以上動いた19日は寄付きの的中 69.7→75.7%、1%以上の6日は 59.3→75.9%、
+    それ以外の518日は変わらない。1時間足のある約2年分の学習データも同じ値にそろえる（学習と本番で同じ定義）。
+    冬時間に6時台（米中部15時台）で作ると、その時点までの値になる。返り値の2つ目は、予報に使う日の引け後の動き（画面の表示用）。"""
+    if h is None or NKD not in px["Close"].columns:
+        return px, None
+    day, hr = h.index.normalize(), FUT_SETTLE[NKD]
+    st = h[h.index.hour == hr].groupby(day[h.index.hour == hr]).last()
+    af = h[h.index.hour == hr + 1].groupby(day[h.index.hour == hr + 1]).last()
+    mv = (af / st.reindex(af.index) - 1).dropna()
+    mv = mv[(mv.abs() < .08) & (mv.index < target)]  # 異常な値（1時間で8%以上）は使わない
+    if mv.empty:
+        return px, None
+    px = px.copy()
+    common = mv.index.intersection(px.index)
+    px.loc[common, ("Close", NKD)] = af[common].to_numpy()
+    last = px["Close"][NKD].dropna()
+    last = last.index[last.index < target]
+    d = last[-1] if len(last) else None
+    info = {"d": str(d.date()), "pct": _pct(mv[d])} if d is not None and d in mv.index else None
+    return px, info
+
+
 def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | None = None,
                              earnings: dict[str, str] | None = None) -> dict | None:
     if yf is None:
@@ -958,8 +1001,14 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     # 先物を清算値にそろえるのは確定予報を作る時だけ。夜の暫定予報は、東京の引け後の動きを含む「いまの価格」のほうが新しい
     # （夜に清算値へそろえると、東京の取引より前の清算値と東京の終値を比べることになり、その日の東京の値動きが逆向きに出る）
     px, fixed = fix_futures_close(px, target) if final_window else (px, [])
+    px, after = nkd_after_close(px, nkd_hourly(), target)
     panel, inputs = build_panel(px, tickers, target)
     world = inputs.pop("_world", {})
+    inputs["nkdAfter"] = after  # 米国の引け後1時間の日経先物の動き（予報に反映済み）。None は1時間足が取れず清算値のまま
+    if world:
+        us = px["Close"][SPX].dropna()
+        us = us.index[us.index < target]
+        world["posts"] = truth.recent(_us_close_utc(us[-1])) if len(us) else None  # 説明用。予報の確率には使わない
     inputs["futuresFixed"] = fixed  # 点検用: 取引再開後の価格を清算値に置き換えた先物
     inputs["patchedDay"] = patched  # 点検用: 前営業日の日足を1時間足から補った銘柄数
     expected_base = _prev_trading_day(target)
@@ -1029,7 +1078,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     history = _update_history(history, panel, None if provisional else {
         "b": base, "d": str(target.date()), "mkt": mkt_p, "model": MODEL_VERSION, "at": now.strftime("%H:%M"),
         "in": {"nkd": inputs["nkdPct"], "est": inputs["n225Estimated"], "fixed": fixed, "miss": inputs["ridgeMissing"],
-               "ev": events is not None},
+               "ev": events is not None, "af": after and after["pct"]},  # af: 引け後1時間の日経先物の動き%（v5。大きく動いた日の成績の点検用）
         "preds": {s["ticker"]: [s["pUp"], s["pGapUp"], s["pRel"]] for s in stocks},
         "ev": ev_pend,  # 開示のあった銘柄: 分類と、反映する前の確率（運用での効果の点検用）
         "paper": paper_today,
@@ -1055,7 +1104,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
         "paper": {"today": paper_today, "backtest": validation.get("paper"), "live": _paper_live(history),
                   "rule": f"毎朝の予報で、終値が上がる確率{round(PAPER_MIN_P * 100)}%以上かつ寄付きも上がる向きの銘柄から上位{PAPER_TOP}銘柄を、"
                           "寄付きで買って大引けで売る（決算発表をまたぐ銘柄は除く）。同じ金額ずつ買う"},
-        "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物・米国11業種・金利・原油・日本企業のADRなどの動きと、"
+        "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物（米国の引け後1時間の動きまで）・米国11業種・金利・原油・日本企業のADRなどの動きと、"
                  "銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。"
                  "前日の引け後に決算や自社株買いなどの適時開示が出た銘柄は、過去の似た開示の翌日の反応とADRの動きで出し直す。的中率はすべて、その時点より前のデータだけで"
                  "学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。",
