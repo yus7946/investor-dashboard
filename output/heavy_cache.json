@@ -192,20 +192,20 @@
   ],
   "7267.T": [
    {
-    "title": "日産が時価総額でホンダの約10分の1まで売り込まれた理由、迫り来る巨額社債償還で「1日3.5億円」の利払い“雪だるま式”リスク | 自動車 “最強産業”の死闘",
-    "source": "ダイヤモンド・オンライン",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hLVVLLWg0alFrVWFUZTJfWndfNjV5UENiVjhJSEliZThIbjdEUU5GVkkxcVhLVWVrMG5Ndk9lQ2lweHhtQ2ttZ0U0NGk?oc=5",
-    "pubDate": "Tue, 22 Dec 2026 19:35:00 GMT",
-    "sentiment": "neg",
-    "theme": "自動車"
+    "title": "日本株ADR21日、全面高 トヨタとホンダの上げ目立つ",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PbEdoU0I5cW1BSFc1eUR6RU5YZTRTN0tDZDNSb3F2NDRYSHE0LVpyTDRDU3lEVFduV1RRdmhuSjVpeEktTG5SY3E3T0xVQlFvWDFrUFZIam9pUmNXa0xkOE50dnlXR0prdkpHMw?oc=5",
+    "pubDate": "Mon, 21 Dec 2026 21:24:52 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
    }
   ],
   "9201.T": [
    {
-    "title": "日本航空(株)【JAPSY】：株価・株式情報",
+    "title": "日本航空の保有銘柄一覧",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fMEEtbHBKUXVDNVRQWTdxdDFYNkg3QmtyOTdxU2hGOGhieEVtTjlrNk00a2sySnBBVVBaM3NMVC1nazhPR0VPeVdpbHdraS1U?oc=5",
-    "pubDate": "Sun, 20 Dec 2026 08:46:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjNG5RVVRZb1Vzc2RsdUpIcXBFN0JpQXZnRnUxcmNzNklhZjBiZFpYQW42V240T3VVTnBWcXA2Z1o2ZWJJeE9BTXpZUVBFdDc3dzMzdE5LT01oNEE?oc=5",
+    "pubDate": "Sun, 20 Dec 2026 23:04:26 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -316,17 +316,10 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 8,
+   "mentions": 9,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 8
-  },
-  {
-   "theme": "自動車",
-   "mentions": 1,
-   "pos": 0,
-   "neg": 1,
-   "prevMentions": 1
+   "prevMentions": 9
   },
   {
    "theme": "AI",
