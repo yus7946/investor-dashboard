@@ -23834,6 +23834,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-22",
+      "ticker": "3659.T",
+      "name": "ネクソン",
+      "basePrice": 3417.0,
+      "rangeLow": 3333,
+      "rangeHigh": 3501,
+      "predUpRate": 50.0,
+      "condN": 170,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -36261,6 +36276,18 @@
       "entry": 2031,
       "target": 2100,
       "stop": 1979,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-22",
+      "ticker": "3659.T",
+      "name": "ネクソン",
+      "basePrice": 3417.0,
+      "entry": 3375,
+      "target": 3543,
+      "stop": 3249,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
