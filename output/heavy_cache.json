@@ -162,10 +162,10 @@
   ],
   "9501.T": [
    {
-    "title": "東京電力ホールディングス(株)【9501】：株価・株式情報（夜間PTS含む）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PU0dPVjMtYXJuN0JVN0p2bkNBMlNwT3hLU0lyN0g1U2s5UnNiU2E1UFhxMTdDS2dJS25kdnlMVWZpWE5JbGFkTkNOS3RZdFNyRWc?oc=5",
-    "pubDate": "Wed, 23 Dec 2026 20:11:31 GMT",
+    "title": "東京電力HD株が一時6.4%高 非公開化報道を材料視",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zUjAtbnE3OTR3cHprcXByMGpnM2dNaTRrSW1iekhCMnV5VzlsTmRza2F3cmZRMUFlY1pxbFdMclhUblFVZ3N1YWZkeTl2eW9uYVJLTDNUbmJWbF83ZEVtOHc3VDVCd1Y1MjRQMA?oc=5",
+    "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -182,11 +182,11 @@
   ],
   "7267.T": [
    {
-    "title": "ホンダ株が上場来高値接近 収益性改善で見直し買い",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSi05cm1rYTBKNm54M2lxcFlNSUVLZWtmazE4YzAxNHBVelBoMzNrWWtPeldqSTlsdGUtYUdob0l1ai1UMGdVT1plZnN5d2U2VHQ4VHFOTXlGSjdraFBhYXFJakpOMlNLcGh2ZQ?oc=5",
-    "pubDate": "Wed, 23 Dec 2026 05:45:46 GMT",
-    "sentiment": "pos",
+    "title": "ホンダ株を2024年1月に新NISAで100株、配当は6回で2万1200円。4239億円の最終赤字の期も年70円、株価は1497円から1935.5円に(LIMO",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMENXRkkwa01CS1ZwWktwZG9Dd2lQU0dlWS1GZDBNTkVBcHlGZ1Btc1V0cFA5eXlHUjVzekc4bXFuZjhCYzBpZlhKdUlhOHEzeTZjd3EyYVZVcnRqZk9mSWJCZGlKRkptTm9UNktWdjBxSk5wajV6RHZGQVhHVkR0NGhmVUZjazA?oc=5",
+    "pubDate": "Wed, 23 Dec 2026 22:25:36 GMT",
+    "sentiment": "neg",
     "theme": "その他"
    }
   ],
@@ -325,8 +325,8 @@
   {
    "theme": "その他",
    "mentions": 8,
-   "pos": 1,
-   "neg": 0,
+   "pos": 0,
+   "neg": 1,
    "prevMentions": 8
   },
   {
