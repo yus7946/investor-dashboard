@@ -24149,6 +24149,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-23",
+      "ticker": "5401.T",
+      "name": "日本製鉄",
+      "basePrice": 706.0,
+      "rangeLow": 695,
+      "rangeHigh": 717,
+      "predUpRate": 52.2,
+      "condN": 201,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -36834,6 +36849,18 @@
       "entry": 1074,
       "target": 1126,
       "stop": 1035,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-23",
+      "ticker": "5401.T",
+      "name": "日本製鉄",
+      "basePrice": 706.0,
+      "entry": 701,
+      "target": 722,
+      "stop": 685,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
