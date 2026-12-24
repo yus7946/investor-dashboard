@@ -24134,6 +24134,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-23",
+      "ticker": "7261.T",
+      "name": "マツダ",
+      "basePrice": 1087.0,
+      "rangeLow": 1061,
+      "rangeHigh": 1113,
+      "predUpRate": 45.8,
+      "condN": 227,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -36807,6 +36822,18 @@
       "entry": 3375,
       "target": 3543,
       "stop": 3249,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-23",
+      "ticker": "7261.T",
+      "name": "マツダ",
+      "basePrice": 1087.0,
+      "entry": 1074,
+      "target": 1126,
+      "stop": 1035,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
