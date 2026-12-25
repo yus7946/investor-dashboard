@@ -24449,6 +24449,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-24",
+      "ticker": "8955.T",
+      "name": "日本プライムリアルティ投資法人",
+      "basePrice": 96200.0,
+      "rangeLow": 95367,
+      "rangeHigh": 97033,
+      "predUpRate": 47.9,
+      "condN": 73,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -37335,6 +37350,18 @@
       "entry": 701,
       "target": 722,
       "stop": 685,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-24",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3568.0,
+      "entry": 3544,
+      "target": 3641,
+      "stop": 3472,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
