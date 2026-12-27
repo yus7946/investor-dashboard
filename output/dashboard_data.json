@@ -1,6 +1,6 @@
 {
-  "updated": "2026年12月28日 06:28",
-  "updatedAtMs": 1798406910727,
+  "updated": "2026年12月28日 07:06",
+  "updatedAtMs": 1798409201337,
   "updateMode": "full",
   "fetched": 163,
   "universeTotal": 166,
@@ -32,8 +32,8 @@
   "marketOutlook": {
     "spxChangePct": 0.71,
     "spxDate": "2026-12-24",
-    "usdjpy": 161.81,
-    "usdjpyChangePct": 0.12,
+    "usdjpy": 161.85,
+    "usdjpyChangePct": 0.03,
     "condition": "米S&P500が直近上昇",
     "topixUpRate": 65.8,
     "n": 266,
@@ -5097,7 +5097,7 @@
     "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物（米国の引け後1時間の動きまで）・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。前日の引け後に決算や自社株買いなどの適時開示が出た銘柄は、過去の似た開示の翌日の反応とADRの動きで出し直す。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
   },
   "marketReport": {
-    "generatedAt": "2026-12-28 06:28",
+    "generatedAt": "2026-12-28 07:06",
     "regime": {
       "n225Vol": 26.3,
       "n225VolTopPct": 23,
@@ -5319,12 +5319,12 @@
           "label": "ドル円",
           "group": "fx",
           "base": 157.91,
-          "last": 161.81,
+          "last": 161.85,
           "react": 0.35,
-          "since": 2.47,
-          "day": 0.12,
+          "since": 2.49,
+          "day": 0.03,
           "unit": "%",
-          "lastDate": "2026-12-24"
+          "lastDate": "2026-12-27"
         },
         {
           "symbol": "^N225",
@@ -6400,16 +6400,16 @@
         "rangeHigh": 504,
         "rangeLow2": 461,
         "rangeHigh2": 518,
-        "volDPct": 2.91,
+        "volDPct": 2.9,
         "calibrated": true,
         "plan": {
           "entry": 482,
-          "target": 511,
+          "target": 510,
           "stop": 461,
-          "rr": 1.38,
+          "rr": 1.33,
           "hi3m": 534,
           "lo3m": 409,
-          "basis": "1日の実績振れ幅σ=2.9%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.4:1）。参考: 直近3ヶ月の高値534円 / 安値409円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
+          "basis": "1日の実績振れ幅σ=2.9%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値534円 / 安値409円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
         },
         "cond": {
           "upRate": 51.0,
@@ -6460,7 +6460,7 @@
           "機関の買い集め兆候"
         ],
         "stopPct": 4.36,
-        "rr": 1.38
+        "rr": 1.33
       },
       "earnings": {
         "date": "2027-01-28",
@@ -6528,7 +6528,7 @@
         "rangeHigh": 289,
         "rangeLow2": 266,
         "rangeHigh2": 296,
-        "volDPct": 2.67,
+        "volDPct": 2.66,
         "calibrated": true,
         "plan": {
           "entry": 278,
@@ -6652,16 +6652,16 @@
       "regime_adjusted": false,
       "forecast": {
         "price": 15650.0,
-        "rangeLow": 15180,
-        "rangeHigh": 16120,
-        "rangeLow2": 14710,
-        "rangeHigh2": 16590,
-        "volDPct": 3.0,
+        "rangeLow": 15182,
+        "rangeHigh": 16118,
+        "rangeLow2": 14713,
+        "rangeHigh2": 16587,
+        "volDPct": 2.99,
         "calibrated": true,
         "plan": {
-          "entry": 15415,
-          "target": 16355,
-          "stop": 14710,
+          "entry": 15416,
+          "target": 16353,
+          "stop": 14713,
           "rr": 1.33,
           "hi3m": 15730,
           "lo3m": 7627,
@@ -6698,7 +6698,7 @@
         "supports": [
           "機関の買い集め兆候"
         ],
-        "stopPct": 4.57,
+        "stopPct": 4.56,
         "rr": 1.33
       },
       "earnings": {
@@ -6892,7 +6892,7 @@
         "rangeHigh": 2869,
         "rangeLow2": 2731,
         "rangeHigh2": 2915,
-        "volDPct": 1.64,
+        "volDPct": 1.63,
         "calibrated": true,
         "plan": {
           "entry": 2800,
@@ -6965,10 +6965,10 @@
       "yutai": null,
       "news": [
         {
-          "title": "【パズル＆ドラゴンズ】TVアニメ『NARUTO-ナルト-』と待望の初コラボ実施！",
+          "title": "【サモンズボード】「13周年アニバーサリーまでは寝て待てない？ メェ～いっぱい楽しむハッピーニューイヤーイベント！」開催！",
           "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZUlWSzIyUGM5b3hDazhmYWtWclFOWk1Zc0lacDRmTFdtNzcxcEMtdmZVQi0xMFRaamQ1NFFGb1BERWJ0WFhLQ1NFcnVtNkw5VThYR1NqdGJLd1phUzUyNkxSVUlZbXVlekY0?oc=5",
-          "pubDate": "Thu, 24 Dec 2026 07:15:35 GMT",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94SFB5dWk2T21paFZCbmI5a3lDTDFkb3FIVlNfRjVUTlo2dDlNa3IyRVRlWVdnT2pYemNtWC10anJDUHFua1o2T3dFSVY2c3JETVAtaE80dVhfanRsVmN0bFQxUF9NWFhmS1Jv?oc=5",
+          "pubDate": "Thu, 24 Dec 2026 08:39:01 GMT",
           "sentiment": "neu",
           "theme": "その他"
         }
@@ -7028,7 +7028,7 @@
           "rr": 1.33,
           "hi3m": 3589,
           "lo3m": 2844,
-          "basis": "1日の実績振れ幅σ=1.4%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値3,589円 / 安値2,844円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
+          "basis": "1日の実績振れ幅σ=1.3%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値3,589円 / 安値2,844円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
         },
         "cond": {
           "upRate": 47.0,
@@ -7141,7 +7141,7 @@
         "rangeHigh": 2118,
         "rangeLow2": 2013,
         "rangeHigh2": 2153,
-        "volDPct": 1.68,
+        "volDPct": 1.67,
         "calibrated": true,
         "plan": {
           "entry": 2066,
@@ -7267,12 +7267,12 @@
         "calibrated": true,
         "plan": {
           "entry": 707,
-          "target": 729,
+          "target": 728,
           "stop": 691,
-          "rr": 1.38,
+          "rr": 1.31,
           "hi3m": 712,
           "lo3m": 629,
-          "basis": "1日の実績振れ幅σ=1.5%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.4:1）。参考: 直近3ヶ月の高値712円 / 安値629円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
+          "basis": "1日の実績振れ幅σ=1.5%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値712円 / 安値629円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
         },
         "cond": {
           "upRate": 52.2,
@@ -7316,7 +7316,7 @@
           "機関の買い集め兆候"
         ],
         "stopPct": 2.26,
-        "rr": 1.38
+        "rr": 1.31
       },
       "earnings": {
         "date": "2027-02-04",
@@ -7380,16 +7380,16 @@
       "regime_adjusted": false,
       "forecast": {
         "price": 96700.0,
-        "rangeLow": 95862,
-        "rangeHigh": 97538,
-        "rangeLow2": 95025,
-        "rangeHigh2": 98375,
-        "volDPct": 0.87,
+        "rangeLow": 95865,
+        "rangeHigh": 97535,
+        "rangeLow2": 95030,
+        "rangeHigh2": 98370,
+        "volDPct": 0.86,
         "calibrated": true,
         "plan": {
-          "entry": 96281,
-          "target": 97956,
-          "stop": 95024,
+          "entry": 96282,
+          "target": 97952,
+          "stop": 95029,
           "rr": 1.33,
           "hi3m": 96700,
           "lo3m": 87900,
@@ -7431,7 +7431,7 @@
           "値動きが比較的穏やか（年率17%）",
           "機関の買い集め兆候"
         ],
-        "stopPct": 1.31,
+        "stopPct": 1.3,
         "rr": 1.33
       },
       "earnings": {
@@ -7499,15 +7499,15 @@
         "price": 3707.0,
         "rangeLow": 3650,
         "rangeHigh": 3764,
-        "rangeLow2": 3593,
-        "rangeHigh2": 3821,
-        "volDPct": 1.54,
+        "rangeLow2": 3594,
+        "rangeHigh2": 3820,
+        "volDPct": 1.53,
         "calibrated": true,
         "plan": {
           "entry": 3679,
-          "target": 3793,
+          "target": 3792,
           "stop": 3594,
-          "rr": 1.34,
+          "rr": 1.33,
           "hi3m": 3751,
           "lo3m": 2920,
           "basis": "1日の実績振れ幅σ=1.5%を単位に、買い目安=現値-0.5σ・利確=買値+2σ・損切り=買値-1.5σで機械的に算出（利益:損失の比率 1.3:1）。参考: 直近3ヶ月の高値3,751円 / 安値2,920円。この目安が実際に機能したかは毎営業日答え合わせして下の実績に反映します。損切りは必ずセットで守ることを想定した設計です。"
@@ -7549,7 +7549,7 @@
           "機関の買い集め兆候"
         ],
         "stopPct": 2.31,
-        "rr": 1.34
+        "rr": 1.33
       },
       "earnings": {
         "date": "2027-02-03",
