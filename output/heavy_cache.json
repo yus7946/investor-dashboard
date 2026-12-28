@@ -162,10 +162,9 @@
   ],
   "6532.T": [
    {
-    "title": "(株)ベイカレント【6532】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZjhITjZkN21YU2hPdDY4WmxaRG9FUXVBRVhVc3FrYWRINjVJbjRmNHNKUFl0V2RRcFJhbG41UjIxXzVqZWpGQUp3a1J1SDBYeEtDaUxxR0NhWmdC?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "title": "Tech Rebound Amid General Caution Roils Asian Stock Markets",
+    "source": "MT Newswires",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-rebound-amid-general-caution-104226877.html",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -202,12 +201,11 @@
   ],
   "7201.T": [
    {
-    "title": "日産自動車株が大幅続落 目先材料出尽くし売り、チャート面の動きも",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdklmMUMxMnpjOXdDcHZZTjVOZjhxd040aDl6UmFJY1loSXltWkh2aXJsa2pvM1cwZEtkWFpMZmhWaW0zM0NPMlhRQ2RKTHMxc3hDdFA2WElwYjlWQ3hkeTJRWnNwVUZJR0piMA?oc=5",
-    "pubDate": "Mon, 28 Dec 2026 02:19:21 GMT",
-    "sentiment": "neg",
-    "theme": "自動車"
+    "title": "Ford's Big Electric Vehicle Gamble Just Got a Little More Interesting",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/28/ford-s-big-electric-vehicle-gamble-just-got-a-little-more-interesting/",
+    "sentiment": "neu",
+    "theme": "その他"
    }
   ],
   "3765.T": [
@@ -306,23 +304,16 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 8,
+   "mentions": 9,
    "pos": 3,
    "neg": 1,
-   "prevMentions": 8
+   "prevMentions": 9
   },
   {
    "theme": "AI",
    "mentions": 1,
    "pos": 0,
    "neg": 0,
-   "prevMentions": 1
-  },
-  {
-   "theme": "自動車",
-   "mentions": 1,
-   "pos": 0,
-   "neg": 1,
    "prevMentions": 1
   }
  ],
