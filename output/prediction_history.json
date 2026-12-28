@@ -24614,6 +24614,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "4901.T",
+      "name": "富士フイルムHD",
+      "basePrice": 4257.0,
+      "rangeLow": 4180,
+      "rangeHigh": 4334,
+      "predUpRate": 43.4,
+      "condN": 53,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -37593,6 +37608,30 @@
       "entry": 3679,
       "target": 3793,
       "stop": 3594,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "7201.T",
+      "name": "日産自動車",
+      "basePrice": 264.8,
+      "entry": 261,
+      "target": 275,
+      "stop": 251,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "3765.T",
+      "name": "ガンホー・オンライン・エンターテイメント",
+      "basePrice": 2777.0,
+      "entry": 2754,
+      "target": 2845,
+      "stop": 2686,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
