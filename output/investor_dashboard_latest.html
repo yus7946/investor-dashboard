@@ -474,9 +474,9 @@ h4 { font-size: 14px; font-weight: 700; }
 
 <script>
 const DATA = {
-  "updated": "2026年12月29日 01:24",
-  "updatedAtMs": 1798475099505,
-  "updateMode": "light",
+  "updated": "2026年12月29日 06:27",
+  "updatedAtMs": 1798493264842,
+  "updateMode": "full",
   "fetched": 163,
   "universeTotal": 166,
   "lowRiskPlan": {
@@ -501,14 +501,14 @@ const DATA = {
     "regime": "bull",
     "label": "上昇基調",
     "desc": "市場全体（TOPIX）は200日移動平均の上で推移しており、比較的良好な地合いです。",
-    "priceVsMa200Pct": 1.4,
+    "priceVsMa200Pct": 1.6,
     "source": "TOPIX連動ETF(1306.T)終値と200日移動平均から判定"
   },
   "marketOutlook": {
-    "spxChangePct": -0.51,
+    "spxChangePct": -0.16,
     "spxDate": "2026-12-28",
-    "usdjpy": 162.58,
-    "usdjpyChangePct": 0.48,
+    "usdjpy": 162.72,
+    "usdjpyChangePct": 0.56,
     "condition": "米S&P500が直近下落",
     "topixUpRate": 43.7,
     "n": 215,
@@ -516,59 +516,45 @@ const DATA = {
     "basis": "過去2年で「米国市場が上昇/下落した翌営業日に東京(TOPIX ETF)が上昇した割合」を実際に集計。統計的傾向であり将来を保証しません。出典: Yahoo Finance価格データ。"
   },
   "overnight": {
-    "generatedAt": "2026-12-28 06:26",
-    "baseDate": "2026-12-25",
-    "targetDate": "2026-12-28",
+    "generatedAt": "2026-12-29 06:26",
+    "baseDate": "2026-12-28",
+    "targetDate": "2026-12-29",
     "provisional": false,
     "beforeOpen": true,
     "inputs": {
-      "spxPct": 0.0,
-      "soxPct": 0.0,
-      "usdjpyPct": 0.0,
-      "usdjpy": 161.82,
-      "nkdPct": 1.68,
-      "nkd": 61260.0,
-      "n225": 60245.0,
+      "spxPct": -0.16,
+      "soxPct": 0.84,
+      "usdjpyPct": 0.53,
+      "usdjpy": 162.7,
+      "nkdPct": 1.37,
+      "nkd": 60835.0,
+      "n225": 60010.0,
       "n225Estimated": false,
       "ridgeMissing": [],
       "nkdAfter": {
-        "d": "2026-12-23",
-        "pct": 0.15
+        "d": "2026-12-28",
+        "pct": -0.02
       },
       "futuresFixed": [
-        "NKD=F",
         "CL=F",
         "GC=F",
         "HG=F"
       ],
-      "patchedDay": 0,
-      "events": 1
+      "patchedDay": 164,
+      "events": null
     },
     "market": {
-      "pUp": 67.7
+      "pUp": 67.0
     },
     "stocks": [
       {
-        "ticker": "6857.T",
-        "name": "アドバンテスト",
-        "close": 26625.0,
-        "pUp": 84,
-        "pGapUp": 95,
-        "pRel": 74,
-        "expGapPct": 2.43,
-        "hitRate": 82.6,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
         "ticker": "9984.T",
         "name": "ソフトバンクG",
-        "close": 4439.0,
-        "pUp": 83,
-        "pGapUp": 95,
-        "pRel": 78,
-        "expGapPct": 2.71,
+        "close": 4333.0,
+        "pUp": 84,
+        "pGapUp": 93,
+        "pRel": 76,
+        "expGapPct": 2.1,
         "hitRate": 82.6,
         "gapHitRate": 85.2,
         "earnings": false,
@@ -577,11 +563,24 @@ const DATA = {
       {
         "ticker": "3436.T",
         "name": "SUMCO",
-        "close": 2320.5,
+        "close": 2296.5,
         "pUp": 83,
-        "pGapUp": 95,
-        "pRel": 64,
-        "expGapPct": 2.47,
+        "pGapUp": 94,
+        "pRel": 71,
+        "expGapPct": 1.94,
+        "hitRate": 82.6,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6857.T",
+        "name": "アドバンテスト",
+        "close": 26390.0,
+        "pUp": 82,
+        "pGapUp": 94,
+        "pRel": 73,
+        "expGapPct": 1.9,
         "hitRate": 82.6,
         "gapHitRate": 85.2,
         "earnings": false,
@@ -590,11 +589,11 @@ const DATA = {
       {
         "ticker": "5802.T",
         "name": "住友電気工業",
-        "close": 1529.5,
-        "pUp": 83,
-        "pGapUp": 95,
-        "pRel": 72,
-        "expGapPct": 2.44,
+        "close": 1541.5,
+        "pUp": 82,
+        "pGapUp": 94,
+        "pRel": 70,
+        "expGapPct": 1.9,
         "hitRate": 82.6,
         "gapHitRate": 85.2,
         "earnings": false,
@@ -603,233 +602,12 @@ const DATA = {
       {
         "ticker": "6920.T",
         "name": "レーザーテック",
-        "close": 37230.0,
-        "pUp": 80,
-        "pGapUp": 95,
-        "pRel": 72,
-        "expGapPct": 2.1,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6981.T",
-        "name": "村田製作所",
-        "close": 5219.0,
-        "pUp": 80,
-        "pGapUp": 95,
-        "pRel": 72,
-        "expGapPct": 2.19,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6273.T",
-        "name": "SMC",
-        "close": 63370.0,
-        "pUp": 79,
-        "pGapUp": 92,
-        "pRel": 77,
-        "expGapPct": 1.52,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6503.T",
-        "name": "三菱電機",
-        "close": 5199.0,
-        "pUp": 78,
-        "pGapUp": 92,
-        "pRel": 72,
-        "expGapPct": 1.43,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6954.T",
-        "name": "ファナック",
-        "close": 6118.0,
-        "pUp": 76,
-        "pGapUp": 93,
-        "pRel": 67,
-        "expGapPct": 1.64,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8306.T",
-        "name": "三菱UFJ",
-        "close": 3040.0,
-        "pUp": 76,
-        "pGapUp": 79,
-        "pRel": 53,
-        "expGapPct": 0.91,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6762.T",
-        "name": "TDK",
-        "close": 2621.0,
-        "pUp": 76,
-        "pGapUp": 92,
-        "pRel": 62,
-        "expGapPct": 1.78,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8035.T",
-        "name": "東京エレクトロン",
-        "close": 8022.0,
-        "pUp": 75,
-        "pGapUp": 93,
-        "pRel": 58,
-        "expGapPct": 2.01,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8316.T",
-        "name": "三井住友FG",
-        "close": 2945.0,
-        "pUp": 75,
-        "pGapUp": 79,
-        "pRel": 53,
-        "expGapPct": 0.91,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6301.T",
-        "name": "小松製作所",
-        "close": 6135.0,
-        "pUp": 75,
-        "pGapUp": 81,
-        "pRel": 58,
-        "expGapPct": 1.17,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8411.T",
-        "name": "みずほFG",
-        "close": 7477.0,
-        "pUp": 74,
-        "pGapUp": 83,
-        "pRel": 57,
-        "expGapPct": 1.18,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8750.T",
-        "name": "第一生命HD",
-        "close": 1771.5,
-        "pUp": 74,
-        "pGapUp": 79,
-        "pRel": 51,
-        "expGapPct": 0.67,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7182.T",
-        "name": "ゆうちょ銀行",
-        "close": 2808.0,
-        "pUp": 74,
-        "pGapUp": 80,
-        "pRel": 51,
-        "expGapPct": 1.01,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4502.T",
-        "name": "武田薬品工業",
-        "close": 6962.0,
-        "pUp": 74,
-        "pGapUp": 72,
-        "pRel": 46,
-        "expGapPct": 0.16,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8058.T",
-        "name": "三菱商事",
-        "close": 5050.0,
-        "pUp": 74,
-        "pGapUp": 74,
-        "pRel": 44,
-        "expGapPct": 0.6,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8697.T",
-        "name": "日本取引所グループ",
-        "close": 2182.5,
-        "pUp": 74,
-        "pGapUp": 78,
-        "pRel": 58,
-        "expGapPct": 0.8,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7267.T",
-        "name": "ホンダ",
-        "close": 1870.0,
-        "pUp": 73,
-        "pGapUp": 76,
-        "pRel": 54,
-        "expGapPct": 0.46,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6971.T",
-        "name": "京セラ",
-        "close": 2919.0,
-        "pUp": 73,
-        "pGapUp": 89,
-        "pRel": 57,
-        "expGapPct": 1.25,
-        "hitRate": 69.2,
+        "close": 37110.0,
+        "pUp": 81,
+        "pGapUp": 91,
+        "pRel": 74,
+        "expGapPct": 1.62,
+        "hitRate": 82.6,
         "gapHitRate": 85.2,
         "earnings": false,
         "split": false
@@ -837,506 +615,12 @@ const DATA = {
       {
         "ticker": "6723.T",
         "name": "ルネサスエレクトロニクス",
-        "close": 2524.5,
-        "pUp": 73,
-        "pGapUp": 91,
-        "pRel": 57,
-        "expGapPct": 2.07,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6752.T",
-        "name": "パナソニックHD",
-        "close": 2903.5,
-        "pUp": 73,
-        "pGapUp": 90,
-        "pRel": 57,
-        "expGapPct": 1.71,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4568.T",
-        "name": "第一三共",
-        "close": 3025.0,
-        "pUp": 73,
-        "pGapUp": 70,
-        "pRel": 47,
-        "expGapPct": 0.22,
-        "hitRate": 69.2,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6178.T",
-        "name": "日本郵政",
-        "close": 2253.0,
-        "pUp": 73,
-        "pGapUp": 75,
-        "pRel": 47,
-        "expGapPct": 0.62,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6770.T",
-        "name": "アルプスアルパイン",
-        "close": 2006.0,
-        "pUp": 72,
-        "pGapUp": 79,
-        "pRel": 50,
-        "expGapPct": 0.91,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8002.T",
-        "name": "丸紅",
-        "close": 4655.0,
-        "pUp": 72,
-        "pGapUp": 79,
-        "pRel": 52,
-        "expGapPct": 0.89,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8015.T",
-        "name": "豊田通商",
-        "close": 6224.0,
-        "pUp": 72,
-        "pGapUp": 83,
-        "pRel": 55,
-        "expGapPct": 1.22,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8830.T",
-        "name": "住友不動産",
-        "close": 3682.0,
-        "pUp": 72,
-        "pGapUp": 77,
-        "pRel": 52,
-        "expGapPct": 0.79,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6758.T",
-        "name": "ソニーグループ",
-        "close": 4261.0,
-        "pUp": 71,
-        "pGapUp": 72,
-        "pRel": 46,
-        "expGapPct": 0.26,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4063.T",
-        "name": "信越化学",
-        "close": 5483.0,
-        "pUp": 71,
-        "pGapUp": 78,
-        "pRel": 53,
-        "expGapPct": 1.12,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8604.T",
-        "name": "野村HD",
-        "close": 1420.5,
-        "pUp": 71,
-        "pGapUp": 76,
-        "pRel": 49,
-        "expGapPct": 0.96,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4519.T",
-        "name": "中外製薬",
-        "close": 7273.0,
-        "pUp": 71,
-        "pGapUp": 70,
-        "pRel": 44,
-        "expGapPct": 0.42,
-        "hitRate": 69.2,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4021.T",
-        "name": "日産化学",
-        "close": 6410.0,
-        "pUp": 71,
-        "pGapUp": 79,
-        "pRel": 51,
-        "expGapPct": 0.86,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8001.T",
-        "name": "伊藤忠商事",
-        "close": 2330.5,
-        "pUp": 71,
-        "pGapUp": 75,
-        "pRel": 44,
-        "expGapPct": 0.63,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8053.T",
-        "name": "住友商事",
-        "close": 1661.5,
-        "pUp": 71,
-        "pGapUp": 78,
-        "pRel": 52,
-        "expGapPct": 0.92,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8802.T",
-        "name": "三菱地所",
-        "close": 4298.0,
-        "pUp": 71,
-        "pGapUp": 73,
-        "pRel": 48,
-        "expGapPct": 0.75,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9104.T",
-        "name": "商船三井",
-        "close": 7059.0,
-        "pUp": 71,
-        "pGapUp": 71,
-        "pRel": 46,
-        "expGapPct": 0.24,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "2802.T",
-        "name": "味の素",
-        "close": 4202.0,
-        "pUp": 71,
-        "pGapUp": 81,
-        "pRel": 51,
-        "expGapPct": 0.98,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4755.T",
-        "name": "楽天グループ",
-        "close": 606.4,
-        "pUp": 71,
-        "pGapUp": 77,
-        "pRel": 56,
-        "expGapPct": 0.59,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8591.T",
-        "name": "オリックス",
-        "close": 5368.0,
-        "pUp": 71,
-        "pGapUp": 77,
-        "pRel": 46,
-        "expGapPct": 0.72,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7203.T",
-        "name": "トヨタ自動車",
-        "close": 3540.0,
-        "pUp": 70,
-        "pGapUp": 77,
-        "pRel": 52,
-        "expGapPct": 0.53,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7741.T",
-        "name": "HOYA",
-        "close": 24925.0,
-        "pUp": 70,
-        "pGapUp": 80,
-        "pRel": 45,
-        "expGapPct": 1.05,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4506.T",
-        "name": "住友ファーマ",
-        "close": 1824.0,
-        "pUp": 70,
-        "pGapUp": 76,
-        "pRel": 46,
-        "expGapPct": 0.6,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3003.T",
-        "name": "ヒューリック",
-        "close": 1982.5,
-        "pUp": 70,
-        "pGapUp": 71,
-        "pRel": 41,
-        "expGapPct": 0.34,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9502.T",
-        "name": "中部電力",
-        "close": 2660.0,
-        "pUp": 70,
-        "pGapUp": 76,
-        "pRel": 43,
-        "expGapPct": 0.61,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7201.T",
-        "name": "日産自動車",
-        "close": 281.3,
-        "pUp": 70,
-        "pGapUp": 80,
-        "pRel": 54,
-        "expGapPct": 0.75,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9201.T",
-        "name": "日本航空",
-        "close": 3707.0,
-        "pUp": 70,
-        "pGapUp": 68,
-        "pRel": 42,
-        "expGapPct": 0.51,
-        "hitRate": 69.2,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4565.T",
-        "name": "ネクセラファーマ",
-        "close": 2022.0,
-        "pUp": 70,
-        "pGapUp": 79,
-        "pRel": 49,
-        "expGapPct": 0.77,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7779.T",
-        "name": "サイバーダイン",
-        "close": 165.0,
-        "pUp": 70,
-        "pGapUp": 77,
-        "pRel": 48,
-        "expGapPct": 1.0,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6526.T",
-        "name": "ソシオネクスト",
-        "close": 1852.5,
-        "pUp": 70,
-        "pGapUp": 90,
-        "pRel": 56,
-        "expGapPct": 1.64,
-        "hitRate": 61.5,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6305.T",
-        "name": "日立建機",
-        "close": 5264.0,
-        "pUp": 70,
-        "pGapUp": 80,
-        "pRel": 50,
-        "expGapPct": 1.01,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8113.T",
-        "name": "ユニ・チャーム",
-        "close": 1045.0,
-        "pUp": 70,
-        "pGapUp": 73,
-        "pRel": 28,
-        "expGapPct": -0.08,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9166.T",
-        "name": "GENDA",
-        "close": 431.0,
-        "pUp": 70,
-        "pGapUp": 78,
-        "pRel": 48,
-        "expGapPct": 0.64,
-        "hitRate": 69.2,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6963.T",
-        "name": "ローム",
-        "close": 3169.0,
-        "pUp": 70,
-        "pGapUp": 91,
-        "pRel": 54,
-        "expGapPct": 1.79,
-        "hitRate": 69.2,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6861.T",
-        "name": "キーエンス",
-        "close": 15480.0,
-        "pUp": 69,
-        "pGapUp": 78,
-        "pRel": 49,
-        "expGapPct": 1.07,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6326.T",
-        "name": "クボタ",
-        "close": 2552.5,
-        "pUp": 69,
-        "pGapUp": 77,
-        "pRel": 45,
-        "expGapPct": 0.97,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6501.T",
-        "name": "日立製作所",
-        "close": 5897.0,
-        "pUp": 69,
-        "pGapUp": 80,
-        "pRel": 48,
-        "expGapPct": 1.12,
-        "hitRate": 61.5,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "5108.T",
-        "name": "ブリヂストン",
-        "close": 4408.0,
-        "pUp": 69,
-        "pGapUp": 73,
-        "pRel": 43,
-        "expGapPct": 0.48,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7735.T",
-        "name": "SCREENホールディングス",
-        "close": 7254.0,
-        "pUp": 69,
-        "pGapUp": 90,
-        "pRel": 55,
-        "expGapPct": 2.04,
-        "hitRate": 61.5,
+        "close": 2484.0,
+        "pUp": 81,
+        "pGapUp": 92,
+        "pRel": 74,
+        "expGapPct": 1.61,
+        "hitRate": 82.6,
         "gapHitRate": 85.2,
         "earnings": false,
         "split": false
@@ -1344,494 +628,1118 @@ const DATA = {
       {
         "ticker": "6146.T",
         "name": "ディスコ",
-        "close": 45630.0,
-        "pUp": 69,
+        "close": 45740.0,
+        "pUp": 81,
+        "pGapUp": 93,
+        "pRel": 77,
+        "expGapPct": 1.65,
+        "hitRate": 82.6,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6981.T",
+        "name": "村田製作所",
+        "close": 5191.0,
+        "pUp": 81,
+        "pGapUp": 93,
+        "pRel": 74,
+        "expGapPct": 1.72,
+        "hitRate": 82.6,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9104.T",
+        "name": "商船三井",
+        "close": 7127.0,
+        "pUp": 80,
+        "pGapUp": 83,
+        "pRel": 65,
+        "expGapPct": 0.18,
+        "hitRate": 82.6,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6301.T",
+        "name": "小松製作所",
+        "close": 6138.0,
+        "pUp": 79,
+        "pGapUp": 85,
+        "pRel": 68,
+        "expGapPct": 0.9,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6762.T",
+        "name": "TDK",
+        "close": 2644.5,
+        "pUp": 79,
+        "pGapUp": 92,
+        "pRel": 68,
+        "expGapPct": 1.39,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6503.T",
+        "name": "三菱電機",
+        "close": 5282.0,
+        "pUp": 79,
+        "pGapUp": 86,
+        "pRel": 61,
+        "expGapPct": 1.1,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4063.T",
+        "name": "信越化学",
+        "close": 5503.0,
+        "pUp": 78,
+        "pGapUp": 85,
+        "pRel": 59,
+        "expGapPct": 0.86,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6954.T",
+        "name": "ファナック",
+        "close": 6149.0,
+        "pUp": 78,
         "pGapUp": 90,
+        "pRel": 63,
+        "expGapPct": 1.26,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6758.T",
+        "name": "ソニーグループ",
+        "close": 4232.0,
+        "pUp": 77,
+        "pGapUp": 72,
+        "pRel": 52,
+        "expGapPct": 0.19,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8591.T",
+        "name": "オリックス",
+        "close": 5378.0,
+        "pUp": 77,
+        "pGapUp": 79,
+        "pRel": 58,
+        "expGapPct": 0.55,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7741.T",
+        "name": "HOYA",
+        "close": 24800.0,
+        "pUp": 76,
+        "pGapUp": 81,
+        "pRel": 58,
+        "expGapPct": 0.81,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8306.T",
+        "name": "三菱UFJ",
+        "close": 3063.0,
+        "pUp": 76,
+        "pGapUp": 83,
+        "pRel": 57,
+        "expGapPct": 0.71,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8053.T",
+        "name": "住友商事",
+        "close": 1671.5,
+        "pUp": 76,
+        "pGapUp": 82,
         "pRel": 54,
-        "expGapPct": 2.12,
-        "hitRate": 61.5,
+        "expGapPct": 0.71,
+        "hitRate": 69.8,
         "gapHitRate": 85.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "4523.T",
-        "name": "エーザイ",
-        "close": 5213.0,
-        "pUp": 69,
-        "pGapUp": 71,
-        "pRel": 36,
-        "expGapPct": 0.24,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7832.T",
-        "name": "バンダイナムコHD",
-        "close": 7199.0,
-        "pUp": 69,
-        "pGapUp": 73,
-        "pRel": 36,
-        "expGapPct": 0.1,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8031.T",
-        "name": "三井物産",
-        "close": 4763.0,
-        "pUp": 69,
-        "pGapUp": 75,
-        "pRel": 44,
-        "expGapPct": 0.72,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "5019.T",
-        "name": "出光興産",
-        "close": 1149.5,
-        "pUp": 69,
-        "pGapUp": 77,
-        "pRel": 42,
-        "expGapPct": 0.4,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9503.T",
-        "name": "関西電力",
-        "close": 2801.5,
-        "pUp": 69,
-        "pGapUp": 71,
-        "pRel": 43,
-        "expGapPct": 0.54,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "2502.T",
-        "name": "アサヒグループHD",
-        "close": 1780.0,
-        "pUp": 69,
-        "pGapUp": 71,
-        "pRel": 26,
-        "expGapPct": -0.02,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4751.T",
-        "name": "サイバーエージェント",
-        "close": 1250.0,
-        "pUp": 69,
-        "pGapUp": 72,
-        "pRel": 37,
-        "expGapPct": 0.35,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6753.T",
-        "name": "シャープ",
-        "close": 469.0,
-        "pUp": 69,
-        "pGapUp": 71,
-        "pRel": 46,
-        "expGapPct": 0.48,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4385.T",
-        "name": "メルカリ",
-        "close": 3915.0,
-        "pUp": 69,
-        "pGapUp": 72,
-        "pRel": 45,
-        "expGapPct": 0.44,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "5253.T",
-        "name": "カバー",
-        "close": 1253.0,
-        "pUp": 69,
-        "pGapUp": 73,
-        "pRel": 44,
-        "expGapPct": 0.4,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6521.T",
-        "name": "オキサイド",
-        "close": 3230.0,
-        "pUp": 69,
-        "pGapUp": 90,
-        "pRel": 45,
-        "expGapPct": 1.84,
-        "hitRate": 61.5,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3791.T",
-        "name": "IGポート",
-        "close": 1094.0,
-        "pUp": 69,
-        "pGapUp": 73,
-        "pRel": 45,
-        "expGapPct": 0.45,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9401.T",
-        "name": "TBSホールディングス",
-        "close": 6640.0,
-        "pUp": 69,
-        "pGapUp": 70,
-        "pRel": 43,
-        "expGapPct": 0.48,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "1928.T",
-        "name": "積水ハウス",
-        "close": 3268.0,
-        "pUp": 69,
-        "pGapUp": 71,
-        "pRel": 37,
-        "expGapPct": 0.26,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6740.T",
-        "name": "ジャパンディスプレイ",
-        "close": 31.0,
-        "pUp": 69,
+        "ticker": "8802.T",
+        "name": "三菱地所",
+        "close": 4316.0,
+        "pUp": 76,
         "pGapUp": 76,
-        "pRel": 49,
-        "expGapPct": 0.57,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8801.T",
-        "name": "三井不動産",
-        "close": 1628.0,
-        "pUp": 68,
-        "pGapUp": 68,
-        "pRel": 39,
-        "expGapPct": 0.57,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "5020.T",
-        "name": "ENEOS",
-        "close": 1221.0,
-        "pUp": 68,
-        "pGapUp": 77,
-        "pRel": 44,
-        "expGapPct": 0.67,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9501.T",
-        "name": "東京電力HD",
-        "close": 489.4,
-        "pUp": 68,
-        "pGapUp": 76,
-        "pRel": 51,
-        "expGapPct": 0.79,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9531.T",
-        "name": "東京ガス",
-        "close": 7089.0,
-        "pUp": 68,
-        "pGapUp": 72,
-        "pRel": 36,
-        "expGapPct": 0.38,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8593.T",
-        "name": "三菱HCキャピタル",
-        "close": 1301.5,
-        "pUp": 68,
-        "pGapUp": 71,
-        "pRel": 34,
-        "expGapPct": 0.36,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9022.T",
-        "name": "JR東海",
-        "close": 4462.0,
-        "pUp": 68,
-        "pGapUp": 72,
-        "pRel": 37,
-        "expGapPct": 0.26,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7269.T",
-        "name": "スズキ",
-        "close": 2209.5,
-        "pUp": 68,
-        "pGapUp": 74,
-        "pRel": 44,
-        "expGapPct": 0.7,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4578.T",
-        "name": "大塚ホールディングス",
-        "close": 12280.0,
-        "pUp": 68,
-        "pGapUp": 72,
-        "pRel": 36,
-        "expGapPct": 0.24,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4420.T",
-        "name": "イーソル",
-        "close": 810.0,
-        "pUp": 68,
-        "pGapUp": 72,
-        "pRel": 39,
-        "expGapPct": 0.45,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "1925.T",
-        "name": "大和ハウス工業",
-        "close": 2354.0,
-        "pUp": 68,
-        "pGapUp": 71,
-        "pRel": 37,
-        "expGapPct": 0.22,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4911.T",
-        "name": "資生堂",
-        "close": 4062.0,
-        "pUp": 67,
-        "pGapUp": 77,
-        "pRel": 37,
-        "expGapPct": 0.39,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8630.T",
-        "name": "SOMPOホールディングス",
-        "close": 7151.0,
-        "pUp": 67,
-        "pGapUp": 77,
-        "pRel": 40,
-        "expGapPct": 0.5,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9735.T",
-        "name": "セコム",
-        "close": 7637.0,
-        "pUp": 67,
-        "pGapUp": 75,
-        "pRel": 31,
-        "expGapPct": 0.12,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "5714.T",
-        "name": "DOWAホールディングス",
-        "close": 7911.0,
-        "pUp": 67,
-        "pGapUp": 88,
         "pRel": 48,
-        "expGapPct": 1.42,
-        "hitRate": 61.5,
+        "expGapPct": 0.58,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6273.T",
+        "name": "SMC",
+        "close": 63740.0,
+        "pUp": 76,
+        "pGapUp": 85,
+        "pRel": 58,
+        "expGapPct": 1.18,
+        "hitRate": 69.8,
         "gapHitRate": 85.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "5411.T",
-        "name": "JFEホールディングス",
-        "close": 1923.5,
-        "pUp": 67,
-        "pGapUp": 76,
-        "pRel": 42,
-        "expGapPct": 0.48,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "6501.T",
+        "name": "日立製作所",
+        "close": 5868.0,
+        "pUp": 75,
+        "pGapUp": 84,
+        "pRel": 56,
+        "expGapPct": 0.85,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "4051.T",
-        "name": "GMOフィナンシャルゲート",
-        "close": 5920.0,
-        "pUp": 67,
-        "pGapUp": 76,
-        "pRel": 41,
-        "expGapPct": 0.35,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "8411.T",
+        "name": "みずほFG",
+        "close": 7550.0,
+        "pUp": 75,
+        "pGapUp": 83,
+        "pRel": 58,
+        "expGapPct": 0.91,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "4425.T",
-        "name": "Kudan",
-        "close": 1122.0,
-        "pUp": 67,
+        "ticker": "2914.T",
+        "name": "JT",
+        "close": 6128.0,
+        "pUp": 75,
+        "pGapUp": 79,
+        "pRel": 51,
+        "expGapPct": 0.37,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8035.T",
+        "name": "東京エレクトロン",
+        "close": 8012.0,
+        "pUp": 74,
+        "pGapUp": 86,
+        "pRel": 55,
+        "expGapPct": 1.59,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8316.T",
+        "name": "三井住友FG",
+        "close": 2973.0,
+        "pUp": 74,
+        "pGapUp": 79,
+        "pRel": 54,
+        "expGapPct": 0.7,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8002.T",
+        "name": "丸紅",
+        "close": 4696.0,
+        "pUp": 74,
+        "pGapUp": 82,
+        "pRel": 55,
+        "expGapPct": 0.69,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "2802.T",
+        "name": "味の素",
+        "close": 4226.0,
+        "pUp": 74,
         "pGapUp": 80,
-        "pRel": 46,
-        "expGapPct": 1.15,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "pRel": 58,
+        "expGapPct": 0.75,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "9404.T",
-        "name": "日本テレビホールディングス",
-        "close": 2976.5,
-        "pUp": 67,
-        "pGapUp": 72,
-        "pRel": 36,
-        "expGapPct": 0.24,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "7203.T",
+        "name": "トヨタ自動車",
+        "close": 3541.0,
+        "pUp": 73,
+        "pGapUp": 74,
+        "pRel": 48,
+        "expGapPct": 0.39,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "7751.T",
         "name": "キヤノン",
-        "close": 5059.0,
-        "pUp": 66,
-        "pGapUp": 72,
-        "pRel": 34,
-        "expGapPct": 0.41,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6367.T",
-        "name": "ダイキン工業",
-        "close": 23435.0,
-        "pUp": 66,
-        "pGapUp": 73,
-        "pRel": 32,
-        "expGapPct": 0.57,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3659.T",
-        "name": "ネクソン",
-        "close": 3439.0,
-        "pUp": 66,
-        "pGapUp": 69,
+        "close": 5050.0,
+        "pUp": 73,
+        "pGapUp": 74,
         "pRel": 41,
-        "expGapPct": 0.47,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "expGapPct": 0.32,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6770.T",
+        "name": "アルプスアルパイン",
+        "close": 1990.0,
+        "pUp": 73,
+        "pGapUp": 80,
+        "pRel": 64,
+        "expGapPct": 0.7,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8630.T",
+        "name": "SOMPOホールディングス",
+        "close": 7217.0,
+        "pUp": 73,
+        "pGapUp": 79,
+        "pRel": 53,
+        "expGapPct": 0.37,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4901.T",
+        "name": "富士フイルムHD",
+        "close": 4272.0,
+        "pUp": 73,
+        "pGapUp": 74,
+        "pRel": 47,
+        "expGapPct": 0.4,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4755.T",
+        "name": "楽天グループ",
+        "close": 605.1,
+        "pUp": 73,
+        "pGapUp": 74,
+        "pRel": 49,
+        "expGapPct": 0.45,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5108.T",
+        "name": "ブリヂストン",
+        "close": 4426.0,
+        "pUp": 72,
+        "pGapUp": 70,
+        "pRel": 43,
+        "expGapPct": 0.37,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7267.T",
+        "name": "ホンダ",
+        "close": 1890.5,
+        "pUp": 72,
+        "pGapUp": 73,
+        "pRel": 48,
+        "expGapPct": 0.34,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6971.T",
+        "name": "京セラ",
+        "close": 2921.5,
+        "pUp": 72,
+        "pGapUp": 79,
+        "pRel": 55,
+        "expGapPct": 0.97,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8750.T",
+        "name": "第一生命HD",
+        "close": 1790.5,
+        "pUp": 72,
+        "pGapUp": 76,
+        "pRel": 50,
+        "expGapPct": 0.51,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4021.T",
+        "name": "日産化学",
+        "close": 6448.0,
+        "pUp": 72,
+        "pGapUp": 76,
+        "pRel": 53,
+        "expGapPct": 0.66,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8031.T",
+        "name": "三井物産",
+        "close": 4809.0,
+        "pUp": 72,
+        "pGapUp": 78,
+        "pRel": 56,
+        "expGapPct": 0.55,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5020.T",
+        "name": "ENEOS",
+        "close": 1224.0,
+        "pUp": 72,
+        "pGapUp": 77,
+        "pRel": 48,
+        "expGapPct": 0.51,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6526.T",
+        "name": "ソシオネクスト",
+        "close": 1848.5,
+        "pUp": 72,
+        "pGapUp": 86,
+        "pRel": 57,
+        "expGapPct": 1.27,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4578.T",
+        "name": "大塚ホールディングス",
+        "close": 12295.0,
+        "pUp": 72,
+        "pGapUp": 61,
+        "pRel": 39,
+        "expGapPct": 0.18,
+        "hitRate": 69.8,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6902.T",
+        "name": "デンソー",
+        "close": 2056.0,
+        "pUp": 71,
+        "pGapUp": 73,
+        "pRel": 47,
+        "expGapPct": 0.33,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6752.T",
+        "name": "パナソニックHD",
+        "close": 2931.0,
+        "pUp": 71,
+        "pGapUp": 85,
+        "pRel": 55,
+        "expGapPct": 1.32,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7735.T",
+        "name": "SCREENホールディングス",
+        "close": 7309.0,
+        "pUp": 71,
+        "pGapUp": 84,
+        "pRel": 55,
+        "expGapPct": 1.61,
+        "hitRate": 69.8,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8725.T",
+        "name": "MS&ADインシュアランス",
+        "close": 5277.0,
+        "pUp": 71,
+        "pGapUp": 77,
+        "pRel": 46,
+        "expGapPct": 0.34,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7182.T",
+        "name": "ゆうちょ銀行",
+        "close": 2841.0,
+        "pUp": 71,
+        "pGapUp": 77,
+        "pRel": 51,
+        "expGapPct": 0.78,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8801.T",
+        "name": "三井不動産",
+        "close": 1627.5,
+        "pUp": 71,
+        "pGapUp": 71,
+        "pRel": 43,
+        "expGapPct": 0.44,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "2503.T",
         "name": "キリンHD",
-        "close": 2978.0,
+        "close": 2966.5,
+        "pUp": 71,
+        "pGapUp": 64,
+        "pRel": 34,
+        "expGapPct": 0.02,
+        "hitRate": 69.8,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8697.T",
+        "name": "日本取引所グループ",
+        "close": 2204.0,
+        "pUp": 71,
+        "pGapUp": 78,
+        "pRel": 48,
+        "expGapPct": 0.61,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6305.T",
+        "name": "日立建機",
+        "close": 5268.0,
+        "pUp": 71,
+        "pGapUp": 79,
+        "pRel": 59,
+        "expGapPct": 0.78,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7269.T",
+        "name": "スズキ",
+        "close": 2193.0,
+        "pUp": 71,
+        "pGapUp": 69,
+        "pRel": 44,
+        "expGapPct": 0.53,
+        "hitRate": 69.8,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4507.T",
+        "name": "塩野義製薬",
+        "close": 3324.0,
+        "pUp": 71,
+        "pGapUp": 67,
+        "pRel": 39,
+        "expGapPct": 0.26,
+        "hitRate": 69.8,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6367.T",
+        "name": "ダイキン工業",
+        "close": 23490.0,
+        "pUp": 70,
+        "pGapUp": 66,
+        "pRel": 36,
+        "expGapPct": 0.44,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4502.T",
+        "name": "武田薬品工業",
+        "close": 7007.0,
+        "pUp": 70,
+        "pGapUp": 67,
+        "pRel": 42,
+        "expGapPct": 0.13,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8058.T",
+        "name": "三菱商事",
+        "close": 5119.0,
+        "pUp": 70,
+        "pGapUp": 76,
+        "pRel": 50,
+        "expGapPct": 0.45,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8001.T",
+        "name": "伊藤忠商事",
+        "close": 2350.0,
+        "pUp": 70,
+        "pGapUp": 72,
+        "pRel": 43,
+        "expGapPct": 0.47,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8015.T",
+        "name": "豊田通商",
+        "close": 6243.0,
+        "pUp": 70,
+        "pGapUp": 80,
+        "pRel": 54,
+        "expGapPct": 0.94,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8830.T",
+        "name": "住友不動産",
+        "close": 3690.0,
+        "pUp": 70,
+        "pGapUp": 74,
+        "pRel": 54,
+        "expGapPct": 0.61,
+        "hitRate": 69.8,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9201.T",
+        "name": "日本航空",
+        "close": 3702.0,
+        "pUp": 70,
+        "pGapUp": 65,
+        "pRel": 38,
+        "expGapPct": 0.39,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7270.T",
+        "name": "SUBARU",
+        "close": 2904.5,
+        "pUp": 70,
+        "pGapUp": 69,
+        "pRel": 43,
+        "expGapPct": 0.33,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6861.T",
+        "name": "キーエンス",
+        "close": 15555.0,
+        "pUp": 69,
+        "pGapUp": 75,
+        "pRel": 50,
+        "expGapPct": 0.83,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6326.T",
+        "name": "クボタ",
+        "close": 2565.5,
+        "pUp": 69,
+        "pGapUp": 77,
+        "pRel": 52,
+        "expGapPct": 0.75,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4568.T",
+        "name": "第一三共",
+        "close": 3039.0,
+        "pUp": 69,
+        "pGapUp": 67,
+        "pRel": 41,
+        "expGapPct": 0.17,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5019.T",
+        "name": "出光興産",
+        "close": 1160.0,
+        "pUp": 69,
+        "pGapUp": 74,
+        "pRel": 43,
+        "expGapPct": 0.31,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9983.T",
+        "name": "ファーストリテイリング",
+        "close": 75700.0,
+        "pUp": 69,
+        "pGapUp": 63,
+        "pRel": 40,
+        "expGapPct": 0.42,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5401.T",
+        "name": "日本製鉄",
+        "close": 715.1,
+        "pUp": 69,
+        "pGapUp": 71,
+        "pRel": 39,
+        "expGapPct": 0.27,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6178.T",
+        "name": "日本郵政",
+        "close": 2276.0,
+        "pUp": 69,
+        "pGapUp": 73,
+        "pRel": 45,
+        "expGapPct": 0.48,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9401.T",
+        "name": "TBSホールディングス",
+        "close": 6633.0,
+        "pUp": 69,
+        "pGapUp": 68,
+        "pRel": 44,
+        "expGapPct": 0.36,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6963.T",
+        "name": "ローム",
+        "close": 3163.0,
+        "pUp": 69,
+        "pGapUp": 83,
+        "pRel": 52,
+        "expGapPct": 1.4,
+        "hitRate": 61.4,
+        "gapHitRate": 85.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9735.T",
+        "name": "セコム",
+        "close": 7560.0,
+        "pUp": 68,
+        "pGapUp": 61,
+        "pRel": 34,
+        "expGapPct": 0.09,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7013.T",
+        "name": "IHI",
+        "close": 2730.5,
+        "pUp": 68,
+        "pGapUp": 74,
+        "pRel": 50,
+        "expGapPct": 0.8,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "1928.T",
+        "name": "積水ハウス",
+        "close": 3275.0,
+        "pUp": 68,
+        "pGapUp": 61,
+        "pRel": 39,
+        "expGapPct": 0.2,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4523.T",
+        "name": "エーザイ",
+        "close": 5238.0,
+        "pUp": 67,
+        "pGapUp": 65,
+        "pRel": 40,
+        "expGapPct": 0.19,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9501.T",
+        "name": "東京電力HD",
+        "close": 487.5,
+        "pUp": 67,
+        "pGapUp": 71,
+        "pRel": 46,
+        "expGapPct": 0.62,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5714.T",
+        "name": "DOWAホールディングス",
+        "close": 7868.0,
+        "pUp": 67,
+        "pGapUp": 74,
+        "pRel": 47,
+        "expGapPct": 1.1,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3692.T",
+        "name": "FFRIセキュリティ",
+        "close": 8620.0,
+        "pUp": 67,
+        "pGapUp": 74,
+        "pRel": 52,
+        "expGapPct": 0.8,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4493.T",
+        "name": "サイバーセキュリティクラウド",
+        "close": 2721.0,
+        "pUp": 67,
+        "pGapUp": 73,
+        "pRel": 52,
+        "expGapPct": 0.67,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4382.T",
+        "name": "HEROZ",
+        "close": 750.0,
+        "pUp": 67,
+        "pGapUp": 73,
+        "pRel": 45,
+        "expGapPct": 0.55,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4051.T",
+        "name": "GMOフィナンシャルゲート",
+        "close": 5930.0,
+        "pUp": 67,
+        "pGapUp": 70,
+        "pRel": 44,
+        "expGapPct": 0.25,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7261.T",
+        "name": "マツダ",
+        "close": 1073.5,
+        "pUp": 67,
+        "pGapUp": 73,
+        "pRel": 48,
+        "expGapPct": 0.55,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8113.T",
+        "name": "ユニ・チャーム",
+        "close": 1046.5,
+        "pUp": 67,
+        "pGapUp": 59,
+        "pRel": 35,
+        "expGapPct": -0.06,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3791.T",
+        "name": "IGポート",
+        "close": 1090.0,
+        "pUp": 67,
+        "pGapUp": 70,
+        "pRel": 47,
+        "expGapPct": 0.34,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5599.T",
+        "name": "S&J",
+        "close": 1852.0,
+        "pUp": 67,
+        "pGapUp": 74,
+        "pRel": 54,
+        "expGapPct": 0.71,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3659.T",
+        "name": "ネクソン",
+        "close": 3409.0,
+        "pUp": 66,
+        "pGapUp": 64,
+        "pRel": 42,
+        "expGapPct": 0.36,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7832.T",
+        "name": "バンダイナムコHD",
+        "close": 7088.0,
+        "pUp": 66,
+        "pGapUp": 66,
+        "pRel": 39,
+        "expGapPct": 0.07,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3003.T",
+        "name": "ヒューリック",
+        "close": 1974.0,
+        "pUp": 66,
+        "pGapUp": 65,
+        "pRel": 41,
+        "expGapPct": 0.26,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9101.T",
+        "name": "日本郵船",
+        "close": 7149.0,
+        "pUp": 66,
+        "pGapUp": 70,
+        "pRel": 43,
+        "expGapPct": 0.22,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7201.T",
+        "name": "日産自動車",
+        "close": 263.1,
+        "pUp": 66,
+        "pGapUp": 70,
+        "pRel": 47,
+        "expGapPct": 0.55,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9202.T",
+        "name": "ANAホールディングス",
+        "close": 3546.0,
+        "pUp": 66,
+        "pGapUp": 63,
+        "pRel": 42,
+        "expGapPct": 0.27,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5411.T",
+        "name": "JFEホールディングス",
+        "close": 1933.0,
         "pUp": 66,
         "pGapUp": 73,
-        "pRel": 30,
-        "expGapPct": 0.02,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "pRel": 39,
+        "expGapPct": 0.36,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
@@ -1840,154 +1748,219 @@ const DATA = {
         "name": "イード",
         "close": 776.0,
         "pUp": 66,
-        "pGapUp": 71,
-        "pRel": 30,
-        "expGapPct": 0.1,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "pGapUp": 60,
+        "pRel": 34,
+        "expGapPct": 0.07,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "6027.T",
-        "name": "弁護士ドットコム",
-        "close": 4120.0,
+        "ticker": "4425.T",
+        "name": "Kudan",
+        "close": 1129.0,
         "pUp": 66,
-        "pGapUp": 70,
-        "pRel": 40,
-        "expGapPct": 0.41,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "pGapUp": 72,
+        "pRel": 47,
+        "expGapPct": 0.88,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "7011.T",
         "name": "三菱重工業",
-        "close": 3383.0,
+        "close": 3434.0,
         "pUp": 66,
-        "pGapUp": 80,
-        "pRel": 48,
-        "expGapPct": 1.06,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "pGapUp": 73,
+        "pRel": 51,
+        "expGapPct": 0.8,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "7013.T",
-        "name": "IHI",
-        "close": 2703.0,
+        "ticker": "2801.T",
+        "name": "キッコーマン",
+        "close": 1783.0,
         "pUp": 66,
-        "pGapUp": 81,
-        "pRel": 46,
-        "expGapPct": 1.06,
-        "hitRate": 61.5,
-        "gapHitRate": 85.2,
+        "pGapUp": 56,
+        "pRel": 34,
+        "expGapPct": -0.03,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "7261.T",
-        "name": "マツダ",
-        "close": 1082.5,
-        "pUp": 66,
-        "pGapUp": 76,
-        "pRel": 45,
-        "expGapPct": 0.72,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "4911.T",
+        "name": "資生堂",
+        "close": 4018.0,
+        "pUp": 65,
+        "pGapUp": 53,
+        "pRel": 36,
+        "expGapPct": 0.3,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "4507.T",
-        "name": "塩野義製薬",
-        "close": 3321.0,
-        "pUp": 66,
-        "pGapUp": 72,
-        "pRel": 32,
-        "expGapPct": 0.34,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "4751.T",
+        "name": "サイバーエージェント",
+        "close": 1245.0,
+        "pUp": 65,
+        "pGapUp": 61,
+        "pRel": 39,
+        "expGapPct": 0.27,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "2897.T",
-        "name": "日清食品HD",
-        "close": 2837.5,
-        "pUp": 66,
-        "pGapUp": 71,
-        "pRel": 26,
-        "expGapPct": 0.02,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "6753.T",
+        "name": "シャープ",
+        "close": 468.0,
+        "pUp": 65,
+        "pGapUp": 67,
+        "pRel": 44,
+        "expGapPct": 0.38,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "3092.T",
-        "name": "ZOZO",
-        "close": 1129.0,
-        "pUp": 66,
-        "pGapUp": 69,
-        "pRel": 32,
-        "expGapPct": -0.05,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "ticker": "7779.T",
+        "name": "サイバーダイン",
+        "close": 168.0,
+        "pUp": 65,
+        "pGapUp": 74,
+        "pRel": 47,
+        "expGapPct": 0.78,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "9843.T",
-        "name": "ニトリホールディングス",
-        "close": 3304.0,
-        "pUp": 66,
+        "ticker": "7012.T",
+        "name": "川崎重工業",
+        "close": 1973.5,
+        "pUp": 65,
+        "pGapUp": 78,
+        "pRel": 50,
+        "expGapPct": 0.88,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4420.T",
+        "name": "イーソル",
+        "close": 813.0,
+        "pUp": 65,
         "pGapUp": 65,
-        "pRel": 27,
-        "expGapPct": -0.05,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "pRel": 43,
+        "expGapPct": 0.34,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "2432.T",
         "name": "ディー・エヌ・エー",
-        "close": 2602.0,
-        "pUp": 66,
-        "pGapUp": 72,
-        "pRel": 37,
-        "expGapPct": 0.26,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6902.T",
-        "name": "デンソー",
-        "close": 2083.0,
+        "close": 2572.5,
         "pUp": 65,
-        "pGapUp": 72,
-        "pRel": 34,
-        "expGapPct": 0.43,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9107.T",
-        "name": "川崎汽船",
-        "close": 3240.0,
-        "pUp": 65,
-        "pGapUp": 70,
+        "pGapUp": 54,
         "pRel": 36,
-        "expGapPct": 0.25,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "expGapPct": 0.2,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9404.T",
+        "name": "日本テレビホールディングス",
+        "close": 2958.0,
+        "pUp": 65,
+        "pGapUp": 65,
+        "pRel": 39,
+        "expGapPct": 0.17,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8766.T",
+        "name": "東京海上HD",
+        "close": 585.5,
+        "pUp": 64,
+        "pGapUp": 64,
+        "pRel": 39,
+        "expGapPct": 0.4,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9434.T",
+        "name": "ソフトバンク",
+        "close": 252.9,
+        "pUp": 64,
+        "pGapUp": 60,
+        "pRel": 38,
+        "expGapPct": 0.01,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4307.T",
+        "name": "野村総合研究所",
+        "close": 7452.0,
+        "pUp": 64,
+        "pGapUp": 61,
+        "pRel": 38,
+        "expGapPct": 0.01,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4519.T",
+        "name": "中外製薬",
+        "close": 7295.0,
+        "pUp": 64,
+        "pGapUp": 53,
+        "pRel": 31,
+        "expGapPct": 0.31,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "7974.T",
+        "name": "任天堂",
+        "close": 9397.0,
+        "pUp": 64,
+        "pGapUp": 63,
+        "pRel": 38,
+        "expGapPct": 0.17,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
@@ -1995,402 +1968,38 @@ const DATA = {
         "ticker": "2269.T",
         "name": "明治HD",
         "close": 4785.0,
-        "pUp": 65,
-        "pGapUp": 69,
-        "pRel": 27,
-        "expGapPct": -0.03,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "pUp": 64,
+        "pGapUp": 62,
+        "pRel": 36,
+        "expGapPct": -0.02,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "3382.T",
-        "name": "セブン＆アイHD",
-        "close": 2265.0,
-        "pUp": 65,
+        "ticker": "4565.T",
+        "name": "ネクセラファーマ",
+        "close": 2123.0,
+        "pUp": 64,
         "pGapUp": 70,
-        "pRel": 25,
-        "expGapPct": 0.02,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8267.T",
-        "name": "イオン",
-        "close": 1154.5,
-        "pUp": 65,
-        "pGapUp": 69,
-        "pRel": 29,
-        "expGapPct": 0.04,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3692.T",
-        "name": "FFRIセキュリティ",
-        "close": 8610.0,
-        "pUp": 65,
-        "pGapUp": 79,
         "pRel": 47,
-        "expGapPct": 1.03,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "expGapPct": 0.59,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "3923.T",
-        "name": "ラクス",
-        "close": 910.1,
-        "pUp": 65,
-        "pGapUp": 74,
-        "pRel": 40,
-        "expGapPct": 0.3,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7012.T",
-        "name": "川崎重工業",
-        "close": 1934.0,
-        "pUp": 65,
-        "pGapUp": 80,
-        "pRel": 50,
-        "expGapPct": 1.16,
-        "hitRate": 61.5,
-        "gapHitRate": 85.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9020.T",
-        "name": "JR東日本",
-        "close": 4067.0,
-        "pUp": 65,
-        "pGapUp": 70,
-        "pRel": 26,
-        "expGapPct": -0.06,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "2801.T",
-        "name": "キッコーマン",
-        "close": 1794.0,
-        "pUp": 65,
-        "pGapUp": 66,
-        "pRel": 25,
-        "expGapPct": -0.04,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4689.T",
-        "name": "LINEヤフー",
-        "close": 533.7,
-        "pUp": 65,
-        "pGapUp": 71,
-        "pRel": 28,
-        "expGapPct": 0.07,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4324.T",
-        "name": "電通グループ",
-        "close": 3496.0,
-        "pUp": 65,
-        "pGapUp": 72,
-        "pRel": 35,
-        "expGapPct": 0.25,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "2413.T",
-        "name": "エムスリー",
-        "close": 1647.5,
-        "pUp": 65,
-        "pGapUp": 69,
-        "pRel": 35,
-        "expGapPct": -0.01,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9412.T",
-        "name": "スカパーJSAT",
-        "close": 2022.0,
-        "pUp": 65,
-        "pGapUp": 80,
-        "pRel": 48,
-        "expGapPct": 1.14,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4816.T",
-        "name": "東映アニメーション",
-        "close": 3435.0,
-        "pUp": 65,
-        "pGapUp": 64,
-        "pRel": 25,
-        "expGapPct": -0.04,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6460.T",
-        "name": "セガサミーホールディングス",
-        "close": 3182.0,
-        "pUp": 65,
-        "pGapUp": 71,
-        "pRel": 32,
-        "expGapPct": 0.08,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9433.T",
-        "name": "KDDI",
-        "close": 2895.0,
+        "ticker": "2670.T",
+        "name": "ABCマート",
+        "close": 3149.0,
         "pUp": 64,
-        "pGapUp": 65,
-        "pRel": 23,
-        "expGapPct": -0.04,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9434.T",
-        "name": "ソフトバンク",
-        "close": 252.0,
-        "pUp": 64,
-        "pGapUp": 68,
-        "pRel": 26,
-        "expGapPct": 0.02,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4307.T",
-        "name": "野村総合研究所",
-        "close": 7633.0,
-        "pUp": 36,
-        "pGapUp": 34,
-        "pRel": 19,
-        "expGapPct": 0.01,
-        "hitRate": 60.3,
-        "gapHitRate": 58.3,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9101.T",
-        "name": "日本郵船",
-        "close": 7000.0,
-        "pUp": 64,
-        "pGapUp": 70,
+        "pGapUp": 54,
         "pRel": 34,
-        "expGapPct": 0.29,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9983.T",
-        "name": "ファーストリテイリング",
-        "close": 76420.0,
-        "pUp": 64,
-        "pGapUp": 71,
-        "pRel": 38,
-        "expGapPct": 0.55,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "2914.T",
-        "name": "JT",
-        "close": 6143.0,
-        "pUp": 64,
-        "pGapUp": 74,
-        "pRel": 37,
-        "expGapPct": 0.48,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4443.T",
-        "name": "Sansan",
-        "close": 1919.0,
-        "pUp": 64,
-        "pGapUp": 72,
-        "pRel": 40,
-        "expGapPct": 0.21,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3696.T",
-        "name": "セレス",
-        "close": 1905.0,
-        "pUp": 64,
-        "pGapUp": 76,
-        "pRel": 35,
-        "expGapPct": 0.38,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "2181.T",
-        "name": "パーソルホールディングス",
-        "close": 276.2,
-        "pUp": 64,
-        "pGapUp": 70,
-        "pRel": 27,
-        "expGapPct": 0.05,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "6594.T",
-        "name": "ニデック",
-        "close": 2128.0,
-        "pUp": 64,
-        "pGapUp": 77,
-        "pRel": 46,
-        "expGapPct": 0.94,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8252.T",
-        "name": "丸井グループ",
-        "close": 2941.0,
-        "pUp": 64,
-        "pGapUp": 69,
-        "pRel": 25,
-        "expGapPct": 0.05,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9602.T",
-        "name": "東宝",
-        "close": 1868.0,
-        "pUp": 64,
-        "pGapUp": 65,
-        "pRel": 25,
-        "expGapPct": -0.2,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3765.T",
-        "name": "ガンホー・オンライン・エンターテイメント",
-        "close": 2823.0,
-        "pUp": 64,
-        "pGapUp": 69,
-        "pRel": 33,
-        "expGapPct": 0.14,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3038.T",
-        "name": "神戸物産",
-        "close": 2736.0,
-        "pUp": 63,
-        "pGapUp": 60,
-        "pRel": 27,
-        "expGapPct": -0.22,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "9202.T",
-        "name": "ANAホールディングス",
-        "close": 3565.0,
-        "pUp": 63,
-        "pGapUp": 68,
-        "pRel": 36,
-        "expGapPct": 0.36,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "7270.T",
-        "name": "SUBARU",
-        "close": 2925.5,
-        "pUp": 63,
-        "pGapUp": 75,
-        "pRel": 39,
-        "expGapPct": 0.45,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4480.T",
-        "name": "メドレー",
-        "close": 2197.0,
-        "pUp": 63,
-        "pGapUp": 70,
-        "pRel": 36,
-        "expGapPct": 0.36,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "expGapPct": -0.07,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
         "earnings": false,
         "split": false
       },
@@ -2398,372 +2007,749 @@ const DATA = {
         "ticker": "9432.T",
         "name": "NTT",
         "close": 182.5,
-        "pUp": 62,
-        "pGapUp": 67,
-        "pRel": 24,
+        "pUp": 63,
+        "pGapUp": 59,
+        "pRel": 31,
         "expGapPct": 0.01,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "8955.T",
-        "name": "日本プライムリアルティ投資法人",
-        "close": 96700.0,
-        "pUp": 62,
-        "pGapUp": 68,
-        "pRel": 28,
-        "expGapPct": 0.14,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4661.T",
-        "name": "オリエンタルランド",
-        "close": 3505.0,
-        "pUp": 62,
-        "pGapUp": 61,
-        "pRel": 23,
-        "expGapPct": -0.04,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "5401.T",
-        "name": "日本製鉄",
-        "close": 712.1,
-        "pUp": 62,
-        "pGapUp": 71,
-        "pRel": 30,
-        "expGapPct": 0.35,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4493.T",
-        "name": "サイバーセキュリティクラウド",
-        "close": 2848.0,
-        "pUp": 62,
-        "pGapUp": 76,
-        "pRel": 44,
-        "expGapPct": 0.85,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "4478.T",
-        "name": "freee",
-        "close": 2981.0,
-        "pUp": 62,
-        "pGapUp": 73,
-        "pRel": 38,
-        "expGapPct": 0.16,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "3994.T",
-        "name": "マネーフォワード",
-        "close": 6099.0,
-        "pUp": 62,
-        "pGapUp": 71,
-        "pRel": 44,
-        "expGapPct": 0.32,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
-        "earnings": false,
-        "ev": {
-          "c": [
-            "特別利益"
-          ],
-          "t": [
-            {
-              "t": "連結子会社の異動(株式譲渡、第三者割当増資)および特別利益の計上見込みに関するお知らせ",
-              "at": "12/25 15:30",
-              "u": "https://www.release.tdnet.info/inbs/140120261225503693.pdf"
-            }
-          ],
-          "p0": 63
-        },
-        "split": false
-      },
-      {
-        "ticker": "4543.T",
-        "name": "テルモ",
-        "close": 2777.5,
-        "pUp": 61,
-        "pGapUp": 64,
-        "pRel": 30,
-        "expGapPct": 0.15,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
-        "earnings": false,
-        "split": false
-      },
-      {
-        "ticker": "8725.T",
-        "name": "MS&ADインシュアランス",
-        "close": 5250.0,
-        "pUp": 61,
-        "pGapUp": 70,
+        "ticker": "9433.T",
+        "name": "KDDI",
+        "close": 2906.0,
+        "pUp": 63,
+        "pGapUp": 59,
         "pRel": 34,
-        "expGapPct": 0.45,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "expGapPct": -0.03,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "6098.T",
-        "name": "リクルートHD",
-        "close": 16365.0,
-        "pUp": 61,
-        "pGapUp": 71,
-        "pRel": 38,
-        "expGapPct": 0.49,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "4506.T",
+        "name": "住友ファーマ",
+        "close": 1863.5,
+        "pUp": 63,
+        "pGapUp": 69,
+        "pRel": 43,
+        "expGapPct": 0.46,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "4382.T",
-        "name": "HEROZ",
-        "close": 745.0,
-        "pUp": 61,
-        "pGapUp": 71,
-        "pRel": 38,
-        "expGapPct": 0.73,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "9502.T",
+        "name": "中部電力",
+        "close": 2687.5,
+        "pUp": 63,
+        "pGapUp": 70,
+        "pRel": 41,
+        "expGapPct": 0.46,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "6532.T",
-        "name": "ベイカレント・コンサルティング",
-        "close": 15650.0,
-        "pUp": 61,
-        "pGapUp": 73,
-        "pRel": 35,
-        "expGapPct": 0.11,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "ticker": "9531.T",
+        "name": "東京ガス",
+        "close": 7154.0,
+        "pUp": 63,
+        "pGapUp": 67,
+        "pRel": 37,
+        "expGapPct": 0.29,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "2670.T",
-        "name": "ABCマート",
-        "close": 3206.0,
-        "pUp": 61,
-        "pGapUp": 63,
-        "pRel": 24,
-        "expGapPct": -0.09,
-        "hitRate": 61.5,
-        "gapHitRate": 62.2,
+        "ticker": "9107.T",
+        "name": "川崎汽船",
+        "close": 3285.0,
+        "pUp": 63,
+        "pGapUp": 66,
+        "pRel": 41,
+        "expGapPct": 0.19,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "2502.T",
+        "name": "アサヒグループHD",
+        "close": 1783.0,
+        "pUp": 63,
+        "pGapUp": 57,
+        "pRel": 33,
+        "expGapPct": -0.02,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "4180.T",
         "name": "Appier Group",
-        "close": 1453.0,
-        "pUp": 60,
-        "pGapUp": 75,
-        "pRel": 41,
+        "close": 1408.0,
+        "pUp": 63,
+        "pGapUp": 71,
+        "pRel": 45,
+        "expGapPct": 0.55,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6594.T",
+        "name": "ニデック",
+        "close": 2121.0,
+        "pUp": 63,
+        "pGapUp": 71,
+        "pRel": 52,
         "expGapPct": 0.73,
-        "hitRate": 61.5,
-        "gapHitRate": 71.5,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8593.T",
+        "name": "三菱HCキャピタル",
+        "close": 1308.5,
+        "pUp": 63,
+        "pGapUp": 67,
+        "pRel": 42,
+        "expGapPct": 0.27,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4324.T",
+        "name": "電通グループ",
+        "close": 3471.0,
+        "pUp": 63,
+        "pGapUp": 54,
+        "pRel": 36,
+        "expGapPct": 0.19,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9412.T",
+        "name": "スカパーJSAT",
+        "close": 2065.0,
+        "pUp": 63,
+        "pGapUp": 72,
+        "pRel": 43,
+        "expGapPct": 0.85,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "1925.T",
+        "name": "大和ハウス工業",
+        "close": 2366.0,
+        "pUp": 63,
+        "pGapUp": 63,
+        "pRel": 37,
+        "expGapPct": 0.17,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9503.T",
+        "name": "関西電力",
+        "close": 2820.0,
+        "pUp": 62,
+        "pGapUp": 67,
+        "pRel": 39,
+        "expGapPct": 0.41,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3382.T",
+        "name": "セブン＆アイHD",
+        "close": 2272.0,
+        "pUp": 62,
+        "pGapUp": 58,
+        "pRel": 31,
+        "expGapPct": 0.0,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "2181.T",
+        "name": "パーソルホールディングス",
+        "close": 274.9,
+        "pUp": 62,
+        "pGapUp": 53,
+        "pRel": 30,
+        "expGapPct": 0.03,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "9022.T",
+        "name": "JR東海",
+        "close": 4470.0,
+        "pUp": 62,
+        "pGapUp": 60,
+        "pRel": 35,
+        "expGapPct": 0.2,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "2897.T",
+        "name": "日清食品HD",
+        "close": 2841.0,
+        "pUp": 62,
+        "pGapUp": 59,
+        "pRel": 34,
+        "expGapPct": 0.01,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6460.T",
+        "name": "セガサミーホールディングス",
+        "close": 3125.0,
+        "pUp": 62,
+        "pGapUp": 59,
+        "pRel": 39,
+        "expGapPct": 0.06,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4543.T",
+        "name": "テルモ",
+        "close": 2777.0,
+        "pUp": 61,
+        "pGapUp": 55,
+        "pRel": 31,
+        "expGapPct": 0.11,
+        "hitRate": 61.4,
+        "gapHitRate": 52.2,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "4452.T",
         "name": "花王",
-        "close": 4099.0,
-        "pUp": 59,
-        "pGapUp": 62,
-        "pRel": 22,
-        "expGapPct": -0.02,
-        "hitRate": 54.2,
-        "gapHitRate": 62.2,
+        "close": 4095.0,
+        "pUp": 39,
+        "pGapUp": 31,
+        "pRel": 25,
+        "expGapPct": -0.01,
+        "hitRate": 60.4,
+        "gapHitRate": 59.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8955.T",
+        "name": "日本プライムリアルティ投資法人",
+        "close": 97200.0,
+        "pUp": 61,
+        "pGapUp": 59,
+        "pRel": 36,
+        "expGapPct": 0.11,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "5253.T",
+        "name": "カバー",
+        "close": 1262.0,
+        "pUp": 61,
+        "pGapUp": 65,
+        "pRel": 42,
+        "expGapPct": 0.3,
+        "hitRate": 61.4,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4480.T",
+        "name": "メドレー",
+        "close": 2172.0,
+        "pUp": 61,
+        "pGapUp": 57,
+        "pRel": 40,
+        "expGapPct": 0.27,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6521.T",
+        "name": "オキサイド",
+        "close": 3790.0,
+        "pUp": 61,
+        "pGapUp": 78,
+        "pRel": 48,
+        "expGapPct": 1.46,
+        "hitRate": 61.4,
+        "gapHitRate": 71.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3765.T",
+        "name": "ガンホー・オンライン・エンターテイメント",
+        "close": 2786.0,
+        "pUp": 61,
+        "pGapUp": 58,
+        "pRel": 37,
+        "expGapPct": 0.1,
+        "hitRate": 61.4,
+        "gapHitRate": 56.3,
         "earnings": false,
         "split": false
       },
       {
         "ticker": "4704.T",
         "name": "トレンドマイクロ",
-        "close": 8309.0,
+        "close": 8230.0,
+        "pUp": 60,
+        "pGapUp": 48,
+        "pRel": 37,
+        "expGapPct": 0.2,
+        "hitRate": 54.2,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "6027.T",
+        "name": "弁護士ドットコム",
+        "close": 4100.0,
+        "pUp": 60,
+        "pGapUp": 51,
+        "pRel": 38,
+        "expGapPct": 0.31,
+        "hitRate": 54.2,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3092.T",
+        "name": "ZOZO",
+        "close": 1117.0,
+        "pUp": 60,
+        "pGapUp": 49,
+        "pRel": 32,
+        "expGapPct": -0.03,
+        "hitRate": 54.2,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "9166.T",
+        "name": "GENDA",
+        "close": 453.0,
+        "pUp": 60,
+        "pGapUp": 64,
+        "pRel": 41,
+        "expGapPct": 0.5,
+        "hitRate": 54.2,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8604.T",
+        "name": "野村HD",
+        "close": 1425.0,
         "pUp": 59,
-        "pGapUp": 70,
-        "pRel": 36,
-        "expGapPct": 0.26,
+        "pGapUp": 72,
+        "pRel": 40,
+        "expGapPct": 0.73,
         "hitRate": 54.2,
-        "gapHitRate": 71.5,
+        "gapHitRate": 71.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "5599.T",
-        "name": "S&J",
-        "close": 1947.0,
-        "pUp": 57,
-        "pGapUp": 73,
-        "pRel": 42,
-        "expGapPct": 0.9,
+        "ticker": "4661.T",
+        "name": "オリエンタルランド",
+        "close": 3503.0,
+        "pUp": 59,
+        "pGapUp": 50,
+        "pRel": 30,
+        "expGapPct": -0.04,
         "hitRate": 54.2,
-        "gapHitRate": 71.5,
+        "gapHitRate": 52.2,
         "earnings": false,
         "split": false
       },
       {
-        "ticker": "8766.T",
-        "name": "東京海上HD",
-        "close": 582.9,
-        "pUp": 46,
-        "pGapUp": 54,
-        "pRel": 27,
-        "expGapPct": 0.53,
-        "hitRate": 50.9,
-        "gapHitRate": 51.5,
-        "earnings": false,
-        "split": true
-      },
-      {
-        "ticker": "7974.T",
-        "name": "任天堂",
-        "close": 9452.0,
-        "pUp": 46,
+        "ticker": "9602.T",
+        "name": "東宝",
+        "close": 1873.0,
+        "pUp": 59,
         "pGapUp": 53,
-        "pRel": 31,
-        "expGapPct": 0.22,
-        "hitRate": 50.9,
-        "gapHitRate": 51.5,
+        "pRel": 30,
+        "expGapPct": -0.16,
+        "hitRate": 54.2,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6740.T",
+        "name": "ジャパンディスプレイ",
+        "close": 30.0,
+        "pUp": 59,
+        "pGapUp": 63,
+        "pRel": 43,
+        "expGapPct": 0.46,
+        "hitRate": 54.2,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "4385.T",
+        "name": "メルカリ",
+        "close": 3759.0,
+        "pUp": 58,
+        "pGapUp": 52,
+        "pRel": 41,
+        "expGapPct": 0.34,
+        "hitRate": 54.2,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8252.T",
+        "name": "丸井グループ",
+        "close": 2945.0,
+        "pUp": 58,
+        "pGapUp": 59,
+        "pRel": 32,
+        "expGapPct": 0.03,
+        "hitRate": 54.2,
+        "gapHitRate": 56.3,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3696.T",
+        "name": "セレス",
+        "close": 1896.0,
+        "pUp": 57,
+        "pGapUp": 64,
+        "pRel": 38,
+        "expGapPct": 0.3,
+        "hitRate": 54.2,
+        "gapHitRate": 63.0,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "8267.T",
+        "name": "イオン",
+        "close": 1160.0,
+        "pUp": 56,
+        "pGapUp": 51,
+        "pRel": 32,
+        "expGapPct": 0.02,
+        "hitRate": 54.2,
+        "gapHitRate": 52.2,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "6098.T",
+        "name": "リクルートHD",
+        "close": 16185.0,
+        "pUp": 55,
+        "pGapUp": 50,
+        "pRel": 34,
+        "expGapPct": 0.38,
+        "hitRate": 54.2,
+        "gapHitRate": 47.8,
         "earnings": false,
         "split": true
       },
       {
-        "ticker": "4901.T",
-        "name": "富士フイルムHD",
-        "close": 4280.0,
-        "pUp": 51,
-        "pGapUp": 70,
-        "pRel": 33,
-        "expGapPct": 0.55,
-        "hitRate": 49.1,
-        "gapHitRate": 71.5,
+        "ticker": "3923.T",
+        "name": "ラクス",
+        "close": 895.5,
+        "pUp": 55,
+        "pGapUp": 48,
+        "pRel": 38,
+        "expGapPct": 0.23,
+        "hitRate": 54.2,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "4689.T",
+        "name": "LINEヤフー",
+        "close": 524.4,
+        "pUp": 55,
+        "pGapUp": 48,
+        "pRel": 32,
+        "expGapPct": 0.05,
+        "hitRate": 49.3,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "4478.T",
+        "name": "freee",
+        "close": 2956.0,
+        "pUp": 54,
+        "pGapUp": 48,
+        "pRel": 39,
+        "expGapPct": 0.13,
+        "hitRate": 49.3,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "4443.T",
+        "name": "Sansan",
+        "close": 1899.0,
+        "pUp": 54,
+        "pGapUp": 47,
+        "pRel": 37,
+        "expGapPct": 0.16,
+        "hitRate": 49.3,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "6532.T",
+        "name": "ベイカレント・コンサルティング",
+        "close": 15355.0,
+        "pUp": 54,
+        "pGapUp": 44,
+        "pRel": 38,
+        "expGapPct": 0.07,
+        "hitRate": 49.3,
+        "gapHitRate": 53.9,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "2413.T",
+        "name": "エムスリー",
+        "close": 1632.5,
+        "pUp": 54,
+        "pGapUp": 44,
+        "pRel": 32,
+        "expGapPct": 0.01,
+        "hitRate": 49.3,
+        "gapHitRate": 53.9,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "4816.T",
+        "name": "東映アニメーション",
+        "close": 3405.0,
+        "pUp": 54,
+        "pGapUp": 48,
+        "pRel": 29,
+        "expGapPct": -0.03,
+        "hitRate": 49.3,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "9843.T",
+        "name": "ニトリホールディングス",
+        "close": 3227.0,
+        "pUp": 53,
+        "pGapUp": 43,
+        "pRel": 32,
+        "expGapPct": -0.04,
+        "hitRate": 49.3,
+        "gapHitRate": 53.9,
+        "earnings": false,
+        "split": true
+      },
+      {
+        "ticker": "3038.T",
+        "name": "神戸物産",
+        "close": 2752.5,
+        "pUp": 48,
+        "pGapUp": 38,
+        "pRel": 28,
+        "expGapPct": -0.18,
+        "hitRate": 50.7,
+        "gapHitRate": 59.2,
         "earnings": false,
         "split": false
+      },
+      {
+        "ticker": "9020.T",
+        "name": "JR東日本",
+        "close": 4081.0,
+        "pUp": 48,
+        "pGapUp": 46,
+        "pRel": 28,
+        "expGapPct": -0.05,
+        "hitRate": 50.7,
+        "gapHitRate": 47.8,
+        "earnings": false,
+        "split": false
+      },
+      {
+        "ticker": "3994.T",
+        "name": "マネーフォワード",
+        "close": 5837.0,
+        "pUp": 51,
+        "pGapUp": 43,
+        "pRel": 40,
+        "expGapPct": 0.24,
+        "hitRate": 49.3,
+        "gapHitRate": 53.9,
+        "earnings": false,
+        "split": true
       }
     ],
     "world": {
       "moves": {
         "nkd": [
-          1.31,
-          0.9
+          1.01,
+          0.7
         ],
         "spx": [
-          0.0,
-          0.0
-        ],
-        "sox": [
-          0.0,
-          0.0
-        ],
-        "fx": [
-          0.0,
-          0.0
-        ],
-        "ewj_imp": [
-          0.22,
+          -0.16,
           0.2
         ],
-        "ixic": [
-          0.0,
+        "sox": [
+          0.84,
+          0.3
+        ],
+        "fx": [
+          0.53,
+          1.1
+        ],
+        "ewj_imp": [
+          0.04,
           0.0
+        ],
+        "ixic": [
+          -0.38,
+          0.3
         ],
         "rut": [
-          0.0,
-          0.0
+          -0.34,
+          0.3
         ],
         "vix": [
-          0.0,
-          0.0
+          4.18,
+          0.5
         ],
         "tnx": [
-          0.0,
-          0.0
+          0.01,
+          0.2
         ],
         "oil": [
-          0.0,
-          0.0
+          -1.2,
+          0.3
         ],
         "gold": [
-          0.0,
-          0.0
+          -1.26,
+          0.7
         ],
         "copper": [
-          0.0,
+          -0.04,
           0.0
         ],
         "ewj": [
-          0.0,
-          0.0
+          -0.41,
+          0.3
         ],
         "xlf": [
-          0.0,
-          0.0
+          -0.18,
+          0.2
         ],
         "xle": [
-          0.0,
-          0.0
+          0.35,
+          0.2
         ],
         "xli": [
           0.0,
           0.0
         ],
         "xlv": [
-          0.0,
-          0.0
+          -0.07,
+          0.1
         ],
         "xlk": [
-          0.0,
-          0.0
+          -0.13,
+          0.1
         ],
         "xly": [
-          0.0,
-          0.0
+          -0.42,
+          0.3
         ],
         "xlp": [
-          0.0,
-          0.0
+          0.31,
+          0.3
         ],
         "xlb": [
-          0.0,
-          0.0
+          0.28,
+          0.2
         ],
         "xlu": [
-          0.0,
-          0.0
+          -0.14,
+          0.1
         ],
         "xlc": [
-          0.0,
-          0.0
+          -0.87,
+          0.8
         ],
         "xlre": [
-          0.0,
+          0.02,
           0.0
         ]
       },
@@ -2771,23 +2757,23 @@ const DATA = {
         "spx": [
           [
             "9984.T",
-            53
-          ],
-          [
-            "6503.T",
-            46
+            54
           ],
           [
             "6762.T",
-            45
+            46
           ],
           [
-            "2269.T",
-            -61
+            "6273.T",
+            46
           ],
           [
             "9432.T",
             -61
+          ],
+          [
+            "2269.T",
+            -60
           ],
           [
             "9434.T",
@@ -2800,16 +2786,16 @@ const DATA = {
             67
           ],
           [
+            "8035.T",
+            66
+          ],
+          [
             "5802.T",
             66
           ],
           [
-            "6723.T",
-            66
-          ],
-          [
             "2269.T",
-            -60
+            -61
           ],
           [
             "2897.T",
@@ -2827,7 +2813,7 @@ const DATA = {
           ],
           [
             "7267.T",
-            20
+            21
           ],
           [
             "9843.T",
@@ -2845,11 +2831,11 @@ const DATA = {
           ],
           [
             "6146.T",
-            52
+            53
           ],
           [
-            "6273.T",
-            50
+            "6762.T",
+            51
           ],
           [
             "2269.T",
@@ -2867,7 +2853,7 @@ const DATA = {
         "rut": [
           [
             "9984.T",
-            51
+            52
           ],
           [
             "5802.T",
@@ -2879,7 +2865,7 @@ const DATA = {
           ],
           [
             "9432.T",
-            -63
+            -62
           ],
           [
             "9434.T",
@@ -2897,7 +2883,7 @@ const DATA = {
           ],
           [
             "8955.T",
-            58
+            57
           ],
           [
             "9432.T",
@@ -2909,7 +2895,7 @@ const DATA = {
           ],
           [
             "6762.T",
-            -41
+            -42
           ],
           [
             "6273.T",
@@ -2926,8 +2912,12 @@ const DATA = {
             22
           ],
           [
+            "8316.T",
+            20
+          ],
+          [
             "8802.T",
-            -32
+            -31
           ],
           [
             "8801.T",
@@ -2935,7 +2925,7 @@ const DATA = {
           ],
           [
             "7269.T",
-            -27
+            -28
           ]
         ],
         "oil": [
@@ -2982,12 +2972,12 @@ const DATA = {
             -27
           ],
           [
-            "4051.T",
+            "8766.T",
             -26
           ],
           [
-            "8766.T",
-            -26
+            "9404.T",
+            -25
           ]
         ],
         "copper": [
@@ -3001,28 +2991,28 @@ const DATA = {
           ],
           [
             "6273.T",
-            34
+            35
           ],
           [
             "2502.T",
             -40
           ],
           [
-            "2269.T",
+            "3382.T",
             -33
           ],
           [
-            "3382.T",
+            "2269.T",
             -33
           ]
         ],
         "ewj": [
           [
-            "6503.T",
+            "6273.T",
             50
           ],
           [
-            "6273.T",
+            "6503.T",
             50
           ],
           [
@@ -3048,16 +3038,16 @@ const DATA = {
             45
           ],
           [
+            "8306.T",
+            33
+          ],
+          [
             "8316.T",
             33
           ],
           [
-            "8306.T",
-            32
-          ],
-          [
             "8955.T",
-            -45
+            -43
           ],
           [
             "9432.T",
@@ -3075,25 +3065,25 @@ const DATA = {
           ],
           [
             "5019.T",
-            47
+            46
           ],
           [
             "8058.T",
-            28
+            27
           ],
           [
             "9201.T",
-            -29
+            -28
           ],
           [
             "8802.T",
-            -24
+            -23
           ]
         ],
         "xli": [
           [
             "7012.T",
-            50
+            49
           ],
           [
             "6503.T",
@@ -3113,21 +3103,21 @@ const DATA = {
           ],
           [
             "2269.T",
-            -47
+            -46
           ]
         ],
         "xlv": [
           [
             "4519.T",
-            37
+            36
           ],
           [
             "4523.T",
-            32
+            34
           ],
           [
             "4506.T",
-            30
+            31
           ],
           [
             "6038.T",
@@ -3157,7 +3147,7 @@ const DATA = {
           ],
           [
             "2269.T",
-            -65
+            -66
           ],
           [
             "2897.T",
@@ -3170,12 +3160,12 @@ const DATA = {
         ],
         "xly": [
           [
-            "4425.T",
-            29
+            "9984.T",
+            30
           ],
           [
-            "9984.T",
-            29
+            "4425.T",
+            28
           ],
           [
             "6762.T",
@@ -3187,17 +3177,17 @@ const DATA = {
           ],
           [
             "9432.T",
-            -46
+            -45
           ],
           [
             "8955.T",
-            -43
+            -42
           ]
         ],
         "xlp": [
           [
             "4911.T",
-            35
+            36
           ],
           [
             "9983.T",
@@ -3212,29 +3202,29 @@ const DATA = {
             -34
           ],
           [
-            "6526.T",
-            -31
+            "6920.T",
+            -30
           ],
           [
-            "6920.T",
-            -31
+            "6526.T",
+            -30
           ]
         ],
         "xlb": [
           [
             "8015.T",
-            40
+            41
           ],
           [
             "6326.T",
-            36
+            38
           ],
           [
             "5714.T",
             34
           ],
           [
-            "8955.T",
+            "9434.T",
             -44
           ],
           [
@@ -3242,8 +3232,8 @@ const DATA = {
             -44
           ],
           [
-            "9434.T",
-            -44
+            "8955.T",
+            -43
           ]
         ],
         "xlu": [
@@ -3253,7 +3243,7 @@ const DATA = {
           ],
           [
             "7012.T",
-            25
+            24
           ],
           [
             "8002.T",
@@ -3262,31 +3252,23 @@ const DATA = {
           [
             "3923.T",
             -22
-          ],
-          [
-            "2181.T",
-            -20
           ]
         ],
         "xlc": [
           [
             "4180.T",
-            27
-          ],
-          [
-            "9412.T",
-            23
+            26
           ],
           [
             "8955.T",
-            -30
+            -28
           ],
           [
             "6038.T",
-            -25
+            -24
           ],
           [
-            "2269.T",
+            "9432.T",
             -21
           ]
         ],
@@ -3324,14 +3306,14 @@ const DATA = {
             32
           ],
           [
-            "xlk",
+            "ixic",
             31
           ]
         ],
         "7203.T": [
           [
             "xlk",
-            -30
+            -31
           ],
           [
             "sox",
@@ -3341,11 +3323,11 @@ const DATA = {
         "6758.T": [
           [
             "sox",
-            -34
+            -35
           ],
           [
             "xlk",
-            -27
+            -28
           ]
         ],
         "4063.T": [
@@ -3355,17 +3337,17 @@ const DATA = {
           ],
           [
             "xlk",
-            36
+            37
           ]
         ],
         "6326.T": [
           [
             "xlb",
-            36
+            38
           ],
           [
             "xli",
-            34
+            36
           ]
         ],
         "8035.T": [
@@ -3375,7 +3357,7 @@ const DATA = {
           ],
           [
             "xlk",
-            57
+            58
           ]
         ],
         "6501.T": [
@@ -3391,7 +3373,7 @@ const DATA = {
         "6902.T": [
           [
             "xlk",
-            -34
+            -35
           ],
           [
             "sox",
@@ -3431,7 +3413,7 @@ const DATA = {
         "7741.T": [
           [
             "sox",
-            46
+            47
           ],
           [
             "xlk",
@@ -3451,17 +3433,17 @@ const DATA = {
         "7267.T": [
           [
             "ewj",
-            -24
+            -26
           ],
           [
             "sox",
-            -22
+            -23
           ]
         ],
         "6954.T": [
           [
             "sox",
-            55
+            56
           ],
           [
             "xlk",
@@ -3491,11 +3473,11 @@ const DATA = {
         "6723.T": [
           [
             "sox",
-            66
+            65
           ],
           [
             "xlk",
-            57
+            56
           ]
         ],
         "6752.T": [
@@ -3505,7 +3487,7 @@ const DATA = {
           ],
           [
             "xlk",
-            45
+            46
           ]
         ],
         "6770.T": [
@@ -3517,11 +3499,11 @@ const DATA = {
         "7735.T": [
           [
             "sox",
-            65
+            66
           ],
           [
             "xlk",
-            56
+            57
           ]
         ],
         "6146.T": [
@@ -3547,21 +3529,21 @@ const DATA = {
         "4911.T": [
           [
             "xlp",
-            35
+            36
           ],
           [
-            "sox",
-            -29
+            "xlk",
+            -30
           ]
         ],
         "8306.T": [
           [
             "xlf",
-            32
+            33
           ],
           [
             "xli",
-            32
+            33
           ]
         ],
         "8316.T": [
@@ -3597,7 +3579,7 @@ const DATA = {
         "8630.T": [
           [
             "sox",
-            -29
+            -28
           ],
           [
             "ixic",
@@ -3627,7 +3609,7 @@ const DATA = {
           ],
           [
             "sox",
-            -21
+            -22
           ]
         ],
         "7182.T": [
@@ -3642,18 +3624,18 @@ const DATA = {
         ],
         "9984.T": [
           [
-            "xlk",
+            "sox",
             64
           ],
           [
-            "sox",
-            63
+            "xlk",
+            64
           ]
         ],
         "9432.T": [
           [
             "rut",
-            -63
+            -62
           ],
           [
             "spx",
@@ -3703,7 +3685,7 @@ const DATA = {
         "9735.T": [
           [
             "sox",
-            -49
+            -50
           ],
           [
             "xlk",
@@ -3713,7 +3695,7 @@ const DATA = {
         "4519.T": [
           [
             "xlv",
-            37
+            36
           ],
           [
             "xlk",
@@ -3733,7 +3715,7 @@ const DATA = {
         "4568.T": [
           [
             "sox",
-            -42
+            -43
           ],
           [
             "xlk",
@@ -3747,13 +3729,13 @@ const DATA = {
           ],
           [
             "sox",
-            -47
+            -48
           ]
         ],
         "4506.T": [
           [
             "xlv",
-            30
+            31
           ],
           [
             "xlp",
@@ -3763,7 +3745,7 @@ const DATA = {
         "4021.T": [
           [
             "ewj",
-            20
+            21
           ]
         ],
         "7832.T": [
@@ -3779,17 +3761,11 @@ const DATA = {
         "8058.T": [
           [
             "xle",
-            28
+            27
           ],
           [
             "tnx",
             22
-          ]
-        ],
-        "8031.T": [
-          [
-            "xle",
-            21
           ]
         ],
         "8002.T": [
@@ -3799,23 +3775,23 @@ const DATA = {
           ],
           [
             "xlb",
-            26
+            25
           ]
         ],
         "8053.T": [
           [
             "xli",
-            36
+            34
           ],
           [
             "vix",
-            -33
+            -32
           ]
         ],
         "8015.T": [
           [
             "xli",
-            42
+            43
           ],
           [
             "ewj",
@@ -3835,7 +3811,7 @@ const DATA = {
         "8802.T": [
           [
             "tnx",
-            -32
+            -31
           ],
           [
             "xlre",
@@ -3851,21 +3827,21 @@ const DATA = {
         "3003.T": [
           [
             "xlk",
-            -57
+            -56
           ],
           [
             "sox",
-            -52
+            -53
           ]
         ],
         "8955.T": [
           [
             "vix",
-            58
+            57
           ],
           [
             "spx",
-            -56
+            -55
           ]
         ],
         "5020.T": [
@@ -3881,7 +3857,7 @@ const DATA = {
         "5019.T": [
           [
             "xle",
-            47
+            46
           ],
           [
             "oil",
@@ -3905,27 +3881,27 @@ const DATA = {
           ],
           [
             "ixic",
-            -44
+            -43
           ]
         ],
         "9101.T": [
           [
-            "ixic",
-            -34
+            "xlk",
+            -35
           ],
           [
-            "xlk",
+            "ixic",
             -34
           ]
         ],
         "9104.T": [
           [
-            "rut",
-            -32
+            "spx",
+            -33
           ],
           [
-            "xly",
-            -32
+            "rut",
+            -33
           ]
         ],
         "9107.T": [
@@ -3951,11 +3927,11 @@ const DATA = {
         "3038.T": [
           [
             "xlk",
-            -50
+            -49
           ],
           [
             "sox",
-            -47
+            -48
           ]
         ],
         "4661.T": [
@@ -4010,11 +3986,11 @@ const DATA = {
         ],
         "2269.T": [
           [
-            "ixic",
-            -65
+            "xlk",
+            -66
           ],
           [
-            "xlk",
+            "ixic",
             -65
           ]
         ],
@@ -4041,7 +4017,7 @@ const DATA = {
         "9201.T": [
           [
             "xle",
-            -29
+            -28
           ],
           [
             "xlk",
@@ -4055,7 +4031,7 @@ const DATA = {
           ],
           [
             "spx",
-            -31
+            -32
           ]
         ],
         "4751.T": [
@@ -4071,7 +4047,7 @@ const DATA = {
           ],
           [
             "ewj",
-            -25
+            -24
           ]
         ],
         "7270.T": [
@@ -4081,7 +4057,7 @@ const DATA = {
           ],
           [
             "xlk",
-            -34
+            -35
           ]
         ],
         "5714.T": [
@@ -4097,7 +4073,7 @@ const DATA = {
         "5401.T": [
           [
             "vix",
-            31
+            32
           ],
           [
             "spx",
@@ -4106,12 +4082,12 @@ const DATA = {
         ],
         "5411.T": [
           [
-            "xlk",
-            -28
+            "ixic",
+            -29
           ],
           [
-            "ixic",
-            -27
+            "xlk",
+            -29
           ]
         ],
         "3436.T": [
@@ -4121,7 +4097,7 @@ const DATA = {
           ],
           [
             "xlk",
-            56
+            57
           ]
         ],
         "4385.T": [
@@ -4130,16 +4106,10 @@ const DATA = {
             -26
           ]
         ],
-        "3692.T": [
-          [
-            "ixic",
-            20
-          ]
-        ],
         "4180.T": [
           [
             "xlc",
-            27
+            26
           ]
         ],
         "7779.T": [
@@ -4149,7 +4119,7 @@ const DATA = {
           ],
           [
             "ixic",
-            25
+            26
           ]
         ],
         "4478.T": [
@@ -4176,6 +4146,10 @@ const DATA = {
           [
             "sox",
             -27
+          ],
+          [
+            "xli",
+            -20
           ]
         ],
         "5253.T": [
@@ -4197,21 +4171,21 @@ const DATA = {
         "6521.T": [
           [
             "sox",
-            46
+            45
           ],
           [
             "xlk",
-            43
+            42
           ]
         ],
         "4051.T": [
           [
             "xlb",
-            -27
+            -31
           ],
           [
-            "gold",
-            -26
+            "rut",
+            -28
           ]
         ],
         "6526.T": [
@@ -4241,17 +4215,17 @@ const DATA = {
           ],
           [
             "spx",
-            -42
+            -41
           ]
         ],
         "4425.T": [
           [
-            "ixic",
-            31
+            "xlk",
+            30
           ],
           [
-            "xlk",
-            31
+            "ixic",
+            29
           ]
         ],
         "2181.T": [
@@ -4267,21 +4241,21 @@ const DATA = {
         "7011.T": [
           [
             "xli",
-            34
+            32
           ],
           [
             "sox",
-            30
+            31
           ]
         ],
         "7012.T": [
           [
             "xli",
-            50
+            49
           ],
           [
             "sox",
-            39
+            40
           ]
         ],
         "7013.T": [
@@ -4290,8 +4264,8 @@ const DATA = {
             36
           ],
           [
-            "vix",
-            -26
+            "sox",
+            25
           ]
         ],
         "6273.T": [
@@ -4316,12 +4290,12 @@ const DATA = {
         ],
         "8593.T": [
           [
-            "xlk",
+            "ixic",
             -38
           ],
           [
-            "ixic",
-            -37
+            "xlk",
+            -38
           ]
         ],
         "9020.T": [
@@ -4367,11 +4341,11 @@ const DATA = {
         "7269.T": [
           [
             "tnx",
-            -27
+            -28
           ],
           [
             "oil",
-            -20
+            -21
           ]
         ],
         "7261.T": [
@@ -4391,7 +4365,7 @@ const DATA = {
           ],
           [
             "xlk",
-            57
+            58
           ]
         ],
         "6762.T": [
@@ -4401,13 +4375,13 @@ const DATA = {
           ],
           [
             "xlk",
-            54
+            55
           ]
         ],
         "6503.T": [
           [
             "sox",
-            60
+            61
           ],
           [
             "xlk",
@@ -4426,11 +4400,11 @@ const DATA = {
         ],
         "4578.T": [
           [
-            "xlk",
-            -41
+            "sox",
+            -40
           ],
           [
-            "sox",
+            "xlk",
             -40
           ]
         ],
@@ -4457,7 +4431,7 @@ const DATA = {
           ],
           [
             "xlk",
-            -42
+            -41
           ]
         ],
         "2897.T": [
@@ -4483,7 +4457,7 @@ const DATA = {
         "3092.T": [
           [
             "sox",
-            -52
+            -53
           ],
           [
             "xlk",
@@ -4497,13 +4471,13 @@ const DATA = {
           ],
           [
             "xlk",
-            -41
+            -42
           ]
         ],
         "9843.T": [
           [
             "xlk",
-            -47
+            -46
           ],
           [
             "sox",
@@ -4513,7 +4487,7 @@ const DATA = {
         "8252.T": [
           [
             "xlk",
-            -55
+            -56
           ],
           [
             "sox",
@@ -4543,7 +4517,7 @@ const DATA = {
         "2413.T": [
           [
             "sox",
-            -34
+            -35
           ],
           [
             "ewj",
@@ -4559,11 +4533,11 @@ const DATA = {
         "9412.T": [
           [
             "ixic",
-            30
+            28
           ],
           [
-            "spx",
-            29
+            "rut",
+            26
           ]
         ],
         "9602.T": [
@@ -4593,7 +4567,7 @@ const DATA = {
           ],
           [
             "rut",
-            -31
+            -30
           ]
         ],
         "3765.T": [
@@ -4603,13 +4577,13 @@ const DATA = {
           ],
           [
             "rut",
-            -44
+            -45
           ]
         ],
         "6460.T": [
           [
             "sox",
-            -48
+            -49
           ],
           [
             "xlk",
@@ -4622,8 +4596,8 @@ const DATA = {
             -24
           ],
           [
-            "ixic",
-            -23
+            "xli",
+            -24
           ]
         ],
         "9404.T": [
@@ -4632,8 +4606,8 @@ const DATA = {
             -45
           ],
           [
-            "xlk",
-            -43
+            "ixic",
+            -42
           ]
         ],
         "1928.T": [
@@ -4642,7 +4616,7 @@ const DATA = {
             -59
           ],
           [
-            "ixic",
+            "sox",
             -54
           ]
         ],
@@ -4669,39 +4643,14 @@ const DATA = {
       },
       "n": 250,
       "posts": {
-        "since": "12/25 06:00",
-        "n": 16,
-        "tags": {
-          "関税": 1,
-          "紛争": 2
-        },
-        "items": [
-          {
-            "t": "12/28 03:21",
-            "tags": [
-              "紛争"
-            ],
-            "url": "https://truthsocial.com/@realDonaldTrump/117859658060474633"
-          },
-          {
-            "t": "12/25 20:00",
-            "tags": [
-              "紛争"
-            ],
-            "url": "https://truthsocial.com/@realDonaldTrump/117846600589294507"
-          },
-          {
-            "t": "12/25 09:07",
-            "tags": [
-              "関税"
-            ],
-            "url": "https://truthsocial.com/@realDonaldTrump/117844033745177599"
-          }
-        ]
+        "since": "12/29 06:00",
+        "n": 0,
+        "tags": {},
+        "items": []
       }
     },
     "events": {
-      "n": 1,
+      "n": null,
       "validation": {
         "y_cc": {
           "n": 3059,
@@ -4738,134 +4687,134 @@ const DATA = {
     },
     "validation": {
       "y_cc": {
-        "n": 86473,
-        "auc": 0.6505,
-        "accuracy": 60.2,
+        "n": 86787,
+        "auc": 0.6506,
+        "accuracy": 60.3,
         "baseline": 51.2,
-        "highConfN": 21781,
-        "highConfAccuracy": 72.7,
+        "highConfN": 22197,
+        "highConfAccuracy": 72.4,
         "bands": [
           {
             "lo": 0,
             "hi": 20,
-            "n": 3387,
-            "upRate": 20.8
+            "n": 3349,
+            "upRate": 21.2
           },
           {
             "lo": 20,
             "hi": 30,
-            "n": 6632,
-            "upRate": 32.7
+            "n": 6901,
+            "upRate": 33.4
           },
           {
             "lo": 30,
             "hi": 40,
-            "n": 11826,
-            "upRate": 39.7
+            "n": 11839,
+            "upRate": 39.6
           },
           {
             "lo": 40,
             "hi": 45,
-            "n": 8185,
-            "upRate": 45.3
+            "n": 8324,
+            "upRate": 44.8
           },
           {
             "lo": 45,
             "hi": 55,
-            "n": 20157,
-            "upRate": 49.1
+            "n": 20195,
+            "upRate": 49.3
           },
           {
             "lo": 55,
             "hi": 60,
-            "n": 9700,
+            "n": 9525,
             "upRate": 54.2
           },
           {
             "lo": 60,
             "hi": 70,
-            "n": 14824,
-            "upRate": 61.5
+            "n": 14707,
+            "upRate": 61.4
           },
           {
             "lo": 70,
             "hi": 80,
-            "n": 7699,
-            "upRate": 69.2
+            "n": 8006,
+            "upRate": 69.8
           },
           {
             "lo": 80,
             "hi": 100,
-            "n": 4063,
+            "n": 3941,
             "upRate": 82.6
           }
         ],
-        "agreeShare": 89.1,
-        "agreeAccuracy": 61.8,
-        "splitAccuracy": 48.4
+        "agreeShare": 88.9,
+        "agreeAccuracy": 61.9,
+        "splitAccuracy": 49.6
       },
       "from": "2024-10-01",
-      "to": "2026-12-24",
+      "to": "2026-12-25",
       "y_gap": {
-        "n": 85934,
-        "auc": 0.7454,
+        "n": 86215,
+        "auc": 0.7447,
         "accuracy": 67.8,
         "baseline": 54.8,
-        "highConfN": 43836,
-        "highConfAccuracy": 78.0,
+        "highConfN": 43850,
+        "highConfAccuracy": 77.9,
         "bands": [
           {
             "lo": 0,
             "hi": 20,
-            "n": 11405,
-            "upRate": 18.8
+            "n": 11598,
+            "upRate": 19.2
           },
           {
             "lo": 20,
             "hi": 30,
-            "n": 6661,
+            "n": 6678,
             "upRate": 33.8
           },
           {
             "lo": 30,
             "hi": 40,
-            "n": 8197,
-            "upRate": 41.7
+            "n": 8026,
+            "upRate": 40.8
           },
           {
             "lo": 40,
             "hi": 45,
-            "n": 4639,
-            "upRate": 45.4
+            "n": 4692,
+            "upRate": 46.1
           },
           {
             "lo": 45,
             "hi": 55,
-            "n": 11555,
-            "upRate": 51.5
+            "n": 12026,
+            "upRate": 52.2
           },
           {
             "lo": 55,
             "hi": 60,
-            "n": 6419,
-            "upRate": 57.8
+            "n": 6215,
+            "upRate": 56.3
           },
           {
             "lo": 60,
             "hi": 70,
-            "n": 11288,
-            "upRate": 62.2
+            "n": 11406,
+            "upRate": 63.0
           },
           {
             "lo": 70,
             "hi": 80,
-            "n": 10310,
-            "upRate": 71.5
+            "n": 10379,
+            "upRate": 71.2
           },
           {
             "lo": 80,
             "hi": 100,
-            "n": 15460,
+            "n": 15195,
             "upRate": 85.2
           }
         ]
@@ -4878,37 +4827,37 @@ const DATA = {
               "label": "0.5%未満",
               "lo": 0,
               "hi": 0.005,
-              "days": 214,
-              "cc": 54.3,
-              "ccAgree": 56.0,
-              "gap": 61.1
+              "days": 216,
+              "cc": 54.7,
+              "ccAgree": 56.1,
+              "gap": 61.3
             },
             {
               "label": "0.5〜1%",
               "lo": 0.005,
               "hi": 0.01,
-              "days": 150,
+              "days": 148,
               "cc": 60.1,
               "ccAgree": 60.8,
-              "gap": 65.8
+              "gap": 65.3
             },
             {
               "label": "1〜2%",
               "lo": 0.01,
               "hi": 0.02,
-              "days": 118,
-              "cc": 65.0,
-              "ccAgree": 66.0,
-              "gap": 75.5
+              "days": 119,
+              "cc": 65.1,
+              "ccAgree": 66.2,
+              "gap": 75.4
             },
             {
               "label": "2%以上",
               "lo": 0.02,
               "hi": 1,
-              "days": 59,
-              "cc": 73.4,
-              "ccAgree": 74.4,
-              "gap": 82.3
+              "days": 60,
+              "cc": 73.2,
+              "ccAgree": 74.2,
+              "gap": 82.1
             }
           ]
         },
@@ -4919,18 +4868,18 @@ const DATA = {
               "label": "15未満",
               "lo": 0,
               "hi": 15,
-              "days": 61,
-              "cc": 57.2,
+              "days": 62,
+              "cc": 57.7,
               "ccAgree": 59.4,
-              "gap": 65.3
+              "gap": 64.9
             },
             {
               "label": "15〜20",
               "lo": 15,
               "hi": 20,
-              "days": 347,
-              "cc": 59.4,
-              "ccAgree": 60.6,
+              "days": 348,
+              "cc": 59.6,
+              "ccAgree": 60.8,
               "gap": 65.6
             },
             {
@@ -4938,127 +4887,127 @@ const DATA = {
               "lo": 20,
               "hi": 25,
               "days": 90,
-              "cc": 61.2,
+              "cc": 61.4,
               "ccAgree": 62.7,
-              "gap": 72.4
+              "gap": 72.3
             },
             {
               "label": "25以上",
               "lo": 25,
               "hi": 999,
               "days": 43,
-              "cc": 70.4,
-              "ccAgree": 71.6,
-              "gap": 80.3
+              "cc": 70.2,
+              "ccAgree": 71.5,
+              "gap": 80.1
             }
           ]
         }
       },
       "relative": {
         "v2": {
-          "days": 541,
+          "days": 543,
           "acc": 56.4,
-          "ic": 0.183,
+          "ic": 0.182,
           "icSE": 0.009
         },
         "rel": {
-          "days": 541,
-          "acc": 57.4,
-          "ic": 0.199,
+          "days": 543,
+          "acc": 57.5,
+          "ic": 0.198,
           "icSE": 0.01
         }
       },
       "paper": {
-        "days": 541,
-        "traded": 424,
-        "allAvg": -0.025,
+        "days": 543,
+        "traded": 423,
+        "allAvg": -0.023,
         "cost0": {
-          "avg": 0.044,
-          "total": 20.8,
-          "maxDD": -34.8,
-          "win": 53
+          "avg": 0.008,
+          "total": -0.4,
+          "maxDD": -34.9,
+          "win": 52
         },
         "cost10": {
-          "avg": -0.034,
-          "total": -21.0,
-          "maxDD": -37.1,
-          "win": 50
+          "avg": -0.07,
+          "total": -34.8,
+          "maxDD": -43.4,
+          "win": 49
         }
       },
       "market": {
-        "n": 541,
-        "accuracy": 70.1,
-        "baseline": 54.2,
-        "strongN": 289,
-        "strongAccuracy": 80.6,
+        "n": 543,
+        "accuracy": 69.6,
+        "baseline": 54.3,
+        "strongN": 288,
+        "strongAccuracy": 80.2,
         "bands": [
           {
             "lo": 0,
             "hi": 35,
-            "n": 77,
-            "acc": 77.9
+            "n": 81,
+            "acc": 76.5
           },
           {
             "lo": 35,
             "hi": 40,
-            "n": 57,
-            "acc": 71.9
+            "n": 55,
+            "acc": 72.7
           },
           {
             "lo": 40,
             "hi": 45,
-            "n": 47,
-            "acc": 63.8
+            "n": 49,
+            "acc": 65.3
           },
           {
             "lo": 45,
             "hi": 55,
-            "n": 136,
-            "acc": 55.9
+            "n": 132,
+            "acc": 52.3
           },
           {
             "lo": 55,
             "hi": 60,
-            "n": 69,
-            "acc": 58.0
+            "n": 74,
+            "acc": 62.2
           },
           {
             "lo": 60,
             "hi": 65,
-            "n": 55,
-            "acc": 85.5
+            "n": 52,
+            "acc": 82.7
           },
           {
             "lo": 65,
             "hi": 100,
             "n": 100,
-            "acc": 85.0
+            "acc": 86.0
           }
         ]
       }
     },
     "live": {
       "events": {
-        "days": 1,
-        "n": 1,
+        "days": 2,
+        "n": 2,
         "cc0": 0.0,
         "cc": 0.0,
         "gap0": 0.0,
         "gap": 0.0
       },
       "relative": {
-        "days": 18,
-        "v2": 58.2,
-        "icV2": 0.221,
-        "relDays": 4,
-        "rel": 57.1,
-        "icRel": 0.2
+        "days": 19,
+        "v2": 58.6,
+        "icV2": 0.228,
+        "relDays": 5,
+        "rel": 58.4,
+        "icRel": 0.211
       },
       "replay": {
-        "days": 39,
-        "cc": 60.6,
-        "gap": 70.5,
-        "market": 59
+        "days": 40,
+        "cc": 60.5,
+        "gap": 69.7,
+        "market": 60
       },
       "excluded": [
         {
@@ -5100,21 +5049,41 @@ const DATA = {
       "health": {
         "status": "ok",
         "note": "検証時と同等以上",
-        "recentAccuracy": 59.1,
-        "days": 28,
-        "validationAccuracy": 60.2,
-        "margin": 5.4
+        "recentAccuracy": 58.9,
+        "days": 29,
+        "validationAccuracy": 60.3,
+        "margin": 5.2
       },
-      "days": 28,
+      "days": 29,
       "since": "2026-10-22",
-      "n": 4480,
-      "ccAccuracy": 59.0,
-      "gapAccuracy": 72.3,
-      "highConfN": 1347,
-      "agreeAccuracy": 63.2,
-      "highConfAccuracy": 72.7,
-      "marketN": 28,
+      "n": 4639,
+      "ccAccuracy": 58.9,
+      "gapAccuracy": 71.1,
+      "highConfN": 1403,
+      "agreeAccuracy": 62.8,
+      "highConfAccuracy": 72.6,
+      "marketN": 29,
       "recent": [
+        {
+          "d": "2026-12-28",
+          "at": "06:26",
+          "m": "v5",
+          "cc": 55,
+          "gap": 37,
+          "ag": 55,
+          "mkt": true,
+          "rp": {
+            "nkd": 1.32,
+            "cc": 55.3,
+            "mp": 65.3,
+            "gap": 36.2
+          },
+          "fl": [
+            "先物の入力が確定値と違う（記録+1.68% / 確定+1.32%）"
+          ],
+          "x": false,
+          "rl": 64
+        },
         {
           "d": "2026-12-25",
           "at": "06:26",
@@ -5292,71 +5261,78 @@ const DATA = {
           ],
           "x": false,
           "rl": 59
-        },
-        {
-          "d": "2026-12-11",
-          "at": "06:08",
-          "m": "v2",
-          "cc": 88,
-          "gap": 92,
-          "ag": 88,
-          "mkt": true,
-          "rp": {
-            "nkd": -2.78,
-            "cc": 88.1,
-            "mp": 23.9,
-            "gap": 91.3
-          },
-          "fl": [
-            "先物の入力が確定値と違う（記録-2.37% / 確定-2.78%）"
-          ],
-          "x": false,
-          "rl": 65
         }
       ],
-      "marketAccuracy": 53.6
+      "marketAccuracy": 55.2
     },
     "paper": {
       "today": [
-        "6857.T",
         "9984.T",
         "3436.T",
+        "6857.T",
         "5802.T",
         "6920.T"
       ],
       "backtest": {
-        "days": 541,
-        "traded": 424,
-        "allAvg": -0.025,
+        "days": 543,
+        "traded": 423,
+        "allAvg": -0.023,
         "cost0": {
-          "avg": 0.044,
-          "total": 20.8,
-          "maxDD": -34.8,
-          "win": 53
+          "avg": 0.008,
+          "total": -0.4,
+          "maxDD": -34.9,
+          "win": 52
         },
         "cost10": {
-          "avg": -0.034,
-          "total": -21.0,
-          "maxDD": -37.1,
-          "win": 50
+          "avg": -0.07,
+          "total": -34.8,
+          "maxDD": -43.4,
+          "win": 49
         }
       },
       "live": {
-        "days": 15,
+        "days": 16,
         "late": 3,
         "invalid": 3,
         "since": "2026-11-30",
-        "traded": 10,
-        "win": 30,
+        "traded": 11,
+        "win": 36,
         "cost0": {
-          "total": -4.7,
+          "total": -4.64,
           "maxDD": -7.35
         },
         "cost10": {
-          "total": -5.65,
+          "total": -5.69,
           "maxDD": -7.63
         },
         "recent": [
+          {
+            "d": "2026-12-28",
+            "at": "06:26",
+            "picks": [
+              [
+                "6857.T",
+                -0.6
+              ],
+              [
+                "9984.T",
+                0.51
+              ],
+              [
+                "3436.T",
+                -0.67
+              ],
+              [
+                "5802.T",
+                1.21
+              ],
+              [
+                "6920.T",
+                -0.13
+              ]
+            ],
+            "ret": 0.064
+          },
           {
             "d": "2026-12-25",
             "at": "06:26",
@@ -5558,12 +5534,6 @@ const DATA = {
             ],
             "ret": 0.734,
             "late": true
-          },
-          {
-            "d": "2026-12-11",
-            "at": "06:08",
-            "picks": [],
-            "ret": 0.0
           }
         ]
       },
@@ -5572,12 +5542,12 @@ const DATA = {
     "basis": "夜間に確定した米S&P500・米半導体指数(SOX)・ドル円・CME日経先物（米国の引け後1時間の動きまで）・米国11業種・金利・原油・日本企業のADRなどの動きと、銘柄ごとの過去の感応度（19指標を同時に推定するリッジ回帰）を機械学習（勾配ブースティング）で組み合わせた確率。前日の引け後に決算や自社株買いなどの適時開示が出た銘柄は、過去の似た開示の翌日の反応とADRの動きで出し直す。的中率はすべて、その時点より前のデータだけで学習した予測の答え合わせ（先読みなし）。寄付き後の値動きや数日先は予測力が確認できないため対象外。"
   },
   "marketReport": {
-    "generatedAt": "2026-12-29 01:24",
+    "generatedAt": "2026-12-29 06:27",
     "regime": {
       "n225Vol": 26.3,
       "n225VolTopPct": 23,
-      "vix": 16.3,
-      "vixTopPct": 65,
+      "vix": 15.4,
+      "vixTopPct": 74,
       "vixDate": "2026-12-28",
       "n225FromHigh": -14.8,
       "n225Daily10": [
@@ -5650,10 +5620,10 @@ const DATA = {
           "label": "米S&P500",
           "group": "us",
           "base": 7568.92,
-          "last": 7393.68,
+          "last": 7418.97,
           "react": 1.58,
-          "since": -2.32,
-          "day": -0.5,
+          "since": -1.98,
+          "day": -0.16,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5662,10 +5632,10 @@ const DATA = {
           "label": "米ナスダック",
           "group": "us",
           "base": 25372.01,
-          "last": 24958.67,
+          "last": 25090.63,
           "react": 1.44,
-          "since": -1.63,
-          "day": -0.91,
+          "since": -1.11,
+          "day": -0.38,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5674,10 +5644,10 @@ const DATA = {
           "label": "米半導体(SOX)",
           "group": "us",
           "base": 10600.4,
-          "last": 9638.97,
+          "last": 9825.07,
           "react": -3.13,
-          "since": -9.07,
-          "day": -1.07,
+          "since": -7.31,
+          "day": 0.84,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5686,10 +5656,10 @@ const DATA = {
           "label": "米小型株(ラッセル2000)",
           "group": "us",
           "base": 2812.45,
-          "last": 2690.96,
+          "last": 2692.19,
           "react": 1.58,
-          "since": -4.32,
-          "day": -0.39,
+          "since": -4.28,
+          "day": -0.34,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5698,10 +5668,10 @@ const DATA = {
           "label": "米金融",
           "group": "sector",
           "base": 56.97,
-          "last": 56.04,
+          "last": 56.0,
           "react": 3.51,
-          "since": -1.62,
-          "day": -0.1,
+          "since": -1.7,
+          "day": -0.18,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5710,10 +5680,10 @@ const DATA = {
           "label": "米エネルギー",
           "group": "sector",
           "base": 66.24,
-          "last": 62.32,
+          "last": 62.3,
           "react": -4.74,
-          "since": -5.92,
-          "day": 0.39,
+          "since": -5.95,
+          "day": 0.35,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5722,10 +5692,10 @@ const DATA = {
           "label": "米ヘルスケア",
           "group": "sector",
           "base": 183.28,
-          "last": 181.52,
+          "last": 181.35,
           "react": 3.06,
-          "since": -0.96,
-          "day": 0.02,
+          "since": -1.05,
+          "day": -0.07,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5734,10 +5704,10 @@ const DATA = {
           "label": "米資本財",
           "group": "sector",
           "base": 170.76,
-          "last": 169.41,
+          "last": 169.66,
           "react": -1.09,
-          "since": -0.79,
-          "day": -0.15,
+          "since": -0.64,
+          "day": 0.0,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5746,10 +5716,10 @@ const DATA = {
           "label": "米テクノロジー",
           "group": "sector",
           "base": 176.24,
-          "last": 165.76,
+          "last": 167.34,
           "react": -0.01,
-          "since": -5.95,
-          "day": -1.07,
+          "since": -5.05,
+          "day": -0.13,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5758,10 +5728,10 @@ const DATA = {
           "label": "米防衛・航空",
           "group": "sector",
           "base": 71.96,
-          "last": 75.39,
+          "last": 75.52,
           "react": -1.54,
-          "since": 4.77,
-          "day": -0.61,
+          "since": 4.95,
+          "day": -0.44,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5770,10 +5740,10 @@ const DATA = {
           "label": "VIX（恐怖指数）",
           "group": "level",
           "base": 20.83,
-          "last": 16.34,
+          "last": 15.42,
           "react": -4.22,
-          "since": -4.49,
-          "day": 1.52,
+          "since": -5.41,
+          "day": 0.6,
           "unit": "pt",
           "lastDate": "2026-12-28"
         },
@@ -5782,10 +5752,10 @@ const DATA = {
           "label": "米10年金利",
           "group": "level",
           "base": 4.95,
-          "last": 5.02,
+          "last": 5.04,
           "react": -0.06,
-          "since": 0.07,
-          "day": -0.01,
+          "since": 0.08,
+          "day": 0.01,
           "unit": "pt",
           "lastDate": "2026-12-28"
         },
@@ -5794,10 +5764,10 @@ const DATA = {
           "label": "ドル円",
           "group": "fx",
           "base": 157.91,
-          "last": 162.58,
+          "last": 162.72,
           "react": 0.35,
-          "since": 2.95,
-          "day": 0.48,
+          "since": 3.04,
+          "day": 0.56,
           "unit": "%",
           "lastDate": "2026-12-28"
         },
@@ -5818,12 +5788,12 @@ const DATA = {
           "label": "TOPIX連動ETF",
           "group": "jp",
           "base": 413.0,
-          "last": 411.2,
+          "last": 412.5,
           "react": 0.24,
-          "since": -0.44,
-          "day": -0.41,
+          "since": -0.12,
+          "day": 0.32,
           "unit": "%",
-          "lastDate": "2026-12-25"
+          "lastDate": "2026-12-28"
         }
       ],
       "moves": {
@@ -6690,6 +6660,14 @@ const DATA = {
           "agree": 47.4,
           "mkt": 71.3,
           "mktUp": false
+        },
+        {
+          "d": "2026-12-28",
+          "cc": 55.3,
+          "gap": 37.1,
+          "agree": 55.4,
+          "mkt": 67.7,
+          "mktUp": true
         }
       ]
     },
@@ -6699,23 +6677,23 @@ const DATA = {
           "label": "1〜2%",
           "lo": 0.01,
           "hi": 0.02,
-          "days": 118,
-          "cc": 65.0,
-          "ccAgree": 66.0,
-          "gap": 75.5,
+          "days": 119,
+          "cc": 65.1,
+          "ccAgree": 66.2,
+          "gap": 75.4,
           "title": "夜間の日経先物の動き（絶対値）",
-          "value": 1.68
+          "value": 1.37
         },
         "vixlvl": {
           "label": "15〜20",
           "lo": 15,
           "hi": 20,
-          "days": 347,
-          "cc": 59.4,
-          "ccAgree": 60.6,
+          "days": 348,
+          "cc": 59.6,
+          "ccAgree": 60.8,
           "gap": 65.6,
           "title": "VIX（米国の恐怖指数）",
-          "value": 16.3
+          "value": 15.4
         }
       },
       "table": {
@@ -6726,37 +6704,37 @@ const DATA = {
               "label": "0.5%未満",
               "lo": 0,
               "hi": 0.005,
-              "days": 214,
-              "cc": 54.3,
-              "ccAgree": 56.0,
-              "gap": 61.1
+              "days": 216,
+              "cc": 54.7,
+              "ccAgree": 56.1,
+              "gap": 61.3
             },
             {
               "label": "0.5〜1%",
               "lo": 0.005,
               "hi": 0.01,
-              "days": 150,
+              "days": 148,
               "cc": 60.1,
               "ccAgree": 60.8,
-              "gap": 65.8
+              "gap": 65.3
             },
             {
               "label": "1〜2%",
               "lo": 0.01,
               "hi": 0.02,
-              "days": 118,
-              "cc": 65.0,
-              "ccAgree": 66.0,
-              "gap": 75.5
+              "days": 119,
+              "cc": 65.1,
+              "ccAgree": 66.2,
+              "gap": 75.4
             },
             {
               "label": "2%以上",
               "lo": 0.02,
               "hi": 1,
-              "days": 59,
-              "cc": 73.4,
-              "ccAgree": 74.4,
-              "gap": 82.3
+              "days": 60,
+              "cc": 73.2,
+              "ccAgree": 74.2,
+              "gap": 82.1
             }
           ]
         },
@@ -6767,18 +6745,18 @@ const DATA = {
               "label": "15未満",
               "lo": 0,
               "hi": 15,
-              "days": 61,
-              "cc": 57.2,
+              "days": 62,
+              "cc": 57.7,
               "ccAgree": 59.4,
-              "gap": 65.3
+              "gap": 64.9
             },
             {
               "label": "15〜20",
               "lo": 15,
               "hi": 20,
-              "days": 347,
-              "cc": 59.4,
-              "ccAgree": 60.6,
+              "days": 348,
+              "cc": 59.6,
+              "ccAgree": 60.8,
               "gap": 65.6
             },
             {
@@ -6786,18 +6764,18 @@ const DATA = {
               "lo": 20,
               "hi": 25,
               "days": 90,
-              "cc": 61.2,
+              "cc": 61.4,
               "ccAgree": 62.7,
-              "gap": 72.4
+              "gap": 72.3
             },
             {
               "label": "25以上",
               "lo": 25,
               "hi": 999,
               "days": 43,
-              "cc": 70.4,
-              "ccAgree": 71.6,
-              "gap": 80.3
+              "cc": 70.2,
+              "ccAgree": 71.5,
+              "gap": 80.1
             }
           ]
         }
@@ -6806,13 +6784,13 @@ const DATA = {
   },
   "accuracy": {
     "resolvedStockCount": 1631,
-    "resolvedMarketCount": 105,
+    "resolvedMarketCount": 106,
     "rangeHitRate": 78.5,
     "leanUpActualUp": 48.3,
     "leanUpN": 292,
     "leanDownActualUp": 56.7,
     "leanDownN": 157,
-    "marketHitRate": 57.1,
+    "marketHitRate": 57.5,
     "planEntered": 793,
     "planDecided": 792,
     "planTargetRate": 46.5,
@@ -6821,13 +6799,13 @@ const DATA = {
     "note": "予測と実際の答え合わせを毎営業日ぶん蓄積した実績です。件数が増えるほど信頼度が上がります。将来を保証するものではありません。"
   },
   "backtest": {
-    "annual": "+15.5%",
-    "benchmark": "+25.9%",
-    "sharpe": "0.41",
+    "annual": "+14.9%",
+    "benchmark": "+26.1%",
+    "sharpe": "0.39",
     "dd": "-34.0%",
     "winrate": "56.5%",
     "months": "23ヶ月",
-    "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+25.9%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+    "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.1%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
   },
   "stocks": [
     {
@@ -6900,7 +6878,19 @@ const DATA = {
           "maxAbsPct": 9.4,
           "avgYen": 774
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 5.0,
+          "maxAbsPct": 15.8,
+          "avgYen": 774,
+          "maxYen": 2446,
+          "upCount": 4,
+          "recentPct": [
+            2.1,
+            9.4,
+            15.8
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -6912,8 +6902,8 @@ const DATA = {
         "rr": 1.33
       },
       "earnings": {
-        "date": "2027-01-28",
-        "daysTo": 23,
+        "date": "2027-02-02",
+        "daysTo": 26,
         "isToday": false,
         "isSoon": false,
         "passed": false,
@@ -6922,7 +6912,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "(株)キーエンス【6861】：今の株価の理由は？値動きの背景をAIが解説",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcU9waXFEc3Q2aFY1YzRVa1Atd0pCMHhuam9mZmgwaUljMkZFNzcxNXRrNzFrM3NtUzFrelFnTVZTUmxLUEJxZHQxOFJSOUhXb3VOcXhRLTZlcG1LNWpJ?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 06:56:51 GMT",
+          "sentiment": "neu",
+          "theme": "AI"
+        }
+      ]
     },
     {
       "rank": 2,
@@ -6994,7 +6993,19 @@ const DATA = {
           "maxAbsPct": 16.7,
           "avgYen": 202
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 3.7,
+          "maxAbsPct": 16.7,
+          "avgYen": 131,
+          "maxYen": 591,
+          "upCount": 4,
+          "recentPct": [
+            16.7,
+            -0.1,
+            -1.5
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7016,7 +7027,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": "なし（株主優待は廃止）",
-      "news": []
+      "news": [
+        {
+          "title": "トヨタ自動車(株)【7203】：今の株価の理由は？値動きの背景をAIが解説",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HN0FfRUkwaDBoM1BTTk1QZFM2QzVvTHJyTDMyVWI3eEFyUXpQY3EwNUdmZ1RmOWNDUC01UkQ5OE9CZ1ZaY0lJMWtneWlUbWtyeGluSTEzbDA2WndkNkdN?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 06:52:38 GMT",
+          "sentiment": "neu",
+          "theme": "AI"
+        }
+      ]
     },
     {
       "rank": 3,
@@ -7088,7 +7108,19 @@ const DATA = {
           "maxAbsPct": 1.6,
           "avgYen": 43
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 2.2,
+          "maxAbsPct": 5.5,
+          "avgYen": 94,
+          "maxYen": 234,
+          "upCount": 5,
+          "recentPct": [
+            -1.6,
+            -0.6,
+            -0.5
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7110,7 +7142,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "ソニー(株)【6758】：今の株価の理由は？値動きの背景をAIが解説",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQlVRa0U3WXp0ZG1yTzhsVk1OWkItckZaUV8wRkcxNkV4eVdoNWVlT2xWS25IbXR5em1xcThhQXhFWWJxWk1VbmMtZEpPUV9hMHBreXNYNVV2bkFiT1pB?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 06:53:11 GMT",
+          "sentiment": "neu",
+          "theme": "AI"
+        }
+      ]
     },
     {
       "rank": 4,
@@ -7185,7 +7226,19 @@ const DATA = {
           "maxAbsPct": 5.7,
           "avgYen": 186
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 5.1,
+          "maxAbsPct": 11.2,
+          "avgYen": 280,
+          "maxYen": 614,
+          "upCount": 4,
+          "recentPct": [
+            2.6,
+            -8.3,
+            2.3
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7207,7 +7260,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "信越化学工業(株)【4063】：掲示板",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQjcwVTROdWxwTGo3RmpKZmRSUC1RckNOU0FibjA5ZjlBSVNPSzUxVnpFSmpWTERBekNVODFDWF9SRHJtQ0FmY0txZHRhbWg3b25NRFkwNU44Zw?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 07:05:19 GMT",
+          "sentiment": "neu",
+          "theme": "その他"
+        }
+      ]
     },
     {
       "rank": 5,
@@ -7281,7 +7343,19 @@ const DATA = {
           "maxAbsPct": 4.9,
           "avgYen": 87
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 4.6,
+          "maxAbsPct": 18.2,
+          "avgYen": 117,
+          "maxYen": 465,
+          "upCount": 6,
+          "recentPct": [
+            -2.3,
+            1.5,
+            0.9
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7305,7 +7379,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "(株)クボタ【KUBTY】：株価・株式情報",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6aDkteFJyZl9WM1ZnWHRSXy1sWTdQdmppVTFGdjB6bXU5dkdwZW9ZZTVtWkdQZFVSZnJrbXhWYjJEQ1ZGT2ZqRE92SkVlSE1x?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 14:13:08 GMT",
+          "sentiment": "neu",
+          "theme": "その他"
+        }
+      ]
     },
     {
       "rank": 6,
@@ -7377,7 +7460,19 @@ const DATA = {
           "maxAbsPct": 6.2,
           "avgYen": 409
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 4.8,
+          "maxAbsPct": 18.0,
+          "avgYen": 385,
+          "maxYen": 1444,
+          "upCount": 2,
+          "recentPct": [
+            -5.2,
+            6.2,
+            -1.7
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7401,7 +7496,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "東京エレクトロン株が反落 米半導体輸出規制法案巡り不透明感",
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTEFUMV9BbDFxWHFhQllNUHM1MlphZWl6NW41dllhNG90blNmNlViUHI0OUZKazZ4RXQ2bEhCS2Nuc2VkTG5XZkdUUGFkLThyY1ZQZkZvRnRSa3VDUzF1Q1Jld1BVOXpjbjhMaA?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 06:29:59 GMT",
+          "sentiment": "neu",
+          "theme": "半導体"
+        }
+      ]
     },
     {
       "rank": 7,
@@ -7473,7 +7577,19 @@ const DATA = {
           "maxAbsPct": 9.8,
           "avgYen": 442
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 5.0,
+          "maxAbsPct": 9.8,
+          "avgYen": 295,
+          "maxYen": 578,
+          "upCount": 3,
+          "recentPct": [
+            -9.8,
+            6.0,
+            -5.8
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7495,7 +7611,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "(株)日立製作所【HTHIY】：株価・株式情報",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sbW5DNlQwVHN5dlZ4RkdjaXVnbjJ4TGtWVWstLVdjcWtGcjdSdmlXSXRKVmdIdl9Fa0lIZ0YyUm5WU1lLZ1hFSWhmU2Q1eHhy?oc=5",
+          "pubDate": "Mon, 28 Dec 2026 17:39:21 GMT",
+          "sentiment": "neu",
+          "theme": "その他"
+        }
+      ]
     },
     {
       "rank": 8,
@@ -7608,9 +7733,9 @@ const DATA = {
       "yutai": null,
       "news": [
         {
-          "title": "(株)デンソー【6902】：株価・株式情報（夜間PTS含む）",
+          "title": "(株)デンソー【6902】：決算情報",
           "source": "Yahoo!ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ac0x0U0VrbG03eDJOTkhpajhNWEVSTXdhNVN2T2Zmc1BzUFQzNmxEZkhieERSSW5jb2dQNHRNdnVnMDIwXzJMNDZBTHRFNERNVnc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xQ3BCT3dsanlMeldsZElMLWJEMDFVVFh2OWo0a1hYUXRWWnRKWHU2ZWVtREt1eFhSOWxkcURGYmlKNUVvQ18ybmNGeXhCYU9FV0FORDNKaC1TZHhLdkJDSg?oc=5",
           "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
           "sentiment": "neu",
           "theme": "その他"
@@ -7689,7 +7814,19 @@ const DATA = {
           "maxAbsPct": 6.2,
           "avgYen": 176
         },
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 1.5,
+          "maxAbsPct": 2.9,
+          "avgYen": 66,
+          "maxYen": 128,
+          "upCount": 6,
+          "recentPct": [
+            1.9,
+            2.9,
+            -1.0
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7711,7 +7848,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "(株)ブリヂストン【5108】：今の株価の理由は？値動きの背景をAIが解説",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Mdm1PVG1ua3hBQ1dxM3hyektWNDYzLVVLcmRBWXd1eW1uVHJqM0NBNEFHY1l1LXpIVmU0MjllaXpoNWItOHpKd3pZeF9nTUY3bTg1UXA2MVIzZ0I5YWU0?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 06:56:01 GMT",
+          "sentiment": "neu",
+          "theme": "AI"
+        }
+      ]
     },
     {
       "rank": 10,
@@ -7772,7 +7918,12 @@ const DATA = {
           "condition": "RSI中立圏×5日下落局面",
           "note": null
         },
-        "factors": [],
+        "factors": [
+          {
+            "label": "直近ニュースがネガティブ寄り（1件/簡易判定）",
+            "dir": "-"
+          }
+        ],
         "basis": "レンジは過去2年の日次値動きの標準偏差を、答え合わせ実績で当たり幅に合わせて補正したもの。実績確率は同条件だった過去の日の翌日騰落を実際に集計。統計的傾向であり将来を保証しません。（答え合わせ実績に基づきレンジ幅を0.93倍に自動補正済み。目標カバー率は約75%）"
       },
       "impact": {
@@ -7780,7 +7931,19 @@ const DATA = {
         "normalYen": 58,
         "normalPct": 2.1,
         "bigVol": null,
-        "earnings": null,
+        "earnings": {
+          "n": 8,
+          "avgAbsPct": 6.3,
+          "maxAbsPct": 18.6,
+          "avgYen": 175,
+          "maxYen": 517,
+          "upCount": 3,
+          "recentPct": [
+            -6.2,
+            2.6,
+            18.6
+          ]
+        },
         "basis": "すべて過去の実測値（ふだん=過去2年の日次σ、出来高急増日=直近6ヶ月で出来高が20日平均の2倍以上だった日、決算=過去の発表後最初の取引日の騰落）。円換算は現在の株価ベース。過去の実績であり将来の値動きを保証しません。"
       },
       "risk": {
@@ -7804,7 +7967,16 @@ const DATA = {
         "source": "決算日: yfinance calendar / 前年比: yfinance info（無料・遅延あり）"
       },
       "yutai": null,
-      "news": []
+      "news": [
+        {
+          "title": "戻り鈍いテルモ株 2度目の下方修正、事業見直しの大量出血に驚き",
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NUmlwdGZWU2FXWkZGS0x0NWgyMk90QnFvTHF4TUtFa3pFbm1seUNlSmx6c2Rzbk5nUFI1aWlCOVloV0ZiLVV6WmY1YTFVY0dWS2UxMnh3V2MwYnhLQnJGdlgxSWJlTlhZNjNYd0VvbVVIT2cyRU9qc2pnTFhEdw?oc=5",
+          "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "sentiment": "neg",
+          "theme": "その他"
+        }
+      ]
     }
   ],
   "stockMaster": [
@@ -10307,18 +10479,18 @@ const DATA = {
     },
     {
       "type": "info",
-      "title": "空売り残高: マネーフォワード (3994)",
-      "desc": "開示合計2.91%・前回比減少中（3件・出典JPX 12/25時点）"
+      "title": "空売り残高: 日産自動車 (7201)",
+      "desc": "開示合計5.42%・前回比減少中（3件・出典JPX 12/28時点）"
+    },
+    {
+      "type": "info",
+      "title": "空売り残高: セブン＆アイHD (3382)",
+      "desc": "開示合計4.19%・前回比横ばい（1件・出典JPX 12/28時点）"
     },
     {
       "type": "info",
       "title": "空売り残高: マツダ (7261)",
-      "desc": "開示合計2.91%・前回比減少中（3件・出典JPX 12/25時点）"
-    },
-    {
-      "type": "info",
-      "title": "空売り残高: メルカリ (4385)",
-      "desc": "開示合計2.46%・前回比横ばい（2件・出典JPX 12/25時点）"
+      "desc": "開示合計2.85%・前回比減少中（4件・出典JPX 12/28時点）"
     },
     {
       "type": "warn",
@@ -10782,13 +10954,20 @@ const DATA = {
   "themeTrends": [
     {
       "theme": "その他",
-      "mentions": 9,
-      "pos": 1,
-      "neg": 0,
-      "prevMentions": 9
+      "mentions": 5,
+      "pos": 0,
+      "neg": 1,
+      "prevMentions": 5
     },
     {
-      "theme": "自動車",
+      "theme": "AI",
+      "mentions": 4,
+      "pos": 0,
+      "neg": 0,
+      "prevMentions": 4
+    },
+    {
+      "theme": "半導体",
       "mentions": 1,
       "pos": 0,
       "neg": 0,
