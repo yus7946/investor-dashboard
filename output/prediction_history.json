@@ -24629,6 +24629,51 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "9022.T",
+      "name": "JR東海",
+      "basePrice": 4468.0,
+      "rangeLow": 4397,
+      "rangeHigh": 4539,
+      "predUpRate": 53.2,
+      "condN": 94,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "9434.T",
+      "name": "ソフトバンク",
+      "basePrice": 253.0,
+      "rangeLow": 250,
+      "rangeHigh": 256,
+      "predUpRate": 54.0,
+      "condN": 63,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "3382.T",
+      "name": "セブン＆アイHD",
+      "basePrice": 2274.5,
+      "rangeLow": 2237,
+      "rangeHigh": 2312,
+      "predUpRate": 52.6,
+      "condN": 196,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -37632,6 +37677,18 @@
       "entry": 2754,
       "target": 2845,
       "stop": 2686,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-25",
+      "ticker": "3382.T",
+      "name": "セブン＆アイHD",
+      "basePrice": 2274.5,
+      "entry": 2256,
+      "target": 2331,
+      "stop": 2199,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
