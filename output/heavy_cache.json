@@ -160,16 +160,6 @@
     "theme": "その他"
    }
   ],
-  "6532.T": [
-   {
-    "title": "(株)ベイカレント【6532】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZjhITjZkN21YU2hPdDY4WmxaRG9FUXVBRVhVc3FrYWRINjVJbjRmNHNKUFl0V2RRcFJhbG41UjIxXzVqZWpGQUp3a1J1SDBYeEtDaUxxR0NhWmdC?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "5401.T": [
    {
     "title": "上値重い日本製鉄株、USスチール好調でも新規投資と負債に懸念 - 日経ヴェリタス",
@@ -180,14 +170,24 @@
     "theme": "その他"
    }
   ],
+  "6532.T": [
+   {
+    "title": "(株)ベイカレント【6532】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZjhITjZkN21YU2hPdDY4WmxaRG9FUXVBRVhVc3FrYWRINjVJbjRmNHNKUFl0V2RRcFJhbG41UjIxXzVqZWpGQUp3a1J1SDBYeEtDaUxxR0NhWmdC?oc=5",
+    "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
   "5411.T": [
    {
-    "title": "ＪＦＥホールディングス(株)【5411】：今の株価の理由は？値動きの背景をAIが解説",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jNnY0VE9Ocm5YY1NwVkVsdW82bUtBdWE5S3U2ei0tak14OXhZeU5xeVRXVXR1anlxWW11QkRpMmtqNDUwYVkyVkJhTUVGSnpyZ2k4U2ppS2FpcDR5STdn?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 06:56:37 GMT",
+    "title": "JFEホールディングス株を2024年1月から100株、累計配当2万7000円。特定口座との差は配当1回分より大きい（LIMO）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV3E1UzNCa2hoNGZPSG9SRFctb095RGRkWE1MVjJ2WHFNeWJqbzZOMkd2MWh0TVl4dV9Rc1R4ZU5JenBzcFdpQm9laE9uYm0xb2VMY1pNVElGejFwNDhWRG9YaXdZSFZYOXpMaFc5ZlBFZ01ZOFJGNFNEeHhjRkU?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
     "sentiment": "neu",
-    "theme": "AI"
+    "theme": "その他"
    }
   ],
   "8955.T": [
@@ -197,26 +197,6 @@
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSZXN1OXdaMFA2YXEwMUtFVlhMeU5Ta0sxSkZ2YV9YUEU2MlNzVHJRRWYzTzNlMmQ2U1o0UUdPaGplUXZJTEoweXN3Z3EwOHg3U0E?oc=5",
     "pubDate": "Thu, 24 Dec 2026 08:00:00 GMT",
     "sentiment": "pos",
-    "theme": "その他"
-   }
-  ],
-  "9022.T": [
-   {
-    "title": "JR東海株が逆行安 リニアの掘削工事完了「25%どまり」報道",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5",
-    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9202.T": [
-   {
-    "title": "ＡＮＡホールディングス(株)【ALNPY】：株価・株式情報",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TdHA0NUNORG9qbGZCUm1tQlhqMHdvTjFCOWJTaHlIU25weTE2YjFxTnZZRnBzcVRZNkF0c0c1Rndud3kwMzRJblVuV2RYV2Ex?oc=5",
-    "pubDate": "Sun, 27 Dec 2026 00:17:55 GMT",
-    "sentiment": "neu",
     "theme": "その他"
    }
   ],
@@ -230,12 +210,22 @@
     "theme": "自動車"
    }
   ],
-  "8801.T": [
+  "9202.T": [
    {
-    "title": "三井不動産(株)【8801】：決算情報",
+    "title": "ＡＮＡホールディングス(株)【ALNPY】：株価・株式情報",
     "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQ0JBRFpRbG5FQXZuZzJWc1hkS2dYQTNLN2hLZHBFZV9lQjlkTjJkVGVjMnY3MkJQVU0xd28xZjJJWE9yVVJmbV9EUVN3V0hSUjgtSS00NzVaV2FaZkUtNw?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TdHA0NUNORG9qbGZCUm1tQlhqMHdvTjFCOWJTaHlIU25weTE2YjFxTnZZRnBzcVRZNkF0c0c1Rndud3kwMzRJblVuV2RYV2Ex?oc=5",
+    "pubDate": "Sun, 27 Dec 2026 00:17:55 GMT",
+    "sentiment": "neu",
+    "theme": "その他"
+   }
+  ],
+  "9022.T": [
+   {
+    "title": "JR東海株が逆行安 リニアの掘削工事完了「25%どまり」報道",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5",
+    "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
     "theme": "その他"
    }
@@ -247,6 +237,16 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IcUk0TDBMODREV2Q2VDZWLU5MaFZNTEo5QUhLQ0NYcXFmS05xalpxSjk2eVlwYmE4TjNUS1NYYlhJb0FmSFZBZW42UGNma3I0S1gwX3dRZ0FmSXhzbTNWYTZiMHJBZlhiQTdIUQ?oc=5",
     "pubDate": "Fri, 25 Dec 2026 02:30:11 GMT",
     "sentiment": "pos",
+    "theme": "その他"
+   }
+  ],
+  "3692.T": [
+   {
+    "title": "FFRIセキュリティ、株価一時12%安 関連銘柄に利益確定売り",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcGhDSUZpZlBsUUI5djNiMkF5M01MVVBZT28xb2R6cnpDNzl0SWNlWWcwMlhabUhialZ1Q2NKN0oxT1E2NlhldVBGQXM1bWJjUTF6LTcwcnBfbDF4ZTRwTjNCN1Fhd093eUhTeg?oc=5",
+    "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
+    "sentiment": "neg",
     "theme": "その他"
    }
   ]
@@ -306,17 +306,10 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 8,
+   "mentions": 9,
    "pos": 3,
-   "neg": 0,
-   "prevMentions": 8
-  },
-  {
-   "theme": "AI",
-   "mentions": 1,
-   "pos": 0,
-   "neg": 0,
-   "prevMentions": 1
+   "neg": 1,
+   "prevMentions": 9
   },
   {
    "theme": "自動車",
@@ -351,12 +344,12 @@
  },
  "backtest": {
   "annual": "+15.6%",
-  "benchmark": "+26.3%",
+  "benchmark": "+26.5%",
   "sharpe": "0.41",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.3%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-29 06:26",
@@ -5395,16 +5388,6 @@
    "2023-10-30",
    "2023-08-01"
   ],
-  "6532.T": [
-   "2026-10-15",
-   "2026-07-15",
-   "2024-10-09",
-   "2024-07-10",
-   "2024-04-11",
-   "2024-01-11",
-   "2023-10-12",
-   "2023-07-13"
-  ],
   "5401.T": [
    "2026-11-04",
    "2026-08-04",
@@ -5414,6 +5397,16 @@
    "2025-08-01",
    "2025-05-09",
    "2025-02-06"
+  ],
+  "6532.T": [
+   "2026-10-15",
+   "2026-07-15",
+   "2024-10-09",
+   "2024-07-10",
+   "2024-04-11",
+   "2024-01-11",
+   "2023-10-12",
+   "2023-07-13"
   ],
   "5411.T": [
    "2026-11-05",
@@ -5425,15 +5418,15 @@
    "2025-05-08",
    "2025-02-06"
   ],
-  "9022.T": [
-   "2026-10-28",
-   "2026-07-30",
-   "2026-04-28",
-   "2026-02-02",
-   "2025-10-28",
-   "2025-07-29",
-   "2025-04-29",
-   "2025-02-02"
+  "7201.T": [
+   "2026-11-11",
+   "2026-08-03",
+   "2026-05-13",
+   "2026-02-12",
+   "2025-11-06",
+   "2025-07-30",
+   "2025-05-13",
+   "2025-02-13"
   ],
   "9202.T": [
    "2026-10-28",
@@ -5445,25 +5438,15 @@
    "2025-04-30",
    "2025-02-03"
   ],
-  "7201.T": [
-   "2026-11-11",
-   "2026-08-03",
-   "2026-05-13",
-   "2026-02-12",
-   "2025-11-06",
-   "2025-07-30",
-   "2025-05-13",
-   "2025-02-13"
-  ],
-  "8801.T": [
-   "2026-11-06",
-   "2026-08-06",
-   "2026-06-23",
-   "2026-02-06",
-   "2025-11-07",
-   "2025-08-05",
-   "2025-05-09",
-   "2025-02-06"
+  "9022.T": [
+   "2026-10-28",
+   "2026-07-30",
+   "2026-04-28",
+   "2026-02-02",
+   "2025-10-28",
+   "2025-07-29",
+   "2025-04-29",
+   "2025-02-02"
   ],
   "9434.T": [
    "2026-11-09",

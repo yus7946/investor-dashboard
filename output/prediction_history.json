@@ -24989,6 +24989,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "3692.T",
+      "name": "FFRIセキュリティ",
+      "basePrice": 9320.0,
+      "rangeLow": 8882,
+      "rangeHigh": 9758,
+      "predUpRate": 46.0,
+      "condN": 63,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
