@@ -24959,6 +24959,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "9202.T",
+      "name": "ANAホールディングス",
+      "basePrice": 3550.0,
+      "rangeLow": 3502,
+      "rangeHigh": 3598,
+      "predUpRate": null,
+      "condN": 12,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "8801.T",
+      "name": "三井不動産",
+      "basePrice": 1637.0,
+      "rangeLow": 1608,
+      "rangeHigh": 1666,
+      "predUpRate": 52.6,
+      "condN": 57,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -38151,6 +38181,30 @@
       "entry": 2256,
       "target": 2331,
       "stop": 2199,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "9022.T",
+      "name": "JR東海",
+      "basePrice": 4455.0,
+      "entry": 4420,
+      "target": 4560,
+      "stop": 4315,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "9434.T",
+      "name": "ソフトバンク",
+      "basePrice": 251.2,
+      "entry": 250,
+      "target": 255,
+      "stop": 246,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
