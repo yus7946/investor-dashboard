@@ -160,13 +160,13 @@
     "theme": "その他"
    }
   ],
-  "5401.T": [
+  "9104.T": [
    {
-    "title": "上値重い日本製鉄株、USスチール好調でも新規投資と負債に懸念 - 日経ヴェリタス",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yUjNZVjJYYmxYbVJoOGkxWnk5QXdBaF9MQ3ZYQ2tFR2JSdkEzUm5pdEs2TVBOVzR2Zm5aSk5qaVdTVVJoV1ptVEVoTUdhV2VfdElzODVRYV94RDdLZkF6bnFRS28wSFduR3RpOGlUOUF4NnFuVXEtZDk2ekhNUQ?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 20:00:00 GMT",
-    "sentiment": "pos",
+    "title": "(株)商船三井【9104】：株価チャート",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vV0NKYlZwWkxNcmtHU3hQU2JhZDhlWkpKQUdyTjNFaUY5OWwzbDJqTUloU1BsWWp0OWJ4aF9KQWd0Q05BUloxWXBwRWVHcDd4UW5VNGZhV0t2UQ?oc=5",
+    "pubDate": "Fri, 25 Dec 2026 10:32:20 GMT",
+    "sentiment": "neu",
     "theme": "その他"
    }
   ],
@@ -180,14 +180,24 @@
     "theme": "その他"
    }
   ],
+  "5401.T": [
+   {
+    "title": "上値重い日本製鉄株、USスチール好調でも新規投資と負債に懸念 - 日経ヴェリタス",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yUjNZVjJYYmxYbVJoOGkxWnk5QXdBaF9MQ3ZYQ2tFR2JSdkEzUm5pdEs2TVBOVzR2Zm5aSk5qaVdTVVJoV1ptVEVoTUdhV2VfdElzODVRYV94RDdLZkF6bnFRS28wSFduR3RpOGlUOUF4NnFuVXEtZDk2ekhNUQ?oc=5",
+    "pubDate": "Fri, 25 Dec 2026 20:00:00 GMT",
+    "sentiment": "pos",
+    "theme": "その他"
+   }
+  ],
   "5411.T": [
    {
-    "title": "JFEホールディングス株を2024年1月から100株、累計配当2万7000円。特定口座との差は配当1回分より大きい（LIMO）",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TV3E1UzNCa2hoNGZPSG9SRFctb095RGRkWE1MVjJ2WHFNeWJqbzZOMkd2MWh0TVl4dV9Rc1R4ZU5JenBzcFdpQm9laE9uYm0xb2VMY1pNVElGejFwNDhWRG9YaXdZSFZYOXpMaFc5ZlBFZ01ZOFJGNFNEeHhjRkU?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "title": "ＪＦＥホールディングス(株)【5411】：今の株価の理由は？値動きの背景をAIが解説",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jNnY0VE9Ocm5YY1NwVkVsdW82bUtBdWE5S3U2ei0tak14OXhZeU5xeVRXVXR1anlxWW11QkRpMmtqNDUwYVkyVkJhTUVGSnpyZ2k4U2ppS2FpcDR5STdn?oc=5",
+    "pubDate": "Fri, 25 Dec 2026 06:56:37 GMT",
     "sentiment": "neu",
-    "theme": "その他"
+    "theme": "AI"
    }
   ],
   "8955.T": [
@@ -210,6 +220,16 @@
     "theme": "自動車"
    }
   ],
+  "3692.T": [
+   {
+    "title": "FFRIセキュリティ、株価一時12%安 関連銘柄に利益確定売り",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcGhDSUZpZlBsUUI5djNiMkF5M01MVVBZT28xb2R6cnpDNzl0SWNlWWcwMlhabUhialZ1Q2NKN0oxT1E2NlhldVBGQXM1bWJjUTF6LTcwcnBfbDF4ZTRwTjNCN1Fhd093eUhTeg?oc=5",
+    "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
+    "sentiment": "neg",
+    "theme": "その他"
+   }
+  ],
   "9202.T": [
    {
     "title": "ＡＮＡホールディングス(株)【ALNPY】：株価・株式情報",
@@ -227,26 +247,6 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5",
     "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
     "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
-  "9434.T": [
-   {
-    "title": "ソフトバンク株が上場来高値 ディフェンシブに個人の買い",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IcUk0TDBMODREV2Q2VDZWLU5MaFZNTEo5QUhLQ0NYcXFmS05xalpxSjk2eVlwYmE4TjNUS1NYYlhJb0FmSFZBZW42UGNma3I0S1gwX3dRZ0FmSXhzbTNWYTZiMHJBZlhiQTdIUQ?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 02:30:11 GMT",
-    "sentiment": "pos",
-    "theme": "その他"
-   }
-  ],
-  "3692.T": [
-   {
-    "title": "FFRIセキュリティ、株価一時12%安 関連銘柄に利益確定売り",
-    "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qcGhDSUZpZlBsUUI5djNiMkF5M01MVVBZT28xb2R6cnpDNzl0SWNlWWcwMlhabUhialZ1Q2NKN0oxT1E2NlhldVBGQXM1bWJjUTF6LTcwcnBfbDF4ZTRwTjNCN1Fhd093eUhTeg?oc=5",
-    "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
-    "sentiment": "neg",
     "theme": "その他"
    }
   ]
@@ -306,10 +306,17 @@
  "theme_trends": [
   {
    "theme": "その他",
-   "mentions": 9,
-   "pos": 3,
+   "mentions": 8,
+   "pos": 2,
    "neg": 1,
-   "prevMentions": 9
+   "prevMentions": 8
+  },
+  {
+   "theme": "AI",
+   "mentions": 1,
+   "pos": 0,
+   "neg": 0,
+   "prevMentions": 1
   },
   {
    "theme": "自動車",
@@ -343,13 +350,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+15.6%",
-  "benchmark": "+26.5%",
-  "sharpe": "0.41",
+  "annual": "+15.0%",
+  "benchmark": "+26.6%",
+  "sharpe": "0.40",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.5%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.6%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-29 06:26",
@@ -5388,15 +5395,15 @@
    "2023-10-30",
    "2023-08-01"
   ],
-  "5401.T": [
-   "2026-11-04",
-   "2026-08-04",
-   "2026-05-13",
-   "2026-02-05",
-   "2025-11-05",
-   "2025-08-01",
-   "2025-05-09",
-   "2025-02-06"
+  "9104.T": [
+   "2026-11-08",
+   "2026-08-06",
+   "2026-04-29",
+   "2026-01-29",
+   "2025-11-03",
+   "2025-07-31",
+   "2025-01-30",
+   "2024-10-30"
   ],
   "6532.T": [
    "2026-10-15",
@@ -5407,6 +5414,16 @@
    "2024-01-11",
    "2023-10-12",
    "2023-07-13"
+  ],
+  "5401.T": [
+   "2026-11-04",
+   "2026-08-04",
+   "2026-05-13",
+   "2026-02-05",
+   "2025-11-05",
+   "2025-08-01",
+   "2025-05-09",
+   "2025-02-06"
   ],
   "5411.T": [
    "2026-11-05",
@@ -5447,16 +5464,6 @@
    "2025-07-29",
    "2025-04-29",
    "2025-02-02"
-  ],
-  "9434.T": [
-   "2026-11-09",
-   "2026-08-04",
-   "2026-05-11",
-   "2026-02-09",
-   "2025-11-05",
-   "2025-08-05",
-   "2025-05-08",
-   "2025-02-10"
   ]
  }
 }

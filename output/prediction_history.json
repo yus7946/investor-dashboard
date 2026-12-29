@@ -25004,6 +25004,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "9104.T",
+      "name": "商船三井",
+      "basePrice": 2456.5,
+      "rangeLow": 2412,
+      "rangeHigh": 2501,
+      "predUpRate": 54.1,
+      "condN": 185,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
@@ -38220,6 +38235,18 @@
       "entry": 250,
       "target": 255,
       "stop": 246,
+      "status": "waiting",
+      "enteredDate": null,
+      "resolvedDate": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "9104.T",
+      "name": "商船三井",
+      "basePrice": 2456.5,
+      "entry": 2434,
+      "target": 2524,
+      "stop": 2367,
       "status": "waiting",
       "enteredDate": null,
       "resolvedDate": null
