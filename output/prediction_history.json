@@ -25019,6 +25019,36 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "6902.T",
+      "name": "デンソー",
+      "basePrice": 2088.0,
+      "rangeLow": 2053,
+      "rangeHigh": 2123,
+      "predUpRate": null,
+      "condN": 18,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-28",
+      "ticker": "9201.T",
+      "name": "日本航空",
+      "basePrice": 3720.0,
+      "rangeLow": 3663,
+      "rangeHigh": 3777,
+      "predUpRate": null,
+      "condN": 10,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [
