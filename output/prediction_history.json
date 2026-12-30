@@ -25334,6 +25334,21 @@
       "actualReturn": null,
       "inRange": null,
       "wentUp": null
+    },
+    {
+      "baseDate": "2026-12-29",
+      "ticker": "9101.T",
+      "name": "日本郵船",
+      "basePrice": 7501.0,
+      "rangeLow": 7379,
+      "rangeHigh": 7623,
+      "predUpRate": 57.9,
+      "condN": 195,
+      "actualDate": null,
+      "actualClose": null,
+      "actualReturn": null,
+      "inRange": null,
+      "wentUp": null
     }
   ],
   "marketPredictions": [

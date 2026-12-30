@@ -170,16 +170,6 @@
     "theme": "その他"
    }
   ],
-  "6532.T": [
-   {
-    "title": "(株)ベイカレント【6532】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-    "source": "Yahoo!ファイナンス",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZjhITjZkN21YU2hPdDY4WmxaRG9FUXVBRVhVc3FrYWRINjVJbjRmNHNKUFl0V2RRcFJhbG41UjIxXzVqZWpGQUp3a1J1SDBYeEtDaUxxR0NhWmdC?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
-    "sentiment": "neu",
-    "theme": "その他"
-   }
-  ],
   "5401.T": [
    {
     "title": "日本製鉄株が年初来高値、割安着目の買い続く USスチールに期待も",
@@ -187,6 +177,16 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiaUVQSTNpMlB1cXlPMENHRzlyN0xjanhGYkV3dnUwUk1qT1FfQzJHTzBzcnlsejZvVWZvNzZZSEhtVFgzRFQyWDI2NkswLUEwcW1KX0xGOEF4TlRIbTJLX0MzTDlpNHRmZGJiYw?oc=5",
     "pubDate": "Tue, 29 Dec 2026 04:18:39 GMT",
     "sentiment": "pos",
+    "theme": "その他"
+   }
+  ],
+  "6532.T": [
+   {
+    "title": "(株)ベイカレント【6532】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+    "source": "Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZjhITjZkN21YU2hPdDY4WmxaRG9FUXVBRVhVc3FrYWRINjVJbjRmNHNKUFl0V2RRcFJhbG41UjIxXzVqZWpGQUp3a1J1SDBYeEtDaUxxR0NhWmdC?oc=5",
+    "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+    "sentiment": "neu",
     "theme": "その他"
    }
   ],
@@ -202,11 +202,11 @@
   ],
   "7201.T": [
    {
-    "title": "日産自動車株が一進一退 「トヨタとホンダに出資要請」報道で様子見",
+    "title": "日産自動車株が大幅続落 目先材料出尽くし売り、チャート面の動きも",
     "source": "日本経済新聞",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZUdsbm9vUGk1dmFaeExaNFpmWWJKMmRFcVpZaXM1NENoSlVMbVBucHp2MmdUbmRuNFNHc1EtcHJFS0VLdG53bnQwdDhIQ1c3MF92YVp2M0g4SkxtUFFPQlVFQmpNc3hObm9uZw?oc=5",
-    "pubDate": "Fri, 25 Dec 2026 02:03:48 GMT",
-    "sentiment": "neu",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XdklmMUMxMnpjOXdDcHZZTjVOZjhxd040aDl6UmFJY1loSXltWkh2aXJsa2pvM1cwZEtkWFpMZmhWaW0zM0NPMlhRQ2RKTHMxc3hDdFA2WElwYjlWQ3hkeTJRWnNwVUZJR0piMA?oc=5",
+    "pubDate": "Mon, 28 Dec 2026 02:19:21 GMT",
+    "sentiment": "neg",
     "theme": "自動車"
    }
   ],
@@ -240,12 +240,13 @@
     "theme": "その他"
    }
   ],
-  "9201.T": [
+  "9101.T": [
    {
-    "title": "Is Japan Airlines (JAPSY) Stock Undervalued Right Now?",
-    "source": "Zacks",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/japan-airlines-japsy-stock-undervalued-134004215.html",
-    "sentiment": "neu",
+    "title": "日本郵船など海運株安い イスラエル連立合意報道で運賃下落の思惑",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44d0VBbDJCeEcwZWQ2TFFjRDRLVW9qM2FwN3duRjkyOU5rbUlhWWRab1FYdHFZb0ZMM3FNSU9hQ1dKT1FXX0drUk1ZUzdPTk9EaVRHMDFtNTQ0bGFwWHBsdXhSOHBMeEFEZWtHXw?oc=5",
+    "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "sentiment": "neg",
     "theme": "その他"
    }
   ]
@@ -308,14 +309,14 @@
    "theme": "その他",
    "mentions": 9,
    "pos": 1,
-   "neg": 1,
+   "neg": 2,
    "prevMentions": 9
   },
   {
    "theme": "自動車",
    "mentions": 1,
    "pos": 0,
-   "neg": 0,
+   "neg": 1,
    "prevMentions": 1
   }
  ],
@@ -343,13 +344,13 @@
   "source": "JPX 投資部門別売買状況（東証プライム・週次・金額ベース）"
  },
  "backtest": {
-  "annual": "+15.7%",
-  "benchmark": "+26.9%",
-  "sharpe": "0.41",
+  "annual": "+16.5%",
+  "benchmark": "+27.1%",
+  "sharpe": "0.43",
   "dd": "-34.0%",
   "winrate": "56.5%",
   "months": "23ヶ月",
-  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+26.9%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
+  "note": "検証方法: 前月末までの6ヶ月騰落率上位10銘柄を翌月保有・月次入替（先読みなし・手数料0.1%/月控除）。同期間のTOPIX連動ETF(1306)は年率+27.1%。これは総合スコアのうち勢い(モメンタム)成分のみの近似検証で、割安度・稼ぐ力を含む総合スコア自体の検証ではありません。過去の実績であり、将来の成果を保証するものではありません。"
  },
  "overnight": {
   "generatedAt": "2026-12-30 06:27",
@@ -5378,16 +5379,6 @@
    "2023-10-30",
    "2023-08-01"
   ],
-  "6532.T": [
-   "2026-10-15",
-   "2026-07-15",
-   "2024-10-09",
-   "2024-07-10",
-   "2024-04-11",
-   "2024-01-11",
-   "2023-10-12",
-   "2023-07-13"
-  ],
   "5401.T": [
    "2026-11-04",
    "2026-08-04",
@@ -5397,6 +5388,16 @@
    "2025-08-01",
    "2025-05-09",
    "2025-02-06"
+  ],
+  "6532.T": [
+   "2026-10-15",
+   "2026-07-15",
+   "2024-10-09",
+   "2024-07-10",
+   "2024-04-11",
+   "2024-01-11",
+   "2023-10-12",
+   "2023-07-13"
   ],
   "5411.T": [
    "2026-11-05",
@@ -5438,15 +5439,15 @@
    "2025-04-24",
    "2025-01-30"
   ],
-  "9201.T": [
-   "2026-11-01",
-   "2026-08-02",
-   "2026-04-29",
-   "2026-02-02",
-   "2025-10-29",
-   "2025-07-29",
-   "2025-05-01",
-   "2025-02-04"
+  "9101.T": [
+   "2026-11-04",
+   "2026-08-04",
+   "2026-02-03",
+   "2025-11-05",
+   "2025-08-04",
+   "2025-05-07",
+   "2025-02-04",
+   "2024-11-05"
   ]
  }
 }
