@@ -63,6 +63,8 @@ def main():
     o = dd.get("overnight") or {}
     v = o.get("validation") or {}
     days = h.get("days", [])
+    if h.get("held") or h.get("lost"):  # 株価の欠けで答え合わせできていない予報（PDCA#22）
+        print("⚠ 答え合わせ待ち:", [x["d"] for x in h.get("held", [])], "照合できなかった日:", h.get("lost", []))
 
     print("■ 最新の予報:", o.get("generatedAt"), "対象日", o.get("targetDate"),
           "暫定" if o.get("provisional") else "確定", "寄付き前" if o.get("beforeOpen") else "寄付き後/対象外")

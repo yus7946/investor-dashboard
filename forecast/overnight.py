@@ -694,11 +694,38 @@ def _day_flags(pend: dict, rec: dict, rp: dict | None) -> list[str]:
     return fl
 
 
+HELD_DAYS = 14  # 株価がそろわず答え合わせを待つ予報を残しておく日数（暦日）
+
+
 def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None, replay: dict | None = None) -> dict:
-    """前回の予報を実績と照合して日次サマリーに追加し、今回の予報を保留中として保存する。"""
-    pend = history.get("pending")
-    last_date = panel.date.max()
+    """前回の予報を実績と照合して日次サマリーに追加し、今回の予報を保留中として保存する。
+    株価の欠けで照合できない予報は捨てずに held に残し、次の更新で照合し直す（2026-12-22の記録が消えた。PDCA#22）。
+    HELD_DAYS を過ぎても照合できなければ lost に理由を残す（黙って消さない）。"""
+    pend, last_date, held = history.get("pending"), panel.date.max(), []
+    for old in history.pop("held", []):
+        if _grade(history, panel, old, None):
+            print(f"  保留していた{old['d']}の予報を答え合わせしました")
+        elif last_date - pd.Timestamp(old["d"]) > pd.Timedelta(days=HELD_DAYS):
+            history.setdefault("lost", []).append({"d": old["d"], "why": f"{HELD_DAYS}日たっても株価がそろわず、答え合わせできなかった"})
+            print(f"  [警告] {old['d']}の予報は株価がそろわず、答え合わせできませんでした")
+        else:
+            held.append(old)
     if pend and pd.Timestamp(pend["b"]) < last_date:
+        if not _grade(history, panel, pend, replay):
+            held.append(pend)
+            print(f"  [警告] {pend['d']}の株価がそろわないため、答え合わせを次の更新に持ち越します")
+        history.pop("pending")
+    if held:
+        history["held"] = held
+    if today_pred:  # 暫定予報は答え合わせ対象にしない
+        history["pending"] = today_pred
+    return history
+
+
+def _grade(history: dict, panel: pd.DataFrame, pend: dict, replay: dict | None) -> bool:
+    """予報 pend を実績と照合して history に加える。基準日か対象日の株価がまだ無く照合できなければ、何もせず False。"""
+    dates = set(panel.date.unique())
+    if pd.Timestamp(pend["b"]) in dates and pd.Timestamp(pend.get("d", pend["b"])) in dates:
         base = pd.Timestamp(pend["b"])
         nxt = panel.loc[panel.date > base, "date"].min()  # 予報後の最初の取引日
         if str(nxt.date()) != pend.get("d", str(nxt.date())) and not pend.get("x"):
@@ -762,11 +789,10 @@ def _update_history(history: dict, panel: pd.DataFrame, today_pred: dict | None,
                     **({"late": True} if (pend.get("at") or "") >= "09:00" else {}),
                     **({"x": pend["x"]} if pend.get("x") else {})})
                 history["paper"] = history["paper"][-500:]
-            history["days"] = history["days"][-250:]
-        history.pop("pending")
-    if today_pred:  # 暫定予報は答え合わせ対象にしない
-        history["pending"] = today_pred
-    return history
+                history["paper"].sort(key=lambda x: x["d"])
+            history["days"] = sorted(history["days"], key=lambda x: x["d"])[-250:]  # 持ち越した日も日付順に並べる
+            return True
+    return False
 
 
 def _health(days: list[dict], val_acc: float) -> dict:
@@ -874,38 +900,49 @@ def _prev_trading_day(target: pd.Timestamp) -> pd.Timestamp:
     return d
 
 
+PATCH_DAYS = 4  # 日足の欠けを確かめる直近の営業日数
+
+
 def patch_missing_day(px: pd.DataFrame, tickers: list[str], target: pd.Timestamp) -> tuple[pd.DataFrame, int]:
-    """朝の時点でYahooの日足に前営業日の東京の株価がまだ載っていない日がある（2026-11-26・27、12-04に発生。
-    1306.Tの前日分が無いと取引日ごと抜け、前日の東京の値動きを無視した予報になり、答え合わせの日もずれた）。
-    前営業日の日足が欠けていたら、1時間足からその日の始値・高値・安値・終値・出来高を作って補う。補った銘柄数を返す。"""
-    prev = _prev_trading_day(target)
+    """朝の時点でYahooの日足に直近の東京の株価がまだ載っていない日がある（2026-11-26・27、12-04に発生。
+    1306.Tの分が無いと取引日ごと抜け、その日の東京の値動きを無視した予報になり、答え合わせの日もずれた）。
+    日足が欠けていたら、1時間足からその日の始値・高値・安値・終値・出来高を作って補う。補った銘柄数を返す。
+    前営業日だけでなく直近 PATCH_DAYS 営業日を見る（2026-12-23の朝は2営業日前の12/21が欠けていて、12/22の答え合わせが0件になった）。"""
+    days, d = [], target
+    for _ in range(PATCH_DAYS):
+        d = _prev_trading_day(d)
+        days.append(d)
     jp = [t for t in dict.fromkeys(tickers + [MKT, N225, N225_ETF]) if t in px["Close"].columns]
-    have = px["Close"].reindex([prev])[jp].notna().iloc[0] if prev in px.index else pd.Series(False, index=jp)
-    if have.get(MKT, False) and have.mean() >= 0.5:
+    have = px["Close"].reindex(days)[jp].notna()
+    need = [d for d in days if not (have.at[d, MKT] and have.loc[d].mean() >= 0.5)]
+    if not need:
         return px, 0
     try:
-        h = yf.download(jp, period="5d", interval="60m", auto_adjust=True, group_by="column", progress=False, threads=True)
+        h = yf.download(jp, period="10d", interval="60m", auto_adjust=True, group_by="column", progress=False, threads=True)
         h.index = h.index.tz_convert("Asia/Tokyo")
-        day = h[h.index.tz_localize(None).normalize() == prev]
     except Exception as e:
-        print(f"  [警告] 前営業日の1時間足を取得できず: {e}")
+        print(f"  [警告] 直近の1時間足を取得できず: {e}")
         return px, 0
-    if day.empty:
-        return px, 0
-    agg = {"Open": day["Open"].bfill().iloc[0], "High": day["High"].max(), "Low": day["Low"].min(),
-           "Close": day["Close"].ffill().iloc[-1], "Volume": day["Volume"].sum(min_count=1)}
-    if prev not in px.index:
-        px = px.reindex(px.index.append(pd.DatetimeIndex([prev])).sort_values())
-    n = 0
-    for t in jp:
-        if have.get(t, False) or pd.isna(agg["Close"].get(t)):
+    total = 0
+    for prev in sorted(need):
+        day = h[h.index.tz_localize(None).normalize() == prev]
+        if day.empty:
             continue
-        for k, v in agg.items():
-            if (k, t) in px.columns:
-                px.loc[prev, (k, t)] = float(v[t])
-        n += 1
-    print(f"  前営業日（{prev.date()}）の日足が欠けていたため、1時間足から{n}銘柄を補完")
-    return px, n
+        agg = {"Open": day["Open"].bfill().iloc[0], "High": day["High"].max(), "Low": day["Low"].min(),
+               "Close": day["Close"].ffill().iloc[-1], "Volume": day["Volume"].sum(min_count=1)}
+        if prev not in px.index:
+            px = px.reindex(px.index.append(pd.DatetimeIndex([prev])).sort_values())
+        n = 0
+        for t in jp:
+            if have.at[prev, t] or pd.isna(agg["Close"].get(t)):
+                continue
+            for k, v in agg.items():
+                if (k, t) in px.columns:
+                    px.loc[prev, (k, t)] = float(v[t])
+            n += 1
+        print(f"  {prev.date()}の日足が欠けていたため、1時間足から{n}銘柄を補完")
+        total += n
+    return px, total
 
 
 def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> tuple[pd.DataFrame, list[str]]:
@@ -915,7 +952,9 @@ def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> tuple[pd.DataFr
     - 寄付き後の実行で東京時間の値動きが混ざる（2026-11-18〜20。11/19は-0.29%を+0.75%と読んだ）
     - 6時台の実行で清算後の取引の価格になる（12/9・12/11・12/15に0.3〜0.4ptずれた）
     - 月曜・祝日明けは日曜夕方からの取引の価格になり、前営業日の清算値にたどり着けなかった（12/14に約1ptずれた）
-    いずれも、1時間足から清算値を取り直し、その後〜対象日前日の日足は使わない（欠損にする）ことで防ぐ。"""
+    いずれも、1時間足から清算値を取り直し、その後〜対象日前日の日足は使わない（欠損にする）ことで防ぐ。
+    - 米国の短縮取引の日（感謝祭の翌日・12/24など）は昼で終わり清算時刻の足が無いので、その日の最後の足を使う
+      （2026-12-28の予報は12/24を飛ばして12/23の値を使い、+1.32%を+1.68%と読んだ。PDCA#22）"""
     syms = [s for s in FUT_SETTLE if s in px["Close"].columns]
     try:
         h = yf.download(syms, period="10d", interval="1h", auto_adjust=True, group_by="column", progress=False)["Close"]
@@ -928,8 +967,9 @@ def fix_futures_close(px: pd.DataFrame, target: pd.Timestamp) -> tuple[pd.DataFr
         if s not in h.columns:
             continue
         bars = h[s].dropna()
-        settle = bars[bars.index.hour == FUT_SETTLE[s]]  # 米中部の日付ごとに1本（清算時刻ごろの足）
-        settle.index = settle.index.tz_localize(None).normalize()
+        # 米中部の日付ごとに1本: 清算時刻ごろの足。夕方17時の再開後の足は翌日の取引なので含めない
+        bars = bars[(bars.index.hour < 17) & (bars.index.hour <= FUT_SETTLE[s]) & (bars.index.dayofweek < 5)]
+        settle = bars.groupby(bars.index.tz_localize(None).normalize()).last()
         settle = settle[settle.index < target]
         if settle.empty:
             continue
@@ -991,10 +1031,12 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     now = now or datetime.now(JST)
     names = dict(universe)
     tickers = list(names)
+    target = _target_date(now)
+    ev_base = _prev_trading_day(target)
+    ev_result = tdnet.start_after_close(ev_base, target, tickers)  # 応答が遅いので、株価の取得・学習と並行して取り始める
     px = download(tickers)
     if px is None or px.empty:
         return None
-    target = _target_date(now)
     # 確定予報になるのは、対象日の6:25（米国の確定データ・先物の清算値が出そろう時刻）〜大引け前に作った予報だけ
     final_window = target.date() == now.date() and (6, 25) <= (now.hour, now.minute) < (15, 30)
     px, patched = patch_missing_day(px, tickers, target)
@@ -1032,7 +1074,7 @@ def build_overnight_forecast(universe: list[tuple[str, str]], now: datetime | No
     probs["y_rel"] = _model().fit(d[FEATURES_REL], d.label).predict_proba(latest[FEATURES_REL])[:, 1]
     mkt_p = round(float(np.mean(probs["y_cc"])) * 100, 1)
     # 前営業日の引け後に適時開示（決算・自社株買いなど）があった銘柄は、その反応を見込んで確率を出し直す
-    events = tdnet.after_close(panel.date.max(), target, tickers)
+    events = ev_result() if panel.date.max() == ev_base else tdnet.after_close(panel.date.max(), target, tickers)
     raw, probs = probs, tdnet.adjust(latest, probs, events)
     ev_model = tdnet.load_model() or {}
     inputs["events"] = None if events is None else len(events)  # 点検用: 開示のあった銘柄数（None は取得失敗）

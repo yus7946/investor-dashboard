@@ -9,6 +9,7 @@
 import json
 import os
 import re
+import threading
 import time
 import unicodedata
 import urllib.request
@@ -58,12 +59,16 @@ def categories(titles: pd.Series) -> pd.DataFrame:
     return pd.DataFrame({k: has(inc) & ~has(exc) if exc else has(inc) for k, (_, inc, exc) in CATS.items()}).astype(float)
 
 
+# 取得先は応答が始まるまで20〜60秒以上かかる日が多い（2026-12-23〜30は40秒の制限で6日中5日失敗。PDCA#22）
+TIMEOUT, MAX_WAIT = 150, 480
+
+
 def fetch(cond: str, limit: int = 5000, tries: int = 3) -> pd.DataFrame:
     """適時開示の一覧。cond は「YYYYMMDD-YYYYMMDD」または証券コード。失敗したら例外。"""
     for k in range(tries):
         try:
             req = urllib.request.Request(API.format(cond, limit), headers={"User-Agent": "python-urllib"})
-            with urllib.request.urlopen(req, timeout=40) as r:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                 items = [x["Tdnet"] for x in json.load(r)["items"]]
             break
         except Exception:
@@ -74,6 +79,21 @@ def fetch(cond: str, limit: int = 5000, tries: int = 3) -> pd.DataFrame:
                         "url": (x.get("document_url") or "").split("rd.php?")[-1]} for x in items], columns=["tk", "at", "title", "url"])
     df["at"] = pd.to_datetime(df["at"])
     return df.drop_duplicates(["tk", "at", "title"])
+
+
+def start_after_close(base: pd.Timestamp, target: pd.Timestamp, tickers: list[str]):
+    """after_close を裏で始めておき、結果を受け取る関数を返す（応答の遅い間に予報の計算を進め、予報を遅らせない）。
+    受け取り側は開始から最長 MAX_WAIT 秒まで待ち、それでも終わらなければ None（開示の反映なし）。"""
+    box, t0 = {}, time.time()
+    th = threading.Thread(target=lambda: box.update(r=after_close(base, target, tickers)), daemon=True)
+    th.start()
+
+    def result() -> dict | None:
+        th.join(max(0.0, MAX_WAIT - (time.time() - t0)))
+        if th.is_alive():
+            print(f"  [警告] 適時開示の応答が{MAX_WAIT}秒以内に終わらず、開示の反映なしで予報します")
+        return box.get("r")
+    return result
 
 
 def after_close(base: pd.Timestamp, target: pd.Timestamp, tickers: list[str]) -> dict | None:
